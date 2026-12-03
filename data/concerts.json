@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:02",
+ "updated": "2026-12-03T07:56",
  "tz": "Europe/Warsaw",
  "taste": [
   "Lady Pank",
@@ -19,7 +19,7 @@
    "name": "eBilet.pl",
    "url": "https://www.ebilet.pl/muzyka",
    "status": "ok",
-   "note": "54 pasujących wydarzeń w kategoriach rock, pop, jazz-blues, piosenka, hard-heavy"
+   "note": "52 pasujących wydarzeń w kategoriach rock, pop, jazz-blues, piosenka, hard-heavy"
   },
   {
    "name": "Ticketmaster.pl",
@@ -41,90 +41,6 @@
   }
  ],
  "concerts": [
-  {
-   "id": "eb-b752ed7970",
-   "artist": "Patrycja Markowska: 25 lat na scenie",
-   "title": "Patrycja Markowska: 25 lat na scenie",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "city": "Toruń",
-   "venue": "Sala CKK Jordanki",
-   "url": "https://www.ebilet.pl/muzyka/pop/patrycja-markowska?city=Toruń",
-   "priceFrom": 194.2,
-   "currency": "PLN",
-   "soldOut": false,
-   "image": "https://www.ebilet.pl/media/cms/media/cachswok/656x369_eb_patrycja-markowska-25-lat-na-scenie-a20944bf-d167-43e5-817d-1f0504ecb365.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-62fae07fa2",
-   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "city": "Poznań",
-   "venue": "Teatr Wielki im. Stanisława Moniuszki w Poznaniu",
-   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Poznań",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-45d8f98c84",
-   "artist": "Jethro Tull „The Curiosity Tour”",
-   "title": "Jethro Tull „The Curiosity Tour”",
-   "date": "2026-11-30",
-   "time": "20:00",
-   "city": "Zabrze",
-   "venue": "Dom Muzyki i Tańca",
-   "url": "https://www.ebilet.pl/muzyka/rock/jethro-tull?city=Zabrze",
-   "priceFrom": 292.9,
-   "currency": "PLN",
-   "soldOut": false,
-   "image": "https://www.ebilet.pl/media/cms/media/42lpjfhs/jt-2026-baner-eb-656x369-c6b68ea6-1cda-410b-bf3d-5cdd764ebefe.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Scorpions – klasyczny rock",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-e97548940a",
-   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "date": "2026-12-01",
-   "time": "19:00",
-   "city": "Szczecin",
-   "venue": "Filharmonia im. Mieczysława Karłowicza w Szczecinie",
-   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Szczecin",
-   "priceFrom": 287.9,
-   "currency": "PLN",
-   "soldOut": false,
-   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
   {
    "id": "eb-ed90a59c35",
    "artist": "Dżem",
@@ -150,7 +66,7 @@
     }
    ],
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-43f7bcdd0a",
@@ -171,7 +87,7 @@
    "reason": "bo lubisz Varius Manx i Adele – mocny kobiecy wokal",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-20c82f93a3",
@@ -192,7 +108,7 @@
    "reason": "bo lubisz Adele – ale to tribute, nie oryginalny wykonawca",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-85b45f5143",
@@ -213,7 +129,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-184058239",
@@ -234,7 +150,7 @@
    "reason": "bo lubisz Lady Pank i Claptona – polska legenda bluesa",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-31512872d0",
@@ -255,7 +171,7 @@
    "reason": "bo lubisz Adele – wielki wokal",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-1adfe75d83",
@@ -276,7 +192,7 @@
    "reason": "bo lubisz Adele – ale to tribute, nie oryginalny wykonawca",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-144e252429",
@@ -297,7 +213,28 @@
    "reason": "bo lubisz Adele – ale to tribute, nie oryginalny wykonawca",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
+  },
+  {
+   "id": "eb-a76957569e",
+   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "date": "2026-12-06",
+   "time": "16:30",
+   "city": "Warszawa",
+   "venue": "Teatr Polski w Warszawie",
+   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Warszawa",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-267a4a4f9c",
@@ -308,9 +245,9 @@
    "city": "Kielce",
    "venue": "Kieleckie Centrum Kultury",
    "url": "https://www.ebilet.pl/muzyka/pop/kasia-kowalska-koncert?city=Kielce",
-   "priceFrom": 181.9,
+   "priceFrom": null,
    "currency": "PLN",
-   "soldOut": false,
+   "soldOut": true,
    "image": "https://www.ebilet.pl/media/cms/media/heflh2yk/ebilet_656x369_kasia-kowalska_akustycznie-61253c64-73c5-4227-91dd-8bcf9153c0f4.webp",
    "source": "eBilet.pl",
    "score": 7,
@@ -318,7 +255,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3efc2845bc",
@@ -345,7 +282,7 @@
     }
    ],
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3c6b2a7ba2",
@@ -366,7 +303,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-a2f3414f24",
@@ -387,7 +324,7 @@
    "reason": "bo lubisz Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-c8dd5eac0a",
@@ -408,7 +345,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-7bb4e4be53",
@@ -429,7 +366,7 @@
    "reason": "bo lubisz Adele – ale to tribute, nie oryginalny wykonawca",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-fb9329ed3a",
@@ -450,28 +387,7 @@
    "reason": "bo lubisz Varius Manx i Adele – mocny kobiecy wokal",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-ce7283c24f",
-   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "date": "2026-12-06",
-   "time": "20:00",
-   "city": "Warszawa",
-   "venue": "Teatr Polski w Warszawie",
-   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Warszawa",
-   "priceFrom": 341.9,
-   "currency": "PLN",
-   "soldOut": false,
-   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
-   "status": "",
-   "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3b5840744e",
@@ -492,7 +408,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-db884ad9dd",
@@ -513,7 +429,7 @@
    "reason": "bo lubisz klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-c55f003f52",
@@ -534,7 +450,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-804a90bbc2",
@@ -555,7 +471,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-f129b9c4c6",
@@ -576,7 +492,7 @@
    "reason": "bo lubisz Scorpions – niemiecki klasyczny hard rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-a9400a52d7",
@@ -597,7 +513,7 @@
    "reason": "bo lubisz Varius Manx – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-236920e42d",
@@ -618,7 +534,7 @@
    "reason": "bo lubisz Lady Pank i Varius Manx – polski rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-168b1d1cd4",
@@ -639,7 +555,7 @@
    "reason": "bo lubisz Varius Manx i Adele – mocny kobiecy wokal",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-1406942121",
@@ -660,7 +576,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-cfebf58028",
@@ -671,7 +587,7 @@
    "city": "Płock",
    "venue": "Liceum Ogólnokształcące im. Marsz. St. Małachowskiego w Płocku",
    "url": "https://www.ebilet.pl/muzyka/pop/sting-phil-collins?city=Płock",
-   "priceFrom": 78.15,
+   "priceFrom": 91.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/mqnpdfuo/kopia-sting-phil-collins-656-x-369-px-e5ca4d21-ab91-4726-8bc6-af9e1a006335.webp",
@@ -681,7 +597,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-fcf6962dde",
@@ -702,7 +618,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-8105e69aa0",
@@ -713,7 +629,7 @@
    "city": "Tychy",
    "venue": "Teatr Mały  w Tychach",
    "url": "https://www.ebilet.pl/muzyka/pop/kasia-kowalska-koncert?city=Tychy",
-   "priceFrom": 162.1,
+   "priceFrom": 202.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/heflh2yk/ebilet_656x369_kasia-kowalska_akustycznie-61253c64-73c5-4227-91dd-8bcf9153c0f4.webp",
@@ -723,7 +639,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-6efa669d96",
@@ -744,28 +660,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-71f4624553",
-   "artist": "OBYWATELE REPUBLIKI",
-   "title": "OBYWATELE REPUBLIKI",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "city": "Łódź",
-   "venue": "Teatr Muzyczny w Łodzi",
-   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Łódź",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-cf1571f476",
@@ -776,7 +671,7 @@
    "city": "Chełm",
    "venue": "Chełmski Dom Kultury",
    "url": "https://www.ebilet.pl/muzyka/pop/kasia-kowalska-koncert?city=Chełm",
-   "priceFrom": 162.1,
+   "priceFrom": 202.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/heflh2yk/ebilet_656x369_kasia-kowalska_akustycznie-61253c64-73c5-4227-91dd-8bcf9153c0f4.webp",
@@ -786,7 +681,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-720631549",
@@ -807,7 +702,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-1ff52725c5",
@@ -818,7 +713,7 @@
    "city": "Kraków",
    "venue": "TAURON Arena Kraków",
    "url": "https://www.ebilet.pl/muzyka/pop/gipsy-kings?city=Kraków",
-   "priceFrom": 262.2,
+   "priceFrom": 373.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/5h3i5bhq/2-53dbfd76-4128-4eab-b23d-26acea6ee924.webp",
@@ -828,28 +723,7 @@
    "reason": "bo lubisz Santanę – latynoska gitara",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-867da3b459",
-   "artist": "OBYWATELE REPUBLIKI",
-   "title": "OBYWATELE REPUBLIKI",
-   "date": "2026-12-13",
-   "time": "19:00",
-   "city": "Poznań",
-   "venue": "Klub Tama",
-   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Poznań",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3b5b3b6a1f",
@@ -870,7 +744,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-e9b9a0ad92",
@@ -891,7 +765,7 @@
    "reason": "bo lubisz Varius Manx i Adele – mocny kobiecy wokal",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-160eae1807",
@@ -912,7 +786,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-4f93e786d7",
@@ -933,7 +807,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-729da903e1",
@@ -954,28 +828,7 @@
    "reason": "bo lubisz Lady Pank i Claptona – polska legenda bluesa",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-f5edd6ad44",
-   "artist": "OBYWATELE REPUBLIKI",
-   "title": "OBYWATELE REPUBLIKI",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "city": "Warszawa",
-   "venue": "Klub Stodoła",
-   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Warszawa",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3e4f5c2a15",
@@ -986,7 +839,7 @@
    "city": "Bielsko-Biała",
    "venue": "Cavatina Hall",
    "url": "https://www.ebilet.pl/muzyka/pop/patrycja-markowska?city=Bielsko-Biała",
-   "priceFrom": 136.55,
+   "priceFrom": 159.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/cachswok/656x369_eb_patrycja-markowska-25-lat-na-scenie-a20944bf-d167-43e5-817d-1f0504ecb365.webp",
@@ -996,7 +849,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-1574c8eaba",
@@ -1017,7 +870,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-8d6e5eae54",
@@ -1038,7 +891,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-ecb9e4b117",
@@ -1059,7 +912,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-a2980c8ff2",
@@ -1080,7 +933,7 @@
    "reason": "bo lubisz Perfect – klasyka polskiego rocka lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-04fb0b9d40",
@@ -1101,7 +954,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-27cf0366cc",
@@ -1112,9 +965,9 @@
    "city": "Wrocław",
    "venue": "Stary Klasztor",
    "url": "https://www.ebilet.pl/muzyka/rock/voo-voo-koncert?city=Wrocław",
-   "priceFrom": 107.9,
+   "priceFrom": null,
    "currency": "PLN",
-   "soldOut": false,
+   "soldOut": true,
    "image": "https://www.ebilet.pl/media/cms/media/b0qbd4ul/wydarzenie-1-c63f7ed1-7d1a-4a0f-bef9-9fdda6510298.webp",
    "source": "eBilet.pl",
    "score": 6,
@@ -1122,7 +975,7 @@
    "reason": "bo lubisz polski rock z gitarą",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-c0d08bd923",
@@ -1133,7 +986,7 @@
    "city": "Warszawa",
    "venue": "Pałac Staszica w Warszawie",
    "url": "https://www.ebilet.pl/muzyka/pop/muzyka-adele?city=Warszawa",
-   "priceFrom": 117.65,
+   "priceFrom": 155.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/ucrb4il3/2_2009-c0552319-31d9-433d-b8eb-9174207b95c3.webp",
@@ -1149,7 +1002,7 @@
     }
    ],
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-86ead0d945",
@@ -1170,7 +1023,7 @@
    "reason": "bo lubisz Scorpions – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-776cab5d77",
@@ -1181,7 +1034,7 @@
    "city": "Bydgoszcz",
    "venue": "Aula VI LO im. Jana i Jędrzeja Śniadeckich w Bydgoszczy",
    "url": "https://www.ebilet.pl/muzyka/pop/muzyka-adele?city=Bydgoszcz",
-   "priceFrom": 80.15,
+   "priceFrom": 106.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/ucrb4il3/2_2009-c0552319-31d9-433d-b8eb-9174207b95c3.webp",
@@ -1197,7 +1050,7 @@
     }
    ],
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-c9b760de57",
@@ -1218,7 +1071,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-9d5c546721",
@@ -1239,7 +1092,7 @@
    "reason": "bo lubisz polski rock z gitarą",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-0a26056397",
@@ -1260,7 +1113,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-47b4f79e4b",
@@ -1281,7 +1134,7 @@
    "reason": "bo lubisz Varius Manx – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-f1e4baa40d",
@@ -1302,7 +1155,7 @@
    "reason": "bo lubisz Perfect – klasyka polskiego rocka lat 80.",
    "status": "",
    "firstSeen": "2026-11-09T08:32",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-8c272677f3",
@@ -1323,7 +1176,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d32346cbd6",
@@ -1344,28 +1197,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-03d1de208d",
-   "artist": "OBYWATELE REPUBLIKI",
-   "title": "OBYWATELE REPUBLIKI",
-   "date": "2027-01-10",
-   "time": "19:00",
-   "city": "Gdańsk",
-   "venue": "Stary Maneż",
-   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Gdańsk",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-7a59c5215b",
@@ -1386,7 +1218,7 @@
    "reason": "bo lubisz Varius Manx i Adele – mocny kobiecy wokal",
    "status": "",
    "firstSeen": "2026-11-26T08:03",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-5f208e209e",
@@ -1407,7 +1239,7 @@
    "reason": "bo lubisz Perfect – klasyka polskiego rocka lat 80.",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-6d01eed4df",
@@ -1428,7 +1260,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-9d77fa9bb2",
@@ -1449,7 +1281,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-642aed43a0",
@@ -1470,28 +1302,7 @@
    "reason": "bo lubisz Perfect – klasyka polskiego rocka lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-a410a12eea",
-   "artist": "OBYWATELE REPUBLIKI",
-   "title": "OBYWATELE REPUBLIKI",
-   "date": "2027-01-20",
-   "time": "19:00",
-   "city": "Lublin",
-   "venue": "Centrum Spotkania Kultur",
-   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Lublin",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-649f41c08f",
@@ -1512,7 +1323,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-e4e7d71d4f",
@@ -1533,28 +1344,7 @@
    "reason": "bo lubisz Perfect – klasyka polskiego rocka lat 80.",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-e92fff0ea8",
-   "artist": "OBYWATELE REPUBLIKI",
-   "title": "OBYWATELE REPUBLIKI",
-   "date": "2027-01-23",
-   "time": "19:00",
-   "city": "Kraków",
-   "venue": "ICE Kraków Congress Centre",
-   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Kraków",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-6fe19c9453",
@@ -1575,7 +1365,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-62491da98d",
@@ -1586,7 +1376,7 @@
    "city": "Szczecin",
    "venue": "Dom Kultury 13 Muz",
    "url": "https://www.ebilet.pl/muzyka/pop/muzyka-adele?city=Szczecin",
-   "priceFrom": 101.65,
+   "priceFrom": 134.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/ucrb4il3/2_2009-c0552319-31d9-433d-b8eb-9174207b95c3.webp",
@@ -1596,28 +1386,7 @@
    "reason": "bo lubisz Adele – ale to tribute, nie oryginalny wykonawca",
    "status": "",
    "firstSeen": "2026-11-23T08:11",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-273708d0f6",
-   "artist": "OBYWATELE REPUBLIKI",
-   "title": "OBYWATELE REPUBLIKI",
-   "date": "2027-01-25",
-   "time": "19:00",
-   "city": "Szczecin",
-   "venue": "Filharmonia im. Mieczysława Karłowicza w Szczecinie",
-   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Szczecin",
-   "priceFrom": null,
-   "currency": "PLN",
-   "soldOut": true,
-   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-8856751163",
@@ -1638,7 +1407,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-224ccd98ab",
@@ -1659,7 +1428,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-edb3900554",
@@ -1680,7 +1449,7 @@
    "reason": "bo lubisz Claptona i Larkin Poe – blues",
    "status": "",
    "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-4e1e6a83ac",
@@ -1701,7 +1470,7 @@
    "reason": "bo lubisz Perfect – klasyka polskiego rocka lat 80.",
    "status": "",
    "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-c00e1e9a26",
@@ -1722,7 +1491,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-0571d2113e",
@@ -1743,7 +1512,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b4a780d66f",
@@ -1754,7 +1523,7 @@
    "city": "Wrocław",
    "venue": "Centrum Kultury Nowy Pafawag",
    "url": "https://www.ebilet.pl/muzyka/pop/muzyka-adele-i-amy-winehouse-przy-swiecach?city=Wrocław",
-   "priceFrom": 83.9,
+   "priceFrom": 91.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/reyny5xf/ebilet-656-x-369-px.webp",
@@ -1764,7 +1533,7 @@
    "reason": "bo lubisz Adele – ale to tribute, nie oryginalny wykonawca",
    "status": "",
    "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-374c140333",
@@ -1785,7 +1554,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-7b13f07d88",
@@ -1806,7 +1575,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – klasyka polskiego rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-88c530235e",
@@ -1827,7 +1596,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-4131f96fe7",
@@ -1848,7 +1617,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-f728d4c16f",
@@ -1869,7 +1638,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b07a0578db",
@@ -1890,7 +1659,7 @@
    "reason": "bo lubisz Lady Pank i Claptona – polska legenda bluesa",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-e70334c878",
@@ -1901,7 +1670,7 @@
    "city": "Poznań",
    "venue": "Aula Uniwersytetu im. Adama Mickiewicza",
    "url": "https://www.ebilet.pl/muzyka/rock/ira?city=Poznań",
-   "priceFrom": 154.1,
+   "priceFrom": 191.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/a1cp4cue/ira_2_656x369_nologo.webp",
@@ -1911,7 +1680,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-37c8d5e34a",
@@ -1932,7 +1701,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – klasyka polskiego rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-a300d08585",
@@ -1953,7 +1722,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-bc613486f3",
@@ -1974,7 +1743,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-9eddbde1f7",
@@ -1995,7 +1764,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – klasyka polskiego rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d6352879e9",
@@ -2016,7 +1785,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d4a27505d3",
@@ -2037,7 +1806,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-0afb608d29",
@@ -2058,7 +1827,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3f0cf80c07",
@@ -2079,7 +1848,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-bf6a96ff4f",
@@ -2100,7 +1869,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – klasyka polskiego rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-95dcc563e9",
@@ -2121,7 +1890,7 @@
    "reason": "bo lubisz Varius Manx – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-09bb5f3d79",
@@ -2142,7 +1911,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-30T08:02",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-f02751dfe5",
@@ -2163,7 +1932,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-489825f52a",
@@ -2184,7 +1953,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-11c36e774e",
@@ -2205,7 +1974,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-de005b2fa4",
@@ -2226,7 +1995,7 @@
    "reason": "bo lubisz Varius Manx – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d843917aa7",
@@ -2247,7 +2016,7 @@
    "reason": "bo lubisz Varius Manx – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-cdb1489196",
@@ -2258,7 +2027,7 @@
    "city": "Bielsko-Biała",
    "venue": "Cavatina Hall",
    "url": "https://www.ebilet.pl/muzyka/rock/voo-voo?city=Bielsko-Biała",
-   "priceFrom": 154.55,
+   "priceFrom": 181.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/xujngjl0/ebilet-656x369-260227-voo-voo-cavatina-hall-bb-bdd5e7cc-3dbb-4927-afbe-4c722c624f75.webp",
@@ -2268,7 +2037,7 @@
    "reason": "bo lubisz polski rock z gitarą",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3370c263d6",
@@ -2289,7 +2058,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-6425f50a9e",
@@ -2310,7 +2079,7 @@
    "reason": "bo lubisz polski rock z gitarą",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-8cc22ccf39",
@@ -2331,7 +2100,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-7c102fad2e",
@@ -2352,7 +2121,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-bf4b026c04",
@@ -2373,7 +2142,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-ccbae4d3a2",
@@ -2394,7 +2163,7 @@
    "reason": "bo lubisz Larkin Poe – rock z kobiecym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-772661f2a0",
@@ -2405,7 +2174,7 @@
    "city": "Łódź",
    "venue": "Hala Zatoka Sportu",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Łódź",
-   "priceFrom": 112.2,
+   "priceFrom": 159.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -2415,7 +2184,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-97f697115c",
@@ -2426,7 +2195,7 @@
    "city": "Jasionka",
    "venue": "ZEN.COM Expo Centrum Wystawienniczo Kongresowe w Jasionce",
    "url": "https://www.ebilet.pl/muzyka/pop/varius-manx-kasia-stankiewicz?city=Jasionka",
-   "priceFrom": 172.55,
+   "priceFrom": 202.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/wifnmfbk/ebilet-656x369-varius-3a57db9e-4cc8-40e6-a0b8-38cba0848656.webp",
@@ -2436,7 +2205,28 @@
    "reason": "bo lubisz Varius Manx – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
+  },
+  {
+   "id": "eb-ad72b4a7d4",
+   "artist": "IRA Romantycznie",
+   "title": "IRA Romantycznie",
+   "date": "2027-03-07",
+   "time": "18:00",
+   "city": "Lublin",
+   "venue": "Centrum Spotkania Kultur",
+   "url": "https://www.ebilet.pl/muzyka/rock/ira-romantycznie?city=Lublin",
+   "priceFrom": 181.9,
+   "currency": "PLN",
+   "soldOut": false,
+   "image": "https://www.ebilet.pl/media/cms/media/fqfd2ind/656-x-369-px-16-f811c3ee-a3a6-4cb8-88ff-a9b0fec30866.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Lady Pank – polski rock lat 90.",
+   "status": "",
+   "firstSeen": "2026-12-03T07:56",
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3c40aa1c61",
@@ -2457,28 +2247,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
-  },
-  {
-   "id": "eb-7862641556",
-   "artist": "IRA Romantycznie",
-   "title": "IRA Romantycznie",
-   "date": "2027-03-07",
-   "time": "19:00",
-   "city": "Lublin",
-   "venue": "Centrum Spotkania Kultur",
-   "url": "https://www.ebilet.pl/muzyka/rock/ira-romantycznie?city=Lublin",
-   "priceFrom": 181.9,
-   "currency": "PLN",
-   "soldOut": false,
-   "image": "https://www.ebilet.pl/media/cms/media/fqfd2ind/656-x-369-px-16-f811c3ee-a3a6-4cb8-88ff-a9b0fec30866.webp",
-   "source": "eBilet.pl",
-   "score": 7,
-   "group": "podobne",
-   "reason": "bo lubisz Lady Pank – polski rock lat 90.",
-   "status": "",
-   "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-61cd868598",
@@ -2489,7 +2258,7 @@
    "city": "Bielsko-Biała",
    "venue": "Cavatina Hall",
    "url": "https://www.ebilet.pl/muzyka/pop/varius-manx-kasia-stankiewicz?city=Bielsko-Biała",
-   "priceFrom": 172.55,
+   "priceFrom": 202.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/wifnmfbk/ebilet-656x369-varius-3a57db9e-4cc8-40e6-a0b8-38cba0848656.webp",
@@ -2499,7 +2268,7 @@
    "reason": "bo lubisz Varius Manx – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-4e710730b8",
@@ -2520,7 +2289,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-30T08:02",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-9f9dc01042",
@@ -2541,7 +2310,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-f61421e85f",
@@ -2562,7 +2331,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-e243a23034",
@@ -2583,7 +2352,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-f9860cbe02",
@@ -2594,7 +2363,7 @@
    "city": "Wałbrzych",
    "venue": "Stara Kopalnia",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Wałbrzych",
-   "priceFrom": 187.2,
+   "priceFrom": 266.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -2604,7 +2373,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-a91be95f87",
@@ -2625,7 +2394,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-1a6a66593c",
@@ -2646,7 +2415,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-83a5b14e7f",
@@ -2667,7 +2436,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-081150fac0",
@@ -2678,7 +2447,7 @@
    "city": "Piła",
    "venue": "Auditorium Maximum, ANS w Pile",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Piła",
-   "priceFrom": 165.2,
+   "priceFrom": 234.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -2688,7 +2457,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-32363b48db",
@@ -2709,7 +2478,7 @@
    "reason": "bo lubisz Claptona i Larkin Poe – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-c1f3baf5e8",
@@ -2730,7 +2499,7 @@
    "reason": "bo lubisz Claptona i Larkin Poe – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-ce2fe8180b",
@@ -2751,7 +2520,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-5a1aa39418",
@@ -2772,7 +2541,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-21213c1c82",
@@ -2793,7 +2562,7 @@
    "reason": "bo lubisz Lady Pank i Perfect – polski rock lat 80.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-11424cae47",
@@ -2804,7 +2573,7 @@
    "city": "Katowice",
    "venue": "Katowice Miasto Ogrodów",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Katowice",
-   "priceFrom": 165.2,
+   "priceFrom": 234.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -2814,7 +2583,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-12T08:21",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-7a69ff538d",
@@ -2835,7 +2604,7 @@
    "reason": "bo lubisz Lady Pank – polski rock lat 90.",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d595b93bae",
@@ -2846,7 +2615,7 @@
    "city": "Kraków",
    "venue": "Auditorium Maximum UJ",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Kraków",
-   "priceFrom": 150.2,
+   "priceFrom": 213.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -2856,7 +2625,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d212a70b98",
@@ -2883,7 +2652,7 @@
     }
    ],
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3564433348",
@@ -2910,7 +2679,7 @@
     }
    ],
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3203ce2783",
@@ -2931,7 +2700,7 @@
    "reason": "bo lubisz Adele – wielki wokal",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-9ce901bcd1",
@@ -2952,7 +2721,7 @@
    "reason": "bo lubisz Claptona i Larkin Poe – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-467fd3ffd0",
@@ -2973,7 +2742,7 @@
    "reason": "bo lubisz Larkin Poe – rock z kobiecym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-fdf5e928bd",
@@ -2994,7 +2763,7 @@
    "reason": "bo lubisz Claptona i Larkin Poe – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-2d58595626",
@@ -3005,7 +2774,7 @@
    "city": "Bielsko-Biała",
    "venue": "Cavatina Hall",
    "url": "https://www.ebilet.pl/muzyka/rock/piotr-cugowski?city=Bielsko-Biała",
-   "priceFrom": 164.05,
+   "priceFrom": 191.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/1ookwxvr/656-x-369-px-c05aa7fd-1aa3-497d-87a8-22d4eaa867dc.webp",
@@ -3015,7 +2784,7 @@
    "reason": "bo lubisz Perfect i Budkę – rockowy wokal",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-1b32d5a021",
@@ -3026,7 +2795,7 @@
    "city": "Zielona Góra",
    "venue": "Filharmonia Zielonogórska im. Tadeusza Bairda",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Zielona%20Góra",
-   "priceFrom": 135.2,
+   "priceFrom": 191.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3036,7 +2805,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-46d0db4406",
@@ -3057,7 +2826,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-fdb3631a0c",
@@ -3068,7 +2837,7 @@
    "city": "Jasionka",
    "venue": "ZEN.COM Expo Centrum Wystawienniczo Kongresowe w Jasionce",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Jasionka",
-   "priceFrom": 135.2,
+   "priceFrom": 191.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3078,7 +2847,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-05cdb4258b",
@@ -3099,7 +2868,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-01c39b0b3e",
@@ -3120,7 +2889,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-de5356249f",
@@ -3141,7 +2910,7 @@
    "reason": "bo lubisz Perfect i Budkę – rockowy wokal",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3b0451d289",
@@ -3152,7 +2921,7 @@
    "city": "Poznań",
    "venue": "Aula Artis",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Poznań",
-   "priceFrom": 120.2,
+   "priceFrom": 170.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3162,7 +2931,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d504d9bbb8",
@@ -3183,7 +2952,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-89c5f12fc1",
@@ -3204,7 +2973,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-7e3cd64bc9",
@@ -3215,7 +2984,7 @@
    "city": "Warszawa",
    "venue": "Kino Wisła",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Warszawa",
-   "priceFrom": 105.2,
+   "priceFrom": 149.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3225,7 +2994,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-ff472205af",
@@ -3246,7 +3015,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-594eeb5e66",
@@ -3267,7 +3036,7 @@
    "reason": "bo lubisz Tommy'ego Emmanuela i Santanę – gitarowa wirtuozeria",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-e5c3f50efd",
@@ -3288,7 +3057,7 @@
    "reason": "bo lubisz Tommy'ego Emmanuela i Santanę – gitarowa wirtuozeria",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-89118820ab",
@@ -3299,7 +3068,7 @@
    "city": "Koszalin",
    "venue": "Filharmonia Koszalińska im. Stanisława Moniuszki",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Koszalin",
-   "priceFrom": 180.2,
+   "priceFrom": 255.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3309,7 +3078,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-52474b9e55",
@@ -3330,7 +3099,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-528e783c69",
@@ -3351,7 +3120,7 @@
    "reason": "bo lubisz Scorpions – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-59c345dd76",
@@ -3362,7 +3131,7 @@
    "city": "Konin",
    "venue": "Centrum Wykładowo-Dydaktyczne w Koninie",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Konin",
-   "priceFrom": 165.2,
+   "priceFrom": 234.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3372,7 +3141,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-2e8ab00d66",
@@ -3383,7 +3152,7 @@
    "city": "Pruszków",
    "venue": "Centrum Kultury i Sportu w Pruszkowie",
    "url": "https://www.ebilet.pl/muzyka/pop/kasia-kowalska-koncert?city=Pruszków",
-   "priceFrom": 188.1,
+   "priceFrom": 234.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/heflh2yk/ebilet_656x369_kasia-kowalska_akustycznie-61253c64-73c5-4227-91dd-8bcf9153c0f4.webp",
@@ -3393,7 +3162,7 @@
    "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-6053d2b3ba",
@@ -3404,7 +3173,7 @@
    "city": "Łódź",
    "venue": "Sala Koncertowa Filharmonii Łódzkiej",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Łódź",
-   "priceFrom": 194.2,
+   "priceFrom": 277.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3414,7 +3183,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-babbcdd36a",
@@ -3425,7 +3194,7 @@
    "city": "Wrocław",
    "venue": "Sala Koncertowa Radia Wrocław",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Wrocław",
-   "priceFrom": 120.2,
+   "priceFrom": 170.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3435,7 +3204,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-cce29e0019",
@@ -3446,7 +3215,7 @@
    "city": "Poznań",
    "venue": "Aula Artis",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Poznań",
-   "priceFrom": 194.2,
+   "priceFrom": 277.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3456,7 +3225,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d4b741834f",
@@ -3467,7 +3236,7 @@
    "city": "Olsztyn",
    "venue": "Auditorium Maximum w OLSZTYNIE",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Olsztyn",
-   "priceFrom": 165.2,
+   "priceFrom": 234.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3477,7 +3246,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-1755857939",
@@ -3498,7 +3267,7 @@
    "reason": "bo lubisz Erica Claptona – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-52e6630571",
@@ -3509,7 +3278,7 @@
    "city": "Lublin",
    "venue": "Centrum Kongresowe Uniwersytetu Przyrodniczego",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Lublin",
-   "priceFrom": 105.2,
+   "priceFrom": 149.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3519,7 +3288,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-00df2487bc",
@@ -3530,7 +3299,7 @@
    "city": "Białystok",
    "venue": "Aula Koncertowa WSFiZ w Białymstoku",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Białystok",
-   "priceFrom": 105.2,
+   "priceFrom": 149.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3540,7 +3309,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-00089f8b17",
@@ -3551,7 +3320,7 @@
    "city": "Bydgoszcz",
    "venue": "Teatr Adria",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Bydgoszcz",
-   "priceFrom": 127.2,
+   "priceFrom": 181.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3561,7 +3330,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b670589037",
@@ -3572,7 +3341,7 @@
    "city": "Toruń",
    "venue": "Aula UMK w Toruniu",
    "url": "https://www.ebilet.pl/muzyka/rock/guitar-experience?city=Toruń",
-   "priceFrom": 68.2,
+   "priceFrom": 95.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/0l5k4x4s/656x369-19-dafa31f9-cd77-46a3-8691-ec825086c53e.webp",
@@ -3582,7 +3351,7 @@
    "reason": "bo lubisz gitarowe granie – tribute/koncert w hołdzie",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-a2075f66d6",
@@ -3593,7 +3362,7 @@
    "city": "Toruń",
    "venue": "Sala CKK Jordanki",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Toruń",
-   "priceFrom": 165.2,
+   "priceFrom": 234.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3603,7 +3372,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b81c0545ce",
@@ -3614,7 +3383,7 @@
    "city": "Białystok",
    "venue": "Aula Koncertowa WSFiZ w Białymstoku",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Białystok",
-   "priceFrom": 165.2,
+   "priceFrom": 234.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3624,7 +3393,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d7ac405fe7",
@@ -3635,7 +3404,7 @@
    "city": "Bielsko-Biała",
    "venue": "Bielskie Centrum Kultury",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Bielsko-Biała",
-   "priceFrom": 180.2,
+   "priceFrom": 255.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3645,7 +3414,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-6520da1a3a",
@@ -3656,7 +3425,7 @@
    "city": "Szczecin",
    "venue": "Filharmonia im. Mieczysława Karłowicza w Szczecinie",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Szczecin",
-   "priceFrom": 194.2,
+   "priceFrom": 277.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3666,7 +3435,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-35ea8ca70f",
@@ -3677,7 +3446,7 @@
    "city": "Wrocław",
    "venue": "Sala Koncertowa Radia Wrocław",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Wrocław",
-   "priceFrom": 224.2,
+   "priceFrom": 319.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3687,7 +3456,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d67259ec82",
@@ -3698,7 +3467,7 @@
    "city": "Gdańsk",
    "venue": "Stary Maneż",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Gdańsk",
-   "priceFrom": 194.2,
+   "priceFrom": 277.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3708,7 +3477,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-caa82b12a2",
@@ -3729,7 +3498,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-386964585",
@@ -3750,7 +3519,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – wielkie przeboje pop-rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-1047384207",
@@ -3771,7 +3540,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – wielkie przeboje pop-rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-2069207703",
@@ -3792,7 +3561,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – wielkie przeboje pop-rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b19d0c3541",
@@ -3813,7 +3582,7 @@
    "reason": "bo lubisz Scorpions i gitarowe solówki – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-907885954",
@@ -3834,7 +3603,7 @@
    "reason": "bo lubisz Bryana Adamsa i Claptona – wielkie przeboje pop-rocka",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-db2b4e27d5",
@@ -3855,7 +3624,7 @@
    "reason": "bo lubisz Scorpions i Bryana Adamsa – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-195924746",
@@ -3882,7 +3651,7 @@
     }
    ],
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "tm-1255941455",
@@ -3903,7 +3672,7 @@
    "reason": "bo lubisz Santanę – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b668e621f1",
@@ -3924,7 +3693,7 @@
    "reason": "bo lubisz Scorpions i Bryana Adamsa – klasyczny rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-02580f004b",
@@ -3945,7 +3714,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3aca817011",
@@ -3956,7 +3725,7 @@
    "city": "Płock",
    "venue": "Amfiteatr w Płocku",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Płock",
-   "priceFrom": 135.2,
+   "priceFrom": 191.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3966,7 +3735,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-eea8e8a097",
@@ -3977,7 +3746,7 @@
    "city": "Warszawa",
    "venue": "Amfiteatr Bemowo",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Warszawa",
-   "priceFrom": 187.2,
+   "priceFrom": 266.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -3987,7 +3756,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-dc3e809c28",
@@ -3998,7 +3767,7 @@
    "city": "Żywiec",
    "venue": "Żywiec Amfiteatr pod Grojcem",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Żywiec",
-   "priceFrom": 150.2,
+   "priceFrom": 213.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -4008,7 +3777,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-1b816c965b",
@@ -4019,7 +3788,7 @@
    "city": "Ostróda",
    "venue": "Amfiteatr w Ostródzie",
    "url": "https://www.ebilet.pl/muzyka/pop/urszula?city=Ostróda",
-   "priceFrom": 150.2,
+   "priceFrom": 213.9,
    "currency": "PLN",
    "soldOut": false,
    "image": "https://www.ebilet.pl/media/cms/media/4hejgtcf/656x369-13.webp",
@@ -4029,7 +3798,7 @@
    "reason": "bo lubisz Varius Manx i Lady Pank – polski pop-rock",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b4352452dd",
@@ -4050,7 +3819,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-16T08:05",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b10f3dc5c8",
@@ -4071,7 +3840,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-f5113dccfa",
@@ -4092,7 +3861,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-3dd9cff9c1",
@@ -4113,7 +3882,7 @@
    "reason": "bo lubisz Claptona i Mayera – gitarowa klasyka",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-040b0d2f9c",
@@ -4134,7 +3903,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-d761899ae7",
@@ -4155,7 +3924,7 @@
    "reason": "bo lubisz Claptona i Mayera – gitarowa klasyka",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-10705212fc",
@@ -4176,7 +3945,7 @@
    "reason": "bo lubisz Claptona i Mayera – gitarowa klasyka",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b714706c01",
@@ -4197,7 +3966,7 @@
    "reason": "bo lubisz Claptona i Mayera – gitarowa klasyka",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-765009f543",
@@ -4218,7 +3987,7 @@
    "reason": "bo lubisz Claptona i Mayera – gitarowa klasyka",
    "status": "",
    "firstSeen": "2026-11-19T08:04",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-4b4c9c0d6e",
@@ -4239,7 +4008,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-2aa4c4b923",
@@ -4260,7 +4029,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-7f33db0c4e",
@@ -4281,7 +4050,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-23T08:11",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-e066b9dd81",
@@ -4302,7 +4071,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-0c9cf4d46f",
@@ -4323,7 +4092,7 @@
    "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
    "status": "",
    "firstSeen": "2026-11-30T08:02",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-b59dde91b4",
@@ -4344,7 +4113,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-05T08:20",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-34590a9ca3",
@@ -4365,7 +4134,28 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-09T08:32",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
+  },
+  {
+   "id": "eb-1f6ac7165b",
+   "artist": "Lady Pank",
+   "title": "Lady Pank",
+   "date": "2028-01-22",
+   "time": "19:00",
+   "city": "Gliwice",
+   "venue": "PreZero Arena Gliwice",
+   "url": "https://www.ebilet.pl/muzyka/rock/lady-pank?city=Gliwice",
+   "priceFrom": 170.9,
+   "currency": "PLN",
+   "soldOut": false,
+   "image": "https://www.ebilet.pl/media/cms/media/kremwl5c/656-x-369-px-9.webp",
+   "source": "eBilet.pl",
+   "score": 10,
+   "group": "moi",
+   "reason": "bo lubisz Lady Pank – wykonawca z Twojej listy",
+   "status": "",
+   "firstSeen": "2026-12-03T07:56",
+   "lastSeen": "2026-12-03T07:56"
   },
   {
    "id": "eb-941b98f8ba",
@@ -4386,7 +4176,7 @@
    "reason": "bo lubisz Lady Pank – polska klasyka",
    "status": "",
    "firstSeen": "2026-11-23T08:11",
-   "lastSeen": "2026-11-30T08:02"
+   "lastSeen": "2026-12-03T07:56"
   }
  ],
  "archive": [
@@ -4414,6 +4204,29 @@
    "archiveReason": "zniknął ze strony sprzedawcy"
   },
   {
+   "id": "eb-7862641556",
+   "artist": "IRA Romantycznie",
+   "title": "IRA Romantycznie",
+   "date": "2027-03-07",
+   "time": "19:00",
+   "city": "Lublin",
+   "venue": "Centrum Spotkania Kultur",
+   "url": "https://www.ebilet.pl/muzyka/rock/ira-romantycznie?city=Lublin",
+   "priceFrom": 181.9,
+   "currency": "PLN",
+   "soldOut": false,
+   "image": "https://www.ebilet.pl/media/cms/media/fqfd2ind/656-x-369-px-16-f811c3ee-a3a6-4cb8-88ff-a9b0fec30866.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Lady Pank – polski rock lat 90.",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
    "id": "eb-d8ff1a44b9",
    "artist": "IRA Romantycznie",
    "title": "IRA Romantycznie",
@@ -4434,6 +4247,98 @@
    "firstSeen": "2026-11-03T11:22",
    "lastSeen": "2026-11-16T08:05",
    "archivedAt": "2026-11-23",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
+   "id": "eb-273708d0f6",
+   "artist": "OBYWATELE REPUBLIKI",
+   "title": "OBYWATELE REPUBLIKI",
+   "date": "2027-01-25",
+   "time": "19:00",
+   "city": "Szczecin",
+   "venue": "Filharmonia im. Mieczysława Karłowicza w Szczecinie",
+   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Szczecin",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
+   "id": "eb-e92fff0ea8",
+   "artist": "OBYWATELE REPUBLIKI",
+   "title": "OBYWATELE REPUBLIKI",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "city": "Kraków",
+   "venue": "ICE Kraków Congress Centre",
+   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Kraków",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
+   "id": "eb-a410a12eea",
+   "artist": "OBYWATELE REPUBLIKI",
+   "title": "OBYWATELE REPUBLIKI",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "city": "Lublin",
+   "venue": "Centrum Spotkania Kultur",
+   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Lublin",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
+   "id": "eb-03d1de208d",
+   "artist": "OBYWATELE REPUBLIKI",
+   "title": "OBYWATELE REPUBLIKI",
+   "date": "2027-01-10",
+   "time": "19:00",
+   "city": "Gdańsk",
+   "venue": "Stary Maneż",
+   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Gdańsk",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
    "archiveReason": "zniknął ze strony sprzedawcy"
   },
   {
@@ -4483,6 +4388,52 @@
    "archiveReason": "zniknął ze strony sprzedawcy"
   },
   {
+   "id": "eb-f5edd6ad44",
+   "artist": "OBYWATELE REPUBLIKI",
+   "title": "OBYWATELE REPUBLIKI",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "city": "Warszawa",
+   "venue": "Klub Stodoła",
+   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Warszawa",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
+   "id": "eb-867da3b459",
+   "artist": "OBYWATELE REPUBLIKI",
+   "title": "OBYWATELE REPUBLIKI",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "city": "Poznań",
+   "venue": "Klub Tama",
+   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Poznań",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
    "id": "eb-19bcd90d60",
    "artist": "Guitar Experience - największe gitarowe przeboje",
    "title": "Guitar Experience - największe gitarowe przeboje",
@@ -4506,26 +4457,26 @@
    "archiveReason": "zniknął ze strony sprzedawcy"
   },
   {
-   "id": "eb-a76957569e",
-   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
-   "date": "2026-12-06",
-   "time": "16:30",
-   "city": "Warszawa",
-   "venue": "Teatr Polski w Warszawie",
-   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Warszawa",
-   "priceFrom": 319.9,
+   "id": "eb-71f4624553",
+   "artist": "OBYWATELE REPUBLIKI",
+   "title": "OBYWATELE REPUBLIKI",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "city": "Łódź",
+   "venue": "Teatr Muzyczny w Łodzi",
+   "url": "https://www.ebilet.pl/muzyka/rock/obywatele-republiki?city=Łódź",
+   "priceFrom": null,
    "currency": "PLN",
-   "soldOut": false,
-   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/mshjwa23/656x369-3-0155e8e2-d0a2-4e98-b78b-084ab06c3ee9.webp",
    "source": "eBilet.pl",
    "score": 7,
    "group": "podobne",
-   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
+   "reason": "bo lubisz Perfect i Lady Pank – muzyka Republiki",
    "status": "",
    "firstSeen": "2026-11-03T11:22",
-   "lastSeen": "2026-11-09T08:32",
-   "archivedAt": "2026-11-12",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
    "archiveReason": "zniknął ze strony sprzedawcy"
   },
   {
@@ -4575,6 +4526,29 @@
    "archiveReason": "zniknął ze strony sprzedawcy"
   },
   {
+   "id": "eb-ce7283c24f",
+   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "city": "Warszawa",
+   "venue": "Teatr Polski w Warszawie",
+   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Warszawa",
+   "priceFrom": 341.9,
+   "currency": "PLN",
+   "soldOut": false,
+   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
+   "status": "",
+   "firstSeen": "2026-11-12T08:21",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
    "id": "tm-1653961225",
    "artist": "Dżem",
    "title": "Dżem",
@@ -4596,6 +4570,98 @@
    "lastSeen": "2026-11-19T08:04",
    "archivedAt": "2026-11-23",
    "archiveReason": "zniknął ze strony sprzedawcy"
+  },
+  {
+   "id": "eb-e97548940a",
+   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "city": "Szczecin",
+   "venue": "Filharmonia im. Mieczysława Karłowicza w Szczecinie",
+   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Szczecin",
+   "priceFrom": 287.9,
+   "currency": "PLN",
+   "soldOut": false,
+   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "odbył się"
+  },
+  {
+   "id": "eb-b752ed7970",
+   "artist": "Patrycja Markowska: 25 lat na scenie",
+   "title": "Patrycja Markowska: 25 lat na scenie",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "city": "Toruń",
+   "venue": "Sala CKK Jordanki",
+   "url": "https://www.ebilet.pl/muzyka/pop/patrycja-markowska?city=Toruń",
+   "priceFrom": 194.2,
+   "currency": "PLN",
+   "soldOut": false,
+   "image": "https://www.ebilet.pl/media/cms/media/cachswok/656x369_eb_patrycja-markowska-25-lat-na-scenie-a20944bf-d167-43e5-817d-1f0504ecb365.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "odbył się"
+  },
+  {
+   "id": "eb-62fae07fa2",
+   "artist": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "title": "Anita Lipnicka | Trasa jubileuszowa: 30 lat \"Wszystko się może zdarzyć\"",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "city": "Poznań",
+   "venue": "Teatr Wielki im. Stanisława Moniuszki w Poznaniu",
+   "url": "https://www.ebilet.pl/muzyka/pop/anita-lipnicka?city=Poznań",
+   "priceFrom": null,
+   "currency": "PLN",
+   "soldOut": true,
+   "image": "https://www.ebilet.pl/media/cms/media/i31jwyhr/bilet_656x369px.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Varius Manx – polski pop-rock z mocnym wokalem",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "odbył się"
+  },
+  {
+   "id": "eb-45d8f98c84",
+   "artist": "Jethro Tull „The Curiosity Tour”",
+   "title": "Jethro Tull „The Curiosity Tour”",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "city": "Zabrze",
+   "venue": "Dom Muzyki i Tańca",
+   "url": "https://www.ebilet.pl/muzyka/rock/jethro-tull?city=Zabrze",
+   "priceFrom": 292.9,
+   "currency": "PLN",
+   "soldOut": false,
+   "image": "https://www.ebilet.pl/media/cms/media/42lpjfhs/jt-2026-baner-eb-656x369-c6b68ea6-1cda-410b-bf3d-5cdd764ebefe.webp",
+   "source": "eBilet.pl",
+   "score": 7,
+   "group": "podobne",
+   "reason": "bo lubisz Scorpions – klasyczny rock",
+   "status": "",
+   "firstSeen": "2026-11-03T11:22",
+   "lastSeen": "2026-11-30T08:02",
+   "archivedAt": "2026-12-03",
+   "archiveReason": "odbył się"
   },
   {
    "id": "eb-698172b4de",
