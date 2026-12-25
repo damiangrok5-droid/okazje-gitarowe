@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T07:15+00:00",
+  "updated": "2026-12-25T07:21+00:00",
   "fx": {
    "EUR": 4.4026,
    "USD": 3.9293,
@@ -22,18 +22,18 @@
   "sources": {
    "OLX.pl": "OK (publiczne API ofert)",
    "Reverb": "OK (publiczne API, filtr: sprzedawcy z UE)",
-   "Kleinanzeigen": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami, sprawdzono 2026-12-24)",
-   "Allegro": "zablokowane (HTTP 403, sprawdzono 2026-12-24)",
-   "eBay": "wyłączone – brak kluczy eBay Browse API (EBAY_CLIENT_ID / EBAY_CLIENT_SECRET); strony eBay zwracają HTTP 403 (sprawdzono 2026-12-24)",
-   "Marktplaats.nl": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 674 ogłoszeń w puli wyceny), w zestawieniu: 0",
-   "2dehands.be": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 258 ogłoszeń w puli wyceny), w zestawieniu: 0",
+   "Kleinanzeigen": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami, sprawdzono 2026-12-25)",
+   "Allegro": "zablokowane (HTTP 403, sprawdzono 2026-12-25)",
+   "eBay": "wyłączone – brak kluczy eBay Browse API (EBAY_CLIENT_ID / EBAY_CLIENT_SECRET); strony eBay zwracają HTTP 403 (sprawdzono 2026-12-25)",
+   "Marktplaats.nl": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 715 ogłoszeń w puli wyceny), w zestawieniu: 0",
+   "2dehands.be": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 266 ogłoszeń w puli wyceny), w zestawieniu: 0",
    "willhaben.at": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 916 ogłoszeń w puli wyceny), w zestawieniu: 5",
-   "Blocket.se": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 1365 ogłoszeń w puli wyceny), w zestawieniu: 10",
-   "Tori.fi": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 1002 ogłoszeń w puli wyceny), w zestawieniu: 3",
-   "DBA.dk": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 1380 ogłoszeń w puli wyceny), w zestawieniu: 2",
-   "Bazoš.cz": "OK – publiczne strony wyszukiwania (25/33 zapytań z wynikami; pozostałe 8 – HTTP 404 = brak wyników; 95 ogłoszeń w puli wyceny), w zestawieniu: 0",
-   "Bazoš.sk": "OK – publiczne strony wyszukiwania (29/33 zapytań z wynikami; pozostałe 4 – HTTP 404 = brak wyników; 129 ogłoszeń w puli wyceny), w zestawieniu: 0",
-   "Allegro Lokalnie": "OK – publiczne strony wyszukiwania (8/33 zapytań z wynikami; pozostałe 25 – HTTP 429 = limit zapytań, pominięte bez ponawiania; 14 ogłoszeń w puli wyceny), w zestawieniu: 0",
+   "Blocket.se": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 1364 ogłoszeń w puli wyceny), w zestawieniu: 10",
+   "Tori.fi": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 999 ogłoszeń w puli wyceny), w zestawieniu: 3",
+   "DBA.dk": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 1383 ogłoszeń w puli wyceny), w zestawieniu: 3",
+   "Bazoš.cz": "OK – publiczne strony wyszukiwania (25/33 zapytań z wynikami; pozostałe 8 – HTTP 404 = brak wyników; 94 ogłoszeń w puli wyceny), w zestawieniu: 0",
+   "Bazoš.sk": "OK – publiczne strony wyszukiwania (29/33 zapytań z wynikami; pozostałe 4 – HTTP 404 = brak wyników; 130 ogłoszeń w puli wyceny), w zestawieniu: 0",
+   "Allegro Lokalnie": "OK – publiczne strony wyszukiwania (11/33 zapytań z wynikami; pozostałe 22 – HTTP 429 = limit zapytań, pominięte bez ponawiania; 20 ogłoszeń w puli wyceny), w zestawieniu: 0",
    "Sprzedajemy.pl": "OK – publiczne strony wyszukiwania (33/33 zapytań z wynikami; 25 ogłoszeń w puli wyceny), w zestawieniu: 0"
   },
   "skipped": [
@@ -290,14 +290,23 @@
    "Gibson Les Paul Classic 2014 120th Anniversary (Kleinanzeigen 3603819533, 1 350 €) – NUR ABHOLUNG – nie dodano (23.12)",
    "Fender Custom Shop NOS 1960s Strat (Kleinanzeigen 3605583040, 2 500 €) – brak wysyłki – nie dodano (23.12)",
    "Fender American Ultra II Meteora (Kleinanzeigen 3605689917) – brak wystarczającej puli porównań dla Meteory (tylko Telecastery) – nie dodano (23.12)",
-   "23.12: szybka tura OLX/Reverb/Kleinanzeigen (33 zapytania); pozostałe serwisy z puli wycen z poprzednich tur; FINN nie używany; eBay brak kluczy",
    "Fender Custom Shop '69 Reissue Stratocaster Closet Classic (willhaben 1455913659, 2 400 €, Landeck AT) – ten sam egzemplarz co aktywna oferta reverb-106022126 (identyczny opis) – nie dodano drugi raz (24.12)",
    "Music Man JP7 2001 NOS (Kleinanzeigen 3606322158, 1 990 €, RJV Guitars) – pula JP7 wymieszana z BFR/limitowanymi, wcześniej odrzucane z powodu zbyt małej liczby porównań JP7 – brak rzetelnej wyceny, nie dodano (24.12)",
    "Gibson Les Paul Traditional „opgraderet” (DBA 15444833, 17 500 DKK) – „Sendes ikke” (brak wysyłki), zmodyfikowana – nie dodano (24.12)",
    "G&L Asat Classic USA (willhaben 1629988873, 1 250 €, Wiedeń) – „kein Versand” (brak wysyłki) – nie dodano (24.12)",
    "Fender American Vintage II '63 Telecaster Surf Green (DBA 27789606, 12 500 DKK) – tylko 4 porównywalne oferty AVII '63 Tele – za mało do wyceny (24.12)",
    "Gibson SG Standard '61 2020 (Kleinanzeigen 3606582574, 1 300 €) – ponowne wystawienie 3603273521, ok. 9% pod medianą 46 ofert SG Standard '61 – poniżej progu 10% (24.12)",
-   "24.12: pełne wyszukiwanie OLX/Reverb/Kleinanzeigen (po 33/33 zapytań) oraz Blocket, willhaben, DBA, Tori, Allegro Lokalnie, Marktplaats, 2dehands, Bazoš, Sprzedajemy (sources/extra.py); Allegro Lokalnie HTTP 429 w 25 z 33 zapytań; OLX: API pojedynczej oferty HTTP 200 (24.12); FINN nie używany; eBay brak kluczy"
+   "23.12: szybka tura OLX/Reverb/Kleinanzeigen (33 zapytania); pozostałe serwisy z puli wycen z poprzednich tur; FINN nie używany; eBay brak kluczy",
+   "24.12: pełne wyszukiwanie OLX/Reverb/Kleinanzeigen (po 33/33 zapytań) oraz Blocket, willhaben, DBA, Tori, Allegro Lokalnie, Marktplaats, 2dehands, Bazoš, Sprzedajemy (sources/extra.py); Allegro Lokalnie HTTP 429 w 25 z 33 zapytań; OLX: API pojedynczej oferty HTTP 200 (24.12); FINN nie używany; eBay brak kluczy",
+   "Gibson Flying V Faded 2007 Worn White z EMG (DBA 27861163, 11 500 DKK) – cena całkowita ok. 7 040 zł, powyżej mediany porównywalnych Faded/Worn (ok. 6 380 zł) – brak okazji (25.12)",
+   "Gibson ES-335 Dot Sixties Cherry 2022 (Kleinanzeigen 3606767901, 2 499 €, sklep; ten sam egzemplarz na Reverb 106172329 za 2 749 €) – ok. 8% pod medianą 17 ofert ES-335 Sixties/60s – poniżej progu 10% (25.12)",
+   "Fender American Professional II Stratocaster Olympic White, Plek + locking tunery (Kleinanzeigen 3606773960, 1 144 €, Göppingen) – kolejne ogłoszenie tego samego sprzedawcy co aktywne ka-3574828444, ka-3596975762 i ka-3569902298 (ten sam identyfikator sprzedawcy) – nie dodano drugi raz (25.12)",
+   "Jackson USA JJ1 Korina 1998 (Reverb 106117262, 1 690 € + 123 € wysyłki, Barcelona) – tylko pojedyncze, niejednorodne porównania JJ – brak rzetelnej wyceny (25.12)",
+   "Gibson Les Paul Axcess Custom Shop Floyd Rose (Kleinanzeigen 3606923543, 2 600 €) – zdjęcia przykładowe z internetu, gitara u lutnika – nie da się zweryfikować egzemplarza (25.12)",
+   "Gibson SG Standard Black (Kleinanzeigen 3606802427, 1 000 € z wysyłką) – cena całkowita ok. 4 400 zł, poniżej budżetu 5 000 zł (25.12)",
+   "Fender American Professional II Telecaster (willhaben 1131332043, 1 500 €) – wymieniony gryf, klucze i pickguard – modyfikacje (25.12)",
+   "Pozostałe nowe ogłoszenia z 24–25.12 (m.in. Gibson LP Standard 1990/2005, LP Double Trouble, ES-335, Music Man JP6/Luke 3, PRS S2 Singlecut, Ibanez J.Custom, Rickenbacker 650E/660, willhaben American Deluxe Tele i LP Standard 1994) – w okolicach lub powyżej mediany porównań albo poniżej progu (25.12)",
+   "25.12: pełne wyszukiwanie OLX/Reverb/Kleinanzeigen (po 33 zapytania) oraz Blocket, willhaben, DBA, Tori, Allegro Lokalnie, Marktplaats, 2dehands, Bazoš, Sprzedajemy (sources/extra.py); Allegro Lokalnie HTTP 429 w 22 z 33 zapytań; OLX: API pojedynczej oferty HTTP 403 (25.12), ceny ofert OLX spoza wyników wyszukiwania sprawdzone na publicznych stronach ogłoszeń; FINN nie używany; eBay brak kluczy"
   ],
   "removed": [
    {
@@ -1422,15 +1431,65 @@
     "oldDeal": 17.6,
     "newDeal": 19.1,
     "date": "2026-12-24T07:15+00:00"
+   },
+   {
+    "id": "ka-3543548463",
+    "title": "Gibson SG Standard Ebony (2021)",
+    "note": "Kleinanzeigen: obniżka ceny 1 049 → 1 000 € (sprawdzono na stronie ogłoszenia 25.12; wcześniej 1 099 → 1 049 €)",
+    "old": 4838,
+    "new": 4623,
+    "oldDeal": 26.6,
+    "newDeal": 29.8,
+    "date": "2026-12-25T07:21+00:00"
+   },
+   {
+    "id": "ka-3575203039",
+    "title": "Suhr Classic JM HH 3-Tone Sunburst z gigbagiem Suhr",
+    "note": "Kleinanzeigen: obniżka ceny 2 220 → 2 120 € (sprawdzono na stronie ogłoszenia 25.12; wcześniej 2 350 → 2 280 → 2 220 €)",
+    "old": 9906,
+    "new": 9466,
+    "oldDeal": 24.8,
+    "newDeal": 28.1,
+    "date": "2026-12-25T07:21+00:00"
+   },
+   {
+    "id": "ka-3584517852",
+    "title": "Suhr Classic T Antique P90 3-Tone Sunburst, oryginalny futerał + spec sheet",
+    "note": "Kleinanzeigen: obniżka ceny 2 370 → 2 350 € (sprawdzono na stronie ogłoszenia 25.12; wcześniej 2 390 → 2 370 €)",
+    "old": 10654,
+    "new": 10566,
+    "oldDeal": 21.4,
+    "newDeal": 22.1,
+    "date": "2026-12-25T07:21+00:00"
+   },
+   {
+    "id": "ka-3585581649",
+    "title": "G&L Legacy USA (2010) Fullerton Red",
+    "note": "Kleinanzeigen: obniżka ceny 1 100 → 990 € (sprawdzono na stronie ogłoszenia 25.12)",
+    "old": 5063,
+    "new": 4579,
+    "oldDeal": 20.6,
+    "newDeal": 28.2,
+    "date": "2026-12-25T07:21+00:00"
+   },
+   {
+    "id": "ka-3565389449",
+    "title": "Fender American Professional II Stratocaster HSS Mercury",
+    "note": "Kleinanzeigen: obniżka ceny 1 350 → 1 345 € (sprawdzono na stronie ogłoszenia 25.12; wcześniej 1 399 → 1 350 €)",
+    "old": 6164,
+    "new": 6141,
+    "oldDeal": 15.8,
+    "newDeal": 16.1,
+    "date": "2026-12-25T07:21+00:00"
    }
   ],
   "lifecycle": {
-   "checked": 103,
-   "ended": 2,
+   "checked": 105,
+   "ended": 0,
    "outage": [
     "OLX"
    ],
-   "at": "2026-12-24T07:15+00:00"
+   "at": "2026-12-25T07:21+00:00"
   }
  },
  "offers": [
@@ -1500,7 +1559,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: klasyczny Soloist USA z gryfem przez korpus i Floyd Rose – po ustawieniu może być świetnym instrumentem do ostrego grania, ale wymaga pracy (brak środkowego przetwornika, brakujące podkładki, zużyta główka pręta). Odsprzedaż: ok. 53% pod medianą 16 używanych Jackson USA Soloist/Dinky w Europie (premium – próg 10%), lecz wycena dotyczy egzemplarzy oryginalnych – modyfikacje i stan mocno obniżają realną wartość i płynność. Ryzyko: tylko odbiór daleko na północy Niemiec; sprawdzić pręt i progi na miejscu; liczyć się z kosztem lutnika i części.",
    "firstSeen": "2026-11-19T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Jackson",
@@ -1577,7 +1636,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Axis Super Sport – wygodny korpus z kolcem z topem z klonu pikowanego, gryf z prostokątnym (4+2) układem kluczy, przetworniki HH i tremolo Music Man; egzemplarz grany tylko w domu. Odsprzedaż: ok. 48% pod medianą 25 używanych Music Man Axis w Europie (premium – próg 10%); Axis to poszukiwany model z linii EVH/Music Man. Ryzyko: cena wyraźnie niższa niż rynek – na rynku krążą podróbki Axis, więc przed zakupem poprosić o numer seryjny (weryfikacja w Ernie Ball Music Man), zdjęcia płytki z tyłu gryfu i elektroniki, a najlepiej obejrzeć osobiście; prywatny sprzedawca bez gwarancji, płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-26T07:18+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Music Man",
@@ -1654,7 +1713,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: vintage'owy Schecter z USA, tele z humbuckerami. Odsprzedaż: ok. 47% pod medianą 18 używanych Schecterów USA, ale vintage z lat 80. sprzedaje się wolniej i ma szeroki rozrzut cen. To ten sam egzemplarz i ta sama cena co wcześniejsze ogłoszenie willhaben 1190964252 (zakończone 30.10, teraz wystawione ponownie 12.11). Najpierw numer seryjny i zdjęcia elektroniki; wysyłka z Wiednia do uzgodnienia.",
    "firstSeen": "2026-11-13T07:36+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Tele / T",
    "brand": "Schecter",
@@ -1739,7 +1798,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: amerykański Charvel San Dimas – szybki gryf, dwa humbuckery z rozłączaniem cewek i mostek z mikrostroikami, gitara do rocka i metalu. Odsprzedaż: ok. 46% pod medianą 6 używanych Charveli USA (głównie USA Select) w Europie (premium – próg 10%); duży bufor. Ryzyko: mostek nieoryginalny (Floyd Rose wymieniony na Schaller Lockmeister, w opisie brak informacji o oryginalnym mostku), odpryski lakieru z tyłu, brak roku i serii w opisie – poprosić o numer seryjny i zdjęcia; prywatny sprzedawca, płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-15T07:21+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Charvel",
@@ -1947,7 +2006,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 8340.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 41 porównywalnych używanych ofert (Reverb 13, OLX 6, Blocket 6, Kleinanzeigen 5, Marktplaats 3, DBA 3, 2dehands 2, willhaben 2, Tori 1), zakres 3520–22140 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 41 porównywalnych używanych ofert (Reverb 13, OLX 6, Blocket 6, Kleinanzeigen 5, Marktplaats 3, DBA 3, 2dehands 2, willhaben 2, Tori 1), zakres 3520–22140 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Tori – podobne ogłoszenia",
@@ -1986,7 +2045,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: klasyczny V z gryfem z lat 60. – świetny do rocka i metalu. Odsprzedaż: ok. 38% pod medianą używanych Flying V (USA), ale kształt ma węższe grono kupców. Wysyłka z Finlandii do uzgodnienia.",
    "firstSeen": "2026-10-26T21:27+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -2072,7 +2131,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: ta sama platforma co S2 McCarty 594 z OLX – menzura 24,594\", 58/15 S z rozłączaniem cewek, lekka (3,38 kg). Odsprzedaż: ok. 36% pod medianą używanych S2 594 w UE, a cena jest jeszcze do negocjacji. Ryzyko: prywatna sprzedaż przez granicę bez 'Sicher bezahlen' i tylko gigbag – płatność z ochroną lub odbiór osobisty, poprosić o numer seryjny.",
    "firstSeen": "2026-10-26T07:17+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Double-cut (PRS)",
    "brand": "PRS",
@@ -2312,7 +2371,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: współczesna Flying V z USA ze stosunkowo wąskim, nowoczesnym gryfem; elektronika sprawna, progi bardzo dobre. Odsprzedaż: ok. 32% pod medianą 46 używanych Gibson Flying V (bez Custom Shop, reedycji '58/'67 i sygnatur) w Europie (premium – próg 10%). Ryzyko: przetwornik przy mostku (Burstbucker 60s) może nie być fabryczny dla tego rocznika – zapytać o oryginalność elektroniki i numer seryjny; ślady na lakierze; płacić przez PayLivery.",
    "firstSeen": "2026-11-22T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -2397,7 +2456,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: japońska ESP E-II Eclipse (single cut, mahoń) z aktywnymi EMG 60/81 – egzemplarz z 2025 r., ustawiony z bardzo niską akcją. Odsprzedaż: ok. 31% pod medianą 20 używanych ESP E-II Eclipse w Europie (premium – próg 10%). Ryzyko: prywatny sprzedawca, ślady gry z tyłu i przy potencjometrach – poprosić o zdjęcia i numer seryjny; tylko ubezpieczona paczka i płatność z ochroną kupującego.",
    "firstSeen": "2026-12-10T07:16+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "ESP",
@@ -2506,7 +2565,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: amerykański CE24 – 24 progi, tremolo PRS, wygodny gryf, przetworniki 57/08 z wyższej półki niż w seriach S2/SE. Odsprzedaż: ok. 31% pod medianą porównywalnych używanych CE24 w PL/UE, a cena właśnie spadła i nadal jest do negocjacji; CE24 sprzedaje się nieco wolniej niż Custom 24, stąd płynność 7. Ryzyko: prywatna sprzedaż przez granicę bez 'Sicher bezahlen' i bez rękojmi – poprosić o numer seryjny (weryfikacja roku i modelu), zdjęcia progów, płacić z ochroną lub odebrać osobiście.",
    "firstSeen": "2026-10-26T17:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Double-cut (PRS)",
    "brand": "PRS",
@@ -2592,7 +2651,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: G6120 Setzer Hot Rod to uproszczony (jeden przełącznik, Master Volume) hollowbody Gretscha z Bigsby, a TV Jones Classic to cenione przetworniki w stylu Filter'Tron. Odsprzedaż: ok. 30% pod medianą 9 używanych Gretschy Brian Setzer w Europie; rynek Gretscha jest węższy niż Gibsona/Fendera. Ryzyko: wymienione przetworniki i mechaniki (brak informacji o oryginałach), prywatny sprzedawca bez rękojmi – płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-01T17:35+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "Gretsch",
@@ -2851,7 +2910,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Les Paul Classic z gryfem Slim Taper, przetwornikami '57 Classic/'57 Classic Plus i blokowanymi Groverami – klasyczne brzmienie LP przy wygodniejszym gryfie; stan jak nowa z oryginalnym futerałem. Odsprzedaż: ok. 30% pod medianą 89 używanych Gibson Les Paul Classic w Europie (premium – próg 10%); LP Classic to jeden z najpłynniejszych Gibsonów. Ryzyko: prywatny sprzedawca w Szwecji, wysyłkę do PL i płatność z ochroną trzeba uzgodnić; poprosić o numer seryjny i zdjęcia główki (pęknięcia).",
    "firstSeen": "2026-12-11T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -2869,6 +2928,98 @@
      "dealPct": 18.4
     }
    ]
+  },
+  {
+   "id": "ka-3543548463",
+   "source": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gibson-sg-standard-ebony-schwarz-2021/3543548463-74-4856",
+   "title": "Gibson SG Standard Ebony (2021)",
+   "originalTitle": "Gibson SG Standard Ebony (schwarz) 2021",
+   "description": "SG Standard 2021, Ebony, technicznie bez zarzutu, mały odprysk lakieru z boku (zdjęcie w ogłoszeniu). Oryginalne akcesoria i Gibson Premium Soft Shell Case, nowe struny. Cena do negocjacji (VB), sprzedawca prywatny od 2022.",
+   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b9c03bf-9f3b-450a-abb0-e82ee634e7a6?rule=$_59.JPG",
+   "condition": "Dobry, mały odprysk lakieru z boku",
+   "listingType": "kup teraz / ogłoszenie",
+   "auctionEnd": null,
+   "location": "35781 Weilburg, DE",
+   "currency": "EUR",
+   "priceOriginal": 1000.0,
+   "shippingOriginal": 50,
+   "price": {
+    "cena": 4403,
+    "wysylka": 220,
+    "clo": 0,
+    "vat": 0,
+    "oplaty": 0,
+    "razem": 4623
+   },
+   "shippingNote": "Założenie: DHL Paket DE→PL z ubezpieczeniem ok. 50 €; sprzedawca podaje 'Versand möglich', wysyłkę do Polski trzeba potwierdzić.",
+   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
+   "marketValue": 6590,
+   "valueVerified": true,
+   "valueMethod": "Mediana 51 porównywalnych używanych ofert (OLX 15, Reverb 28, Kleinanzeigen 8), zakres 4400–34000 zł",
+   "valueSources": [
+    {
+     "label": "Reverb – używane w UE",
+     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=gibson%20sg%20standard&condition=used"
+    },
+    {
+     "label": "OLX – podobne ogłoszenia",
+     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-gibson-sg-standard/"
+    },
+    {
+     "label": "Reverb: Gibson SG Standard Ebony 2010 (6588 zł)",
+     "url": "https://reverb.com/item/102291280-gibson-sg-standard-ebony-2010"
+    },
+    {
+     "label": "OLX: Gibson SG Standard 2025 (6666 zł)",
+     "url": "https://www.olx.pl/d/oferta/gibson-sg-standard-2025-CID751-ID1cGLxK.html"
+    },
+    {
+     "label": "OLX: Gibson sg standard (6500 zł)",
+     "url": "https://www.olx.pl/d/oferta/gibson-sg-standard-CID751-ID14Y2BL.html"
+    }
+   ],
+   "dealPct": 29.8,
+   "validTo": null,
+   "postedOrSince": null,
+   "scores": {
+    "cena": 8,
+    "stan": 6,
+    "sprzedawca": 6,
+    "oryginalnosc": 8,
+    "grywalnosc": 8,
+    "plynnosc": 9,
+    "wysylka": 5
+   },
+   "overall": 7.5,
+   "verdict": "polecam",
+   "reasoning": "Gra: SG Standard z 490R/490T, lekki i wygodny. Odsprzedaż: SG Standard sprzedaje się szybko, cena ok. 30% pod medianą zostawia zapas mimo odprysku. Ryzyko: prywatna sprzedaż przez granicę – tylko płatność z ochroną lub odbiór osobisty.",
+   "firstSeen": "2026-10-25T22:36+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
+   "status": "aktywne",
+   "type": "SG",
+   "brand": "Gibson",
+   "descFetched": "2026-11-02T07:36Z",
+   "descStatus": "OK",
+   "descOrig": "Ich verkaufe meine Gibson SG Standard in Ebony (schwarz) - Baujahr 2021.\n\nDie Gitarre ist technisch einwandfrei und insgesamt in einem guten Zustand.\n\nEhrlicher Hinweis: Es gibt einen kleinen Lackabplatzer an der Seite (siehe Detailfoto). Er ist rein kosmetisch, fällt an dieser Stelle kaum auf und beeinträchtigt das Spielen nicht.\n\nDas originale Zubehör ist dabei (siehe Foto). Dazu gebe ich noch einen Satz neue Ernie Ball Saiten.\n\nInbegriffen ist der Original Gibson Premium Soft Shell Case (Braun) – hochwertig und super Zustand.\n\nDie Gitarre kann gerne vor Ort begutachtet und über einen Verstärker angespielt werden.\nPrivatverkauf.\nDer Verkauf erfolgt unter Ausschluss jeglicher Gewährleistung. Keine Rücknahme.\n\nBei Fragen gerne melden.\n\nSpecs der Gitarre laut Hersteller:\n\nKorpus: Mahagoni\nHals: Mahagoni\nGriffbrett: Palisander (Dalbergia latifolia)\nTrapez Griffbretteinlagen\nweißes Griffbrettbinding\nHalsprofil: Rounded\nMensur: 628 mm\nSattelbreite: 43 mm\nGraph Tech Sattel\n22 Medium Bünde\nTonabnehmer: 490R (Hals) und 490T (Steg) Humbucker\n2 Volume- und 2 Tonregler\nAluminium Tuneomatic Steg\nAluminium Stop Bar\nGrover Mechaniken\nFarbe: Ebony\ninkl. Soft Shell Case\nmade in USA",
+   "descLang": "de",
+   "descPl": "Sprzedaję mojego Gibsona SG Standard w kolorze Ebony (czarny) – rocznik 2021.\n\nGitara jest technicznie bez zarzutu i ogólnie w dobrym stanie.\n\nUczciwa uwaga: z boku jest mały odprysk lakieru (patrz zdjęcie szczegółu). Jest czysto kosmetyczny, w tym miejscu prawie niewidoczny i nie wpływa na grę.\n\nOryginalne akcesoria są w zestawie (patrz zdjęcie). Dodatkowo dorzucam komplet nowych strun Ernie Ball.\n\nW zestawie oryginalny Gibson Premium Soft Shell Case (brązowy) – wysokiej jakości i w super stanie.\n\nGitarę można obejrzeć na miejscu i zagrać na niej przez wzmacniacz.\nSprzedaż prywatna.\nSprzedaż odbywa się z wyłączeniem wszelkiej rękojmi. Bez zwrotów.\n\nW razie pytań proszę pisać.\n\nSpecyfikacja gitary według producenta:\n\nKorpus: mahoń\nGryf: mahoń\nPodstrunnica: palisander (Dalbergia latifolia)\nWkładki trapezowe\nBiałe obszycie (binding) podstrunnicy\nProfil gryfu: Rounded\nMenzura: 628 mm\nSzerokość siodełka: 43 mm\nSiodełko Graph Tech\n22 progi Medium\nPrzetworniki: humbuckery 490R (gryf) i 490T (mostek)\n2 potencjometry głośności i 2 tonu\nAluminiowy mostek Tuneomatic\nAluminiowy Stop Bar\nKlucze Grover\nKolor: Ebony\nw zestawie Soft Shell Case\nmade in USA",
+   "descPlKey": "ka-3543548463:7bfc3305f952",
+   "priceHistory": [
+    {
+     "date": "2026-11-02T07:35+00:00",
+     "priceOriginal": 1099,
+     "razem": 5058,
+     "dealPct": 23.2
+    },
+    {
+     "date": "2026-12-25T07:21+00:00",
+     "priceOriginal": 1049.0,
+     "razem": 4838,
+     "dealPct": 26.6
+    }
+   ],
+   "dealThreshold": 10
   },
   {
    "id": "olx-1086742627",
@@ -3110,6 +3261,189 @@
    ]
   },
   {
+   "id": "ka-3585581649",
+   "source": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/g-l-legacy-usa/3585581649-74-7087",
+   "title": "G&L Legacy USA (2010) Fullerton Red",
+   "originalTitle": "G&L Legacy USA",
+   "description": "G&L Legacy z USA z 2010 roku w zadbanym stanie. Korpus z olchy, gryf klonowy z palisandrową podstrunnicą o promieniu 12\". Trzy przetworniki single coil G&L Alnico V, pasywne potencjometry Treble i Bass – według sprzedawcy daje to wyraźnie większą wszechstronność niż klasyczne układy „vintage”. Maskownica, osłony przetworników i gałki w kolorze kremowym, główka lakierowana w kolorze korpusu (Fullerton Red). Wydruku specyfikacji w 2010 roku jeszcze nie było. Brak futerału – przy wysyłce gitara trafi do używanego futerału TKL. Sprzedaż prywatna: bez gwarancji i zwrotu, wysyłka na koszt i ryzyko kupującego.",
+   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7ee36ba4-99b7-43f2-a24f-ee891b4937a7?rule=$_59.JPG",
+   "condition": "Zadbany wg sprzedawcy („Sehr Gut” wg Kleinanzeigen); bez futerału (do wysyłki używany futerał TKL)",
+   "listingType": "kup teraz / ogłoszenie",
+   "auctionEnd": null,
+   "location": "Igling (Bawaria), DE",
+   "currency": "EUR",
+   "priceOriginal": 990.0,
+   "shippingOriginal": 50,
+   "price": {
+    "cena": 4359,
+    "wysylka": 220,
+    "clo": 0,
+    "vat": 0,
+    "oplaty": 0,
+    "razem": 4579
+   },
+   "shippingNote": "Założenie: ubezpieczona paczka DE→PL ok. 50 € (wysyłka na koszt i ryzyko kupującego, w używanym futerale TKL).",
+   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
+   "marketValue": 6380.0,
+   "valueVerified": true,
+   "valueMethod": "Mediana 7 porównywalnych używanych ofert (Marktplaats 2, willhaben 2, Kleinanzeigen 1, 2dehands 1, Tori 1), zakres 5060–7000 zł",
+   "valueSources": [
+    {
+     "label": "Reverb – używane w UE",
+     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=g&l%20legacy%20usa&condition=used"
+    },
+    {
+     "label": "OLX – podobne ogłoszenia",
+     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-g&l-legacy-usa/"
+    },
+    {
+     "label": "willhaben: G&L Legacy USA HSS Strat schwarz (Leo Fender Stratocaster) (6384 zł)",
+     "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/g-l-legacy-usa-hss-strat-schwarz-leo-fender-stratocaster-1339758471/"
+    },
+    {
+     "label": "Marktplaats: G&L Fullerton USA Legacy Deluxe 2020. (6582 zł)",
+     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-elektrisch/m2470686920-g-l-fullerton-usa-legacy-deluxe-2020"
+    },
+    {
+     "label": "2dehands: G&L Fullerton USA Legacy Deluxe 2020 (6582 zł)",
+     "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-elektrisch/m2470722649-g-l-fullerton-usa-legacy-deluxe-2020"
+    }
+   ],
+   "dealPct": 28.2,
+   "validTo": null,
+   "postedOrSince": "2026-11-29",
+   "scores": {
+    "cena": 8,
+    "stan": 7,
+    "sprzedawca": 6,
+    "oryginalnosc": 8,
+    "grywalnosc": 8,
+    "plynnosc": 5,
+    "wysylka": 7
+   },
+   "overall": 7.0,
+   "verdict": "do rozważenia",
+   "reasoning": "Gra: G&L Legacy USA – Strat od firmy Leo Fendera z Fullerton, przetworniki Alnico V i układ PTB (osobne Treble i Bass) dają więcej barw niż klasyczny Strat; promień 12\" wygodny do bendów. Odsprzedaż: ok. 28% pod medianą 7 używanych G&L Legacy USA w Europie (G&L USA – próg 10%), ale mała próba porównań i G&L sprzedaje się wolniej niż Fender. Ryzyko: brak oryginalnego futerału, prywatny sprzedawca bez gwarancji – poprosić o numer seryjny i zdjęcia progów, płatność z ochroną kupującego.",
+   "firstSeen": "2026-12-04T07:20+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
+   "status": "aktywne",
+   "type": "Strat / ST",
+   "brand": "G&L",
+   "dealThreshold": 10,
+   "descFetched": "2026-12-04T07:23Z",
+   "descStatus": "OK",
+   "descOrig": "Verkaufe eine 2010 G&L Legacy, USA,. Sie einem gepflegten Zustand.\nDer Body ist aus Erle und der Ahornhals hat ein Palisandergriffbrett mit12“ Radius.\nDie drei G&L Alnico V Singlecoils werden mit passiver Treble and Bass Potis geregelt. Daturch hat die Gitarre deutlich mehr Variabilität als eine herkömmliche \"Vintage\"-Schaltungen.\nDas Pickguard, die Pickup Cover und die Regler sind in Creme. Und Harmoniert sehr gut mit dem Fullerton Red.\nDie Kopfplatte ist in Korpusfarbe lackiert.\nEinen Ausdruck mit den Spezifikationen gab es 2010 noch nicht.\n\nZur Gitarre gehört kein Koffer. Wenn die G&L versendet werden soll, Erfolg dies in einen gebrauchten TKL Koffer.\n\nBei Interesse oder Fragen gerne melden.\n\nGebraucht, von Privat: keine Garantie, Rücknahme, Versand aus Kosten und Risiko des Käufers.",
+   "descLang": "de",
+   "descPl": "Sprzedam G&L Legacy z 2010 roku, USA. Jest w zadbanym stanie.\nKorpus jest z olchy, a klonowy gryf ma palisandrową podstrunnicę o promieniu 12\".\nTrzy przetworniki single coil G&L Alnico V są regulowane pasywnymi potencjometrami Treble i Bass. Dzięki temu gitara ma wyraźnie większe możliwości brzmieniowe niż konwencjonalne układy „vintage”.\nMaskownica, osłony przetworników i gałki są w kolorze kremowym. I bardzo dobrze komponują się z kolorem Fullerton Red.\nGłówka jest lakierowana w kolorze korpusu.\nWydruku ze specyfikacją w 2010 roku jeszcze nie było.\n\nDo gitary nie należy futerał. Jeśli G&L ma zostać wysłana, nastąpi to w używanym futerale TKL.\n\nW razie zainteresowania lub pytań proszę o kontakt.\n\nUżywana, od osoby prywatnej: bez gwarancji, bez zwrotu, wysyłka na koszt i ryzyko kupującego.",
+   "typeManual": true,
+   "priceHistory": [
+    {
+     "date": "2026-12-25T07:21+00:00",
+     "priceOriginal": 1100,
+     "razem": 5063,
+     "dealPct": 20.6
+    }
+   ]
+  },
+  {
+   "id": "ka-3575203039",
+   "source": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/suhr-classic-jazzmaster-hh/3575203039-74-9062",
+   "title": "Suhr Classic JM HH 3-Tone Sunburst z gigbagiem Suhr",
+   "originalTitle": "Suhr Classic Jazzmaster HH",
+   "description": "Suhr Classic JM HH w kolorze 3-Tone Sunburst (połysk): korpus z olchy, klonowy gryf z palisandrową podstrunnicą, profil 60's C Vintage Standard, compound radius 10–14\", 22 progi stalowe (stainless) medium, humbuckery Suhr SSV (gryf) i SSH+ (mostek) z systemem SSCII, tremolo Gotoh 510, klucze blokowane Suhr. Według sprzedawcy stan nienaganny, bez obić, jedynie rysy na maskownicy; dom niepalący. W komplecie oryginalny gigbag Suhr Deluxe i ramię tremolo. Preferowany odbiór z wypróbowaniem w Ludwigsburgu; ubezpieczona wysyłka możliwa po uzgodnieniu (ok. 30 €). Cena do negocjacji (VB). Sprzedaż prywatna bez rękojmi i zwrotów.",
+   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b36f4f7-0163-44b7-8de0-a92978ea8d7c?rule=$_59.JPG",
+   "condition": "Bardzo dobry / jak nowa (Sehr Gut wg Kleinanzeigen), rysy tylko na maskownicy, gigbag Suhr",
+   "listingType": "kup teraz / ogłoszenie",
+   "auctionEnd": null,
+   "location": "Ludwigsburg (Badenia-Wirtembergia), DE",
+   "currency": "EUR",
+   "priceOriginal": 2120.0,
+   "shippingOriginal": 30,
+   "price": {
+    "cena": 9334,
+    "wysylka": 132,
+    "clo": 0,
+    "vat": 0,
+    "oplaty": 0,
+    "razem": 9466
+   },
+   "shippingNote": "Sprzedawca podaje ubezpieczoną wysyłkę po uzgodnieniu za ok. 30 € (przyjęto 30 € także do Polski – potwierdzić); preferuje odbiór i płatność gotówką lub przelewem natychmiastowym. Cena do negocjacji (VB).",
+   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
+   "marketValue": 13170.0,
+   "valueVerified": true,
+   "valueMethod": "Mediana 28 porównywalnych używanych ofert (Reverb 11, OLX 4, Marktplaats 4, Kleinanzeigen 3, willhaben 3, 2dehands 1, Tori 1, Allegro Lokalnie 1), zakres 9690–23060 zł",
+   "valueSources": [
+    {
+     "label": "Reverb – używane w UE",
+     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=suhr%20classic&condition=used"
+    },
+    {
+     "label": "OLX – podobne ogłoszenia",
+     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-suhr-classic/"
+    },
+    {
+     "label": "Reverb: Suhr Classic HSS 2009 Aged Cherry Burst (13175 zł)",
+     "url": "https://reverb.com/item/102114529-suhr-classic-hss-2009-aged-cherry-burst"
+    },
+    {
+     "label": "Kleinanzeigen: Suhr Classic Olimpic White HSS (13171 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/suhr-classic-olimpic-white-hss/3509311950-74-1898"
+    },
+    {
+     "label": "willhaben: Suhr Stratocaster Classic S Surf Green MN HSS, neuwertig (13208 zł)",
+     "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suhr-stratocaster-classic-s-surf-green-mn-hss-neuwertig-836028879/"
+    }
+   ],
+   "dealPct": 28.1,
+   "validTo": null,
+   "postedOrSince": "2026-11-18",
+   "scores": {
+    "cena": 6,
+    "stan": 9,
+    "sprzedawca": 6,
+    "oryginalnosc": 8,
+    "grywalnosc": 9,
+    "plynnosc": 6,
+    "wysylka": 6
+   },
+   "overall": 7.1,
+   "verdict": "do rozważenia",
+   "reasoning": "Gra: Suhr Classic JM HH – butikowa jakość wykonania, progi stalowe, compound radius i klucze blokowane; stan prawie jak nowa. Odsprzedaż: ok. 28% pod medianą 28 używanych Suhr Classic (głównie Classic S/T) w Europie (premium – próg 10%); uwaga: 3 znalezione oferty samego Classic JM to ok. 11 000–11 900 zł, więc względem nich okazja wynosi tylko ok. 10% – JM jest mniej płynny niż Classic S. Ryzyko: wysyłka do PL do uzgodnienia; prywatny sprzedawca bez zwrotów – płacić z ochroną kupującego; cenę warto negocjować (VB).",
+   "firstSeen": "2026-11-19T07:20+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
+   "status": "aktywne",
+   "type": "Offset",
+   "brand": "Suhr",
+   "dealThreshold": 10,
+   "descFetched": "2026-11-30T07:24Z",
+   "descStatus": "OK",
+   "descOrig": "Ich verkaufe meine Suhr Classic JM HH in klassischem 3-Tone Sunburst inklusive originalem Suhr Deluxe Gigbag.\nDie Gitarre befindet sich in einem absolut makellosen Zustand ohne Dings, Dongs und Kratzern lediglich auf dem Pickguard. Sie wurde ausschließlich im Nichtraucher- Haushalt gespielt und immer pfleglich behandelt.\n\nAusstattung & Specs:\n• Korpus: Erle (Alder) in 3-Tone Sunburst (Gloss Finish)\n• Hals: Ahorn mit Palisander - Griffbrett\n• Halsprofil: 60's C Vintage Standard, Compound Radius (10\"–14\")\n• Bünde: 22 Medium Stainless Steel (Edelstahl)\n• Pickups: Suhr SSV (Neck) & Suhr SSH+ (Bridge) Humbucker + SSCII Silent Single Coil System\n• Brücke: Gotoh 510 2-Post Tremolo (Solid Saddles)\n• Mechaniken: Suhr Locking Tuner\n\nLieferumfang:\n• Suhr Classic JM HH Gitarre\n• Originales Suhr Deluxe Padded Gigbag\n• Originaler Tremolohebel\n\nAbwicklung:\nEin persönliches Antesten vor Ort in Ludwigsburg sowie Barzahlung oder Echtzeitüberweisung bei Abholung werden klar bevorzugt. Ein versicherter Versand im stabilem Karton ist nach Absprache und Kostenübernahme (versichert ca. 30 Euro)aber ebenfalls möglich.\n\nHinweis: Privatverkauf unter Ausschluss jeglicher Sachmängelhaftung und Rücknahme.",
+   "descLang": "de",
+   "descPl": "Sprzedaję mojego Suhra Classic JM HH w klasycznym kolorze 3-Tone Sunburst wraz z oryginalnym gigbagiem Suhr Deluxe.\nGitara jest w absolutnie nienagannym stanie, bez obić i wgnieceń, z rysami jedynie na maskownicy. Grano na niej wyłącznie w domu niepalących i zawsze była starannie traktowana.\n\nWyposażenie i specyfikacja:\n• Korpus: olcha (Alder) w kolorze 3-Tone Sunburst (wykończenie na połysk)\n• Gryf: klon z palisandrową podstrunnicą\n• Profil gryfu: 60's C Vintage Standard, compound radius (10\"–14\")\n• Progi: 22 Medium Stainless Steel (stal nierdzewna)\n• Przetworniki: humbuckery Suhr SSV (gryf) i Suhr SSH+ (mostek) + system SSCII Silent Single Coil\n• Mostek: tremolo Gotoh 510 2-Post (siodełka pełne)\n• Klucze: Suhr Locking Tuner\n\nW zestawie:\n• Gitara Suhr Classic JM HH\n• Oryginalny gigbag Suhr Deluxe Padded\n• Oryginalne ramię tremolo\n\nRealizacja:\nZdecydowanie preferowane jest osobiste wypróbowanie na miejscu w Ludwigsburgu oraz płatność gotówką lub przelewem natychmiastowym przy odbiorze. Ubezpieczona wysyłka w solidnym kartonie jest jednak również możliwa po uzgodnieniu i pokryciu kosztów (ubezpieczona ok. 30 euro).\n\nUwaga: sprzedaż prywatna z wyłączeniem wszelkiej rękojmi i zwrotu.",
+   "priceHistory": [
+    {
+     "date": "2026-11-22T07:20+00:00",
+     "priceOriginal": 2350,
+     "razem": 10478,
+     "dealPct": 20.4
+    },
+    {
+     "date": "2026-11-30T07:21+00:00",
+     "priceOriginal": 2280.0,
+     "razem": 10170,
+     "dealPct": 22.8
+    },
+    {
+     "date": "2026-12-25T07:21+00:00",
+     "priceOriginal": 2220.0,
+     "razem": 9906,
+     "dealPct": 24.8
+    }
+   ]
+  },
+  {
    "id": "ka-3486857791",
    "source": "Kleinanzeigen",
    "url": "https://www.kleinanzeigen.de/s-anzeige/prs-s2-custom-24/3486857791-74-3493",
@@ -3175,7 +3509,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: S2 Custom 24 to amerykański PRS z menzurą 25\", 24 progami i tremolo PRS – bardzo wygodny, uniwersalny. Odsprzedaż: ok. 28% pod medianą 9 używanych S2 Custom 24 (bez edycji rocznicowych), ale egzemplarz z 2013 ma starsze przetworniki S2 i obicia, a pojedyncze sztuki w Europie chodzą już po ok. 4,7–6,1 tys. zł – realny bufor jest mniejszy niż sama mediana. Konto prywatne od 2014 z dobrymi ocenami; sprzedaż bez gwarancji – najlepiej odbiór/test albo płatność z ochroną, poprosić o numer seryjny.",
    "firstSeen": "2026-10-27T07:31+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Double-cut (PRS)",
    "brand": "PRS",
@@ -3253,7 +3587,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Fender American Ultra Stratocaster (Noiseless, profil Modern D, compound radius) – topowa seryjna linia USA. Odsprzedaż: ok. 27% pod medianą 81 używanych American Ultra Strat w Europie (Fender – próg 10%), bardzo wysoka płynność. Ryzyko: krótki opis prywatnego sprzedawcy – przed zakupem poprosić o numer seryjny, zdjęcia progów i potwierdzić wysyłkę do PL.",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -3263,92 +3597,6 @@
    "descOrig": "Zum Verkauf steht hier eine Fender American Ultra Stratocaster in gutem Zustand. Es funktioniert alles einwandfrei.\nDer Koffer ist gebraucht\nDie Details sieht man auf den Bildern. Die Farbe ist Sinister Red\n\nIch freue mich auf eure Angebote",
    "descLang": "de",
    "descPl": "Na sprzedaż Fender American Ultra Stratocaster w dobrym stanie. Wszystko działa bez zarzutu.\nFuterał jest używany\nSzczegóły widać na zdjęciach. Kolor to Sinister Red\n\nCzekam na Wasze oferty"
-  },
-  {
-   "id": "ka-3543548463",
-   "source": "Kleinanzeigen",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/gibson-sg-standard-ebony-schwarz-2021/3543548463-74-4856",
-   "title": "Gibson SG Standard Ebony (2021)",
-   "originalTitle": "Gibson SG Standard Ebony (schwarz) 2021",
-   "description": "SG Standard 2021, Ebony, technicznie bez zarzutu, mały odprysk lakieru z boku (zdjęcie w ogłoszeniu). Oryginalne akcesoria i Gibson Premium Soft Shell Case, nowe struny. Cena do negocjacji (VB), sprzedawca prywatny od 2022.",
-   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b9c03bf-9f3b-450a-abb0-e82ee634e7a6?rule=$_59.JPG",
-   "condition": "Dobry, mały odprysk lakieru z boku",
-   "listingType": "kup teraz / ogłoszenie",
-   "auctionEnd": null,
-   "location": "35781 Weilburg, DE",
-   "currency": "EUR",
-   "priceOriginal": 1049.0,
-   "shippingOriginal": 50,
-   "price": {
-    "cena": 4618,
-    "wysylka": 220,
-    "clo": 0,
-    "vat": 0,
-    "oplaty": 0,
-    "razem": 4838
-   },
-   "shippingNote": "Założenie: DHL Paket DE→PL z ubezpieczeniem ok. 50 €; sprzedawca podaje 'Versand möglich', wysyłkę do Polski trzeba potwierdzić.",
-   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
-   "marketValue": 6590,
-   "valueVerified": true,
-   "valueMethod": "Mediana 51 porównywalnych używanych ofert (OLX 15, Reverb 28, Kleinanzeigen 8), zakres 4400–34000 zł",
-   "valueSources": [
-    {
-     "label": "Reverb – używane w UE",
-     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=gibson%20sg%20standard&condition=used"
-    },
-    {
-     "label": "OLX – podobne ogłoszenia",
-     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-gibson-sg-standard/"
-    },
-    {
-     "label": "Reverb: Gibson SG Standard Ebony 2010 (6588 zł)",
-     "url": "https://reverb.com/item/102291280-gibson-sg-standard-ebony-2010"
-    },
-    {
-     "label": "OLX: Gibson SG Standard 2025 (6666 zł)",
-     "url": "https://www.olx.pl/d/oferta/gibson-sg-standard-2025-CID751-ID1cGLxK.html"
-    },
-    {
-     "label": "OLX: Gibson sg standard (6500 zł)",
-     "url": "https://www.olx.pl/d/oferta/gibson-sg-standard-CID751-ID14Y2BL.html"
-    }
-   ],
-   "dealPct": 26.6,
-   "validTo": null,
-   "postedOrSince": null,
-   "scores": {
-    "cena": 8,
-    "stan": 6,
-    "sprzedawca": 6,
-    "oryginalnosc": 8,
-    "grywalnosc": 8,
-    "plynnosc": 9,
-    "wysylka": 5
-   },
-   "overall": 7.5,
-   "verdict": "polecam",
-   "reasoning": "Gra: SG Standard z 490R/490T, lekki i wygodny. Odsprzedaż: SG Standard sprzedaje się szybko, cena ok. 27% pod medianą zostawia zapas mimo odprysku. Ryzyko: prywatna sprzedaż przez granicę – tylko płatność z ochroną lub odbiór osobisty.",
-   "firstSeen": "2026-10-25T22:36+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
-   "status": "aktywne",
-   "type": "SG",
-   "brand": "Gibson",
-   "descFetched": "2026-11-02T07:36Z",
-   "descStatus": "OK",
-   "descOrig": "Ich verkaufe meine Gibson SG Standard in Ebony (schwarz) - Baujahr 2021.\n\nDie Gitarre ist technisch einwandfrei und insgesamt in einem guten Zustand.\n\nEhrlicher Hinweis: Es gibt einen kleinen Lackabplatzer an der Seite (siehe Detailfoto). Er ist rein kosmetisch, fällt an dieser Stelle kaum auf und beeinträchtigt das Spielen nicht.\n\nDas originale Zubehör ist dabei (siehe Foto). Dazu gebe ich noch einen Satz neue Ernie Ball Saiten.\n\nInbegriffen ist der Original Gibson Premium Soft Shell Case (Braun) – hochwertig und super Zustand.\n\nDie Gitarre kann gerne vor Ort begutachtet und über einen Verstärker angespielt werden.\nPrivatverkauf.\nDer Verkauf erfolgt unter Ausschluss jeglicher Gewährleistung. Keine Rücknahme.\n\nBei Fragen gerne melden.\n\nSpecs der Gitarre laut Hersteller:\n\nKorpus: Mahagoni\nHals: Mahagoni\nGriffbrett: Palisander (Dalbergia latifolia)\nTrapez Griffbretteinlagen\nweißes Griffbrettbinding\nHalsprofil: Rounded\nMensur: 628 mm\nSattelbreite: 43 mm\nGraph Tech Sattel\n22 Medium Bünde\nTonabnehmer: 490R (Hals) und 490T (Steg) Humbucker\n2 Volume- und 2 Tonregler\nAluminium Tuneomatic Steg\nAluminium Stop Bar\nGrover Mechaniken\nFarbe: Ebony\ninkl. Soft Shell Case\nmade in USA",
-   "descLang": "de",
-   "descPl": "Sprzedaję mojego Gibsona SG Standard w kolorze Ebony (czarny) – rocznik 2021.\n\nGitara jest technicznie bez zarzutu i ogólnie w dobrym stanie.\n\nUczciwa uwaga: z boku jest mały odprysk lakieru (patrz zdjęcie szczegółu). Jest czysto kosmetyczny, w tym miejscu prawie niewidoczny i nie wpływa na grę.\n\nOryginalne akcesoria są w zestawie (patrz zdjęcie). Dodatkowo dorzucam komplet nowych strun Ernie Ball.\n\nW zestawie oryginalny Gibson Premium Soft Shell Case (brązowy) – wysokiej jakości i w super stanie.\n\nGitarę można obejrzeć na miejscu i zagrać na niej przez wzmacniacz.\nSprzedaż prywatna.\nSprzedaż odbywa się z wyłączeniem wszelkiej rękojmi. Bez zwrotów.\n\nW razie pytań proszę pisać.\n\nSpecyfikacja gitary według producenta:\n\nKorpus: mahoń\nGryf: mahoń\nPodstrunnica: palisander (Dalbergia latifolia)\nWkładki trapezowe\nBiałe obszycie (binding) podstrunnicy\nProfil gryfu: Rounded\nMenzura: 628 mm\nSzerokość siodełka: 43 mm\nSiodełko Graph Tech\n22 progi Medium\nPrzetworniki: humbuckery 490R (gryf) i 490T (mostek)\n2 potencjometry głośności i 2 tonu\nAluminiowy mostek Tuneomatic\nAluminiowy Stop Bar\nKlucze Grover\nKolor: Ebony\nw zestawie Soft Shell Case\nmade in USA",
-   "descPlKey": "ka-3543548463:7bfc3305f952",
-   "priceHistory": [
-    {
-     "date": "2026-11-02T07:35+00:00",
-     "priceOriginal": 1099,
-     "razem": 5058,
-     "dealPct": 23.2
-    }
-   ],
-   "dealThreshold": 10
   },
   {
    "id": "ka-3569563617",
@@ -3416,7 +3664,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: amerykański PRS CE 24 z klonowym topem, przykręcanym gryfem i 24 progami – uniwersalne brzmienie od clean po rock, oryginalne przetworniki Dragon I. Odsprzedaż: ok. 26% pod medianą 65 używanych PRS CE 24 w Europie (premium – próg 10%); rzadki kolor Emerald Green i stan bez przeróbek pomagają przy odsprzedaży. Ryzyko: prywatny sprzedawca, w opisie brak informacji o futerale; poprosić o zdjęcia numeru seryjnego i progów, płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-14T07:32+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Double-cut (PRS)",
    "brand": "PRS",
@@ -3493,7 +3741,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: American Professional II po Pleku, z niską akcją i świeżymi progami – gotowa do grania od razu; locking tunery ułatwiają strojenie. Odsprzedaż: ok. 26% pod medianą 30 używanych AP II Stratocaster w Europie (premium – próg 10%); AP II Strat to jeden z najpłynniejszych modeli Fendera USA. Ryzyko: drobne odpryski lakieru; sprzedawca nie wspomina o oryginalnych kluczach – zapytać, czy są w zestawie; prywatny sprzedawca bez zwrotów – płacić PayPal z ochroną kupującego (nie „dla znajomych”).",
    "firstSeen": "2026-11-18T07:24+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -3503,6 +3751,83 @@
    "descOrig": "Fender American Pro 2 Olympic White mit Rosewood Hals.\nUpgrade Locking Tuner! 70\nEuro!\nHab die Gitarre bei Händler unter 3 dergleichen ausgesucht.\n\nDer Preis ist so niedrig…bitte keine Preisangebote senden…..günstigste pro2 hier mit Abstand….\n\nBünde Top, Griffbrett frisch geölt!\n\nSpiele und sammle seit 50 Jahren Gitarren.\n\nGitarre top eingespielt…Mega glockiger Sound.\nGitarre hab ich vor ca. 2 Jahren gekauft und vielleicht einmal die Woche für ca. 1h gespielt.\n\nSonst immer im Koffer aufbewahrt in klimatisierten Studio.\n\nWurde vor einem Jahr bei Thomann geplekt für bessere Spielbarkeit.\n(198 Euro)\nTop Saitenlage. ( e 1,4mm -E 1.9mm )\n\nGitarre hat kleine Lackplatzer und Gebrauchsspuren.\n\nAlles funktioniert einwandfrei , dies ist ein gebrauchtes Instrument mit altersentsprechenden Gebrauchsspuren .Keine Funktionseinschränkungen, nur Optik.\n\nPrivatverkauf, keine Garantie keine Gewähr keine Rücknahme!\nVersand und Verpackung gerne, 30 Euro, versichert DHL bis 2500 Euro, auf Risiko des Käufers nach EU Recht.\nBezahlung nur Paypal oder Sofortüberweisung bei Abholung, kein Bares!",
    "descLang": "de",
    "descPl": "Fender American Pro 2 Olympic White z palisandrowym gryfem.\nUlepszenie: klucze blokowane (Locking Tuner)! 70\neuro!\nWybrałem tę gitarę u dealera spośród 3 takich samych.\n\nCena jest tak niska… proszę nie przysyłać propozycji cenowych….. zdecydowanie najtańsza pro2 tutaj….\n\nProgi super, podstrunnica świeżo naoliwiona!\n\nGram i kolekcjonuję gitary od 50 lat.\n\nGitara świetnie rozegrana… mega dzwoniące brzmienie.\nGitarę kupiłem ok. 2 lata temu i grałem na niej może raz w tygodniu przez ok. 1 h.\n\nPoza tym zawsze przechowywana w futerale w klimatyzowanym studiu.\n\nRok temu w Thomannie została ustawiona na maszynie Plek dla lepszej grywalności.\n(198 euro)\nŚwietna akcja strun. ( e 1,4 mm - E 1.9 mm )\n\nGitara ma drobne odpryski lakieru i ślady użytkowania.\n\nWszystko działa bez zarzutu, to używany instrument ze śladami użytkowania odpowiednimi do wieku. Brak ograniczeń funkcjonalnych, tylko wygląd.\n\nSprzedaż prywatna, bez gwarancji, bez rękojmi, bez zwrotów!\nWysyłka i pakowanie chętnie, 30 euro, ubezpieczona DHL do 2500 euro, na ryzyko kupującego zgodnie z prawem UE.\nPłatność tylko PayPal lub przelew natychmiastowy (Sofortüberweisung) przy odbiorze, bez gotówki!"
+  },
+  {
+   "id": "dba-27866385",
+   "source": "DBA",
+   "url": "https://www.dba.dk/recommerce/forsale/item/27866385",
+   "title": "Gibson Flying V HP (2015) Ebony, złoty osprzęt, futerał",
+   "originalTitle": "Gibson Flying V 2015 HP",
+   "description": "Fabrycznie miała klucze G-force robot tuners, które przestały działać. Zastąpiono je kluczami Graph Tech Ratio, które są fantastyczne. Przetworniki są oryginalne, ale dorobiono osłony. Zrobiono to poprawnie. Futerał w zestawie. Paska nie ma. Czaszki na podstrunnicy to naklejki wykonane w tym celu i można je łatwo zdjąć.",
+   "photo": "https://images.dbastatic.dk/dynamic/default/item/27866385/e059e459-5832-441d-853a-83d2f30b5277",
+   "condition": "Używana, w dobrym stanie wg ogłoszenia („Brugt – men i god stand”); na zdjęciach wyraźne rysy i przetarcia z tyłu korpusu; wymienione klucze (Graph Tech Ratio zamiast G-Force), dołożone osłony przetworników, naklejki-czaszki na podstrunnicy",
+   "listingType": "kup teraz / ogłoszenie",
+   "auctionEnd": null,
+   "location": "Birkerød, Dania",
+   "currency": "DKK",
+   "priceOriginal": 10000.0,
+   "shippingOriginal": 60,
+   "price": {
+    "cena": 5890,
+    "wysylka": 264,
+    "clo": 0,
+    "vat": 0,
+    "oplaty": 0,
+    "razem": 6154
+   },
+   "shippingNote": "Założenie: ubezpieczona paczka DK→PL ok. 60 € (ogłoszenie nie podaje informacji o wysyłce – trzeba uzgodnić).",
+   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
+   "marketValue": 8360.0,
+   "valueVerified": true,
+   "valueMethod": "Mediana 136 porównywalnych używanych ofert (Reverb 57, Kleinanzeigen 37, OLX 16, Blocket 8, Marktplaats 4, DBA 4, 2dehands 3, willhaben 3, Tori 3, Bazoš.cz 1), zakres 4000–19180 zł",
+   "valueSources": [
+    {
+     "label": "Reverb – używane w UE",
+     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=gibson%20flying%20v&condition=used"
+    },
+    {
+     "label": "OLX – podobne ogłoszenia",
+     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-gibson-flying-v/"
+    },
+    {
+     "label": "Reverb: Gibson Flying V - Antique Natural (8361 zł)",
+     "url": "https://reverb.com/item/92205588-gibson-flying-v-antique-natural"
+    },
+    {
+     "label": "Reverb: Gibson Flying V 2019 - Antique Natural (8365 zł)",
+     "url": "https://reverb.com/item/102031924-gibson-flying-v-2019-antique-natural"
+    },
+    {
+     "label": "Kleinanzeigen: Gibson Flying V 1958, Antique Natural (8365 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/gibson-flying-v-1958-antique-natural/3520002413-74-1975"
+    }
+   ],
+   "dealPct": 26.4,
+   "validTo": null,
+   "postedOrSince": null,
+   "scores": {
+    "cena": 7,
+    "stan": 5,
+    "sprzedawca": 5,
+    "oryginalnosc": 6,
+    "grywalnosc": 7,
+    "plynnosc": 7,
+    "wysylka": 5
+   },
+   "overall": 6.3,
+   "verdict": "do rozważenia",
+   "reasoning": "Gra: Gibson Flying V HP z 2015 r. (seria High Performance, złoty osprzęt); fabryczne klucze G-Force zastąpiono kluczami Graph Tech Ratio. Odsprzedaż: ok. 26% pod medianą 136 używanych Gibson Flying V w Europie (Gibson – próg 10%), ale pula obejmuje też droższe wersje, a seria HP z problematycznymi kluczami G-Force bywa wyceniana niżej; widoczne ślady użytkowania z tyłu korpusu i modyfikacje obniżają atrakcyjność przy odsprzedaży. Ryzyko: brak informacji o wysyłce, prywatny sprzedawca w Danii.",
+   "firstSeen": "2026-12-25T07:21+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
+   "status": "aktywne",
+   "type": "Explorer / V / kształty",
+   "brand": "Gibson",
+   "dealThreshold": 10,
+   "descFetched": "2026-12-25T07:24Z",
+   "descStatus": "OK",
+   "descOrig": "Født med G-force robot tuners, som holdt op med at virke. Har erstattet med graph tech ratio tuners, som er fantastiske.\nPickupperne er originale, men har fået eftermonteret cover. Det er gjort korrekt.\n\nKassen medfølger. Remmen gør ikke.\n\nDødningehovederne på gribebrættet er klistermærker lavet til formålet og kan let tages af.",
+   "descLang": "da",
+   "descPl": "Fabrycznie wyposażona w klucze G-force robot tuners, które przestały działać. Zastąpiono je kluczami graph tech ratio, które są fantastyczne.\nPrzetworniki są oryginalne, ale zostały dodatkowo wyposażone w osłony. Zrobiono to poprawnie.\n\nFuterał jest w zestawie. Pasek nie.\n\nCzaszki na podstrunnicy to naklejki wykonane w tym celu i można je łatwo zdjąć."
   },
   {
    "id": "reverb-104599977",
@@ -3570,7 +3895,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: PRS CE 24 z USA z przykręcanym klonowym gryfem Wide Thin, 24 progami i menzurą 25\" – szybka, uniwersalna gitara; przetworniki HFS/Vintage Bass i przełącznik obrotowy to klasyczna konfiguracja PRS. Odsprzedaż: ok. 26% pod medianą 65 używanych PRS CE 24 (bez SE/S2) w Europie (premium – próg 10%); CE 24 sprzedaje się płynnie. Ryzyko: stan tylko „dobry” (ślady użycia), rocznik nie podany – zapytać o numer seryjny i zdjęcia progów; zakup od sklepu z gwarancją 1 rok i 14 dniami na zwrot ogranicza ryzyko.",
    "firstSeen": "2026-11-26T07:18+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Double-cut (PRS)",
    "brand": "PRS",
@@ -3647,7 +3972,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: aktualna seria Original z wygodnym Slim Taper. Odsprzedaż: biały Explorer to mniej popularny kolor; ok. 25% pod medianą Explorerów (porównano z ogólną kategorią Explorer – mało ofert 70s). Wysyłka dużego futerału przez granicę to dodatkowy koszt i ryzyko.",
    "firstSeen": "2026-10-25T22:36+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -3658,97 +3983,6 @@
    "descPl": "Sprzedaję Gibson 70s Explorer, rocznik 2022, w kolorze Classic White.\n\n70s Explorer to wierna reedycja legendarnego projektu Explorer z lat 70. – z charakterystycznym, asymetrycznym korpusem; absolutnie przyciągający wzrok klasyk do rocka i hard rocka.\n\nDane techniczne:\n– Korpus: mahoń\n– Gryf: mahoń\n– Podstrunnica: palisander\n– Profil gryfu: Slim Taper\n– 22 progi\n– Menzura: 628 mm\n– Przetworniki: 2x 70s Tribute Humbucker\n– 2 potencjometry głośności i 1 tonu\n– Kondensator Orange Drop\n– Aluminiowy mostek T-O-M i Stop Bar\n– Chromowany osprzęt\n– Kolor: biały\n– Made in USA\n– W zestawie futerał, akcesoria i pełna dokumentacja\n\nStan: dobry stan „do grania” z drobnymi obiciami, śladami użytkowania i lekkimi przebarwieniami, ale bez uszkodzeń.",
    "descPlKey": "ka-3507923127:f970099d557e",
    "dealThreshold": 10
-  },
-  {
-   "id": "ka-3575203039",
-   "source": "Kleinanzeigen",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/suhr-classic-jazzmaster-hh/3575203039-74-9062",
-   "title": "Suhr Classic JM HH 3-Tone Sunburst z gigbagiem Suhr",
-   "originalTitle": "Suhr Classic Jazzmaster HH",
-   "description": "Suhr Classic JM HH w kolorze 3-Tone Sunburst (połysk): korpus z olchy, klonowy gryf z palisandrową podstrunnicą, profil 60's C Vintage Standard, compound radius 10–14\", 22 progi stalowe (stainless) medium, humbuckery Suhr SSV (gryf) i SSH+ (mostek) z systemem SSCII, tremolo Gotoh 510, klucze blokowane Suhr. Według sprzedawcy stan nienaganny, bez obić, jedynie rysy na maskownicy; dom niepalący. W komplecie oryginalny gigbag Suhr Deluxe i ramię tremolo. Preferowany odbiór z wypróbowaniem w Ludwigsburgu; ubezpieczona wysyłka możliwa po uzgodnieniu (ok. 30 €). Cena do negocjacji (VB). Sprzedaż prywatna bez rękojmi i zwrotów.",
-   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b36f4f7-0163-44b7-8de0-a92978ea8d7c?rule=$_59.JPG",
-   "condition": "Bardzo dobry / jak nowa (Sehr Gut wg Kleinanzeigen), rysy tylko na maskownicy, gigbag Suhr",
-   "listingType": "kup teraz / ogłoszenie",
-   "auctionEnd": null,
-   "location": "Ludwigsburg (Badenia-Wirtembergia), DE",
-   "currency": "EUR",
-   "priceOriginal": 2220.0,
-   "shippingOriginal": 30,
-   "price": {
-    "cena": 9774,
-    "wysylka": 132,
-    "clo": 0,
-    "vat": 0,
-    "oplaty": 0,
-    "razem": 9906
-   },
-   "shippingNote": "Sprzedawca podaje ubezpieczoną wysyłkę po uzgodnieniu za ok. 30 € (przyjęto 30 € także do Polski – potwierdzić); preferuje odbiór i płatność gotówką lub przelewem natychmiastowym. Cena do negocjacji (VB).",
-   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
-   "marketValue": 13170.0,
-   "valueVerified": true,
-   "valueMethod": "Mediana 28 porównywalnych używanych ofert (Reverb 11, OLX 4, Marktplaats 4, Kleinanzeigen 3, willhaben 3, 2dehands 1, Tori 1, Allegro Lokalnie 1), zakres 9690–23060 zł",
-   "valueSources": [
-    {
-     "label": "Reverb – używane w UE",
-     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=suhr%20classic&condition=used"
-    },
-    {
-     "label": "OLX – podobne ogłoszenia",
-     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-suhr-classic/"
-    },
-    {
-     "label": "Reverb: Suhr Classic HSS 2009 Aged Cherry Burst (13175 zł)",
-     "url": "https://reverb.com/item/102114529-suhr-classic-hss-2009-aged-cherry-burst"
-    },
-    {
-     "label": "Kleinanzeigen: Suhr Classic Olimpic White HSS (13171 zł)",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/suhr-classic-olimpic-white-hss/3509311950-74-1898"
-    },
-    {
-     "label": "willhaben: Suhr Stratocaster Classic S Surf Green MN HSS, neuwertig (13208 zł)",
-     "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suhr-stratocaster-classic-s-surf-green-mn-hss-neuwertig-836028879/"
-    }
-   ],
-   "dealPct": 24.8,
-   "validTo": null,
-   "postedOrSince": "2026-11-18",
-   "scores": {
-    "cena": 6,
-    "stan": 9,
-    "sprzedawca": 6,
-    "oryginalnosc": 8,
-    "grywalnosc": 9,
-    "plynnosc": 6,
-    "wysylka": 6
-   },
-   "overall": 7.1,
-   "verdict": "do rozważenia",
-   "reasoning": "Gra: Suhr Classic JM HH – butikowa jakość wykonania, progi stalowe, compound radius i klucze blokowane; stan prawie jak nowa. Odsprzedaż: ok. 25% pod medianą 28 używanych Suhr Classic (głównie Classic S/T) w Europie (premium – próg 10%); uwaga: 3 znalezione oferty samego Classic JM to ok. 11 000–11 900 zł, więc względem nich okazja wynosi tylko ok. 10% – JM jest mniej płynny niż Classic S. Ryzyko: wysyłka do PL do uzgodnienia; prywatny sprzedawca bez zwrotów – płacić z ochroną kupującego; cenę warto negocjować (VB).",
-   "firstSeen": "2026-11-19T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
-   "status": "aktywne",
-   "type": "Offset",
-   "brand": "Suhr",
-   "dealThreshold": 10,
-   "descFetched": "2026-11-30T07:24Z",
-   "descStatus": "OK",
-   "descOrig": "Ich verkaufe meine Suhr Classic JM HH in klassischem 3-Tone Sunburst inklusive originalem Suhr Deluxe Gigbag.\nDie Gitarre befindet sich in einem absolut makellosen Zustand ohne Dings, Dongs und Kratzern lediglich auf dem Pickguard. Sie wurde ausschließlich im Nichtraucher- Haushalt gespielt und immer pfleglich behandelt.\n\nAusstattung & Specs:\n• Korpus: Erle (Alder) in 3-Tone Sunburst (Gloss Finish)\n• Hals: Ahorn mit Palisander - Griffbrett\n• Halsprofil: 60's C Vintage Standard, Compound Radius (10\"–14\")\n• Bünde: 22 Medium Stainless Steel (Edelstahl)\n• Pickups: Suhr SSV (Neck) & Suhr SSH+ (Bridge) Humbucker + SSCII Silent Single Coil System\n• Brücke: Gotoh 510 2-Post Tremolo (Solid Saddles)\n• Mechaniken: Suhr Locking Tuner\n\nLieferumfang:\n• Suhr Classic JM HH Gitarre\n• Originales Suhr Deluxe Padded Gigbag\n• Originaler Tremolohebel\n\nAbwicklung:\nEin persönliches Antesten vor Ort in Ludwigsburg sowie Barzahlung oder Echtzeitüberweisung bei Abholung werden klar bevorzugt. Ein versicherter Versand im stabilem Karton ist nach Absprache und Kostenübernahme (versichert ca. 30 Euro)aber ebenfalls möglich.\n\nHinweis: Privatverkauf unter Ausschluss jeglicher Sachmängelhaftung und Rücknahme.",
-   "descLang": "de",
-   "descPl": "Sprzedaję mojego Suhra Classic JM HH w klasycznym kolorze 3-Tone Sunburst wraz z oryginalnym gigbagiem Suhr Deluxe.\nGitara jest w absolutnie nienagannym stanie, bez obić i wgnieceń, z rysami jedynie na maskownicy. Grano na niej wyłącznie w domu niepalących i zawsze była starannie traktowana.\n\nWyposażenie i specyfikacja:\n• Korpus: olcha (Alder) w kolorze 3-Tone Sunburst (wykończenie na połysk)\n• Gryf: klon z palisandrową podstrunnicą\n• Profil gryfu: 60's C Vintage Standard, compound radius (10\"–14\")\n• Progi: 22 Medium Stainless Steel (stal nierdzewna)\n• Przetworniki: humbuckery Suhr SSV (gryf) i Suhr SSH+ (mostek) + system SSCII Silent Single Coil\n• Mostek: tremolo Gotoh 510 2-Post (siodełka pełne)\n• Klucze: Suhr Locking Tuner\n\nW zestawie:\n• Gitara Suhr Classic JM HH\n• Oryginalny gigbag Suhr Deluxe Padded\n• Oryginalne ramię tremolo\n\nRealizacja:\nZdecydowanie preferowane jest osobiste wypróbowanie na miejscu w Ludwigsburgu oraz płatność gotówką lub przelewem natychmiastowym przy odbiorze. Ubezpieczona wysyłka w solidnym kartonie jest jednak również możliwa po uzgodnieniu i pokryciu kosztów (ubezpieczona ok. 30 euro).\n\nUwaga: sprzedaż prywatna z wyłączeniem wszelkiej rękojmi i zwrotu.",
-   "priceHistory": [
-    {
-     "date": "2026-11-22T07:20+00:00",
-     "priceOriginal": 2350,
-     "razem": 10478,
-     "dealPct": 20.4
-    },
-    {
-     "date": "2026-11-30T07:21+00:00",
-     "priceOriginal": 2280.0,
-     "razem": 10170,
-     "dealPct": 22.8
-    }
-   ]
   },
   {
    "id": "ka-3596975762",
@@ -3816,7 +4050,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: American Professional II Strat (SSS, palisander) po obróbce PLEK i z blokowanymi kluczami – niska akcja i stabilny strój; rzadko grana, ok. 1,5 roku. Odsprzedaż: ok. 25% pod medianą 30 używanych Fender American Professional II Stratocaster w Europie (premium – próg 10%); bardzo płynny model. Ryzyko: prywatny sprzedawca, wymienione klucze (oryginalne – zapytać, czy są w zestawie); płacić PayPal z ochroną kupującego (+3%), wysyłkę do PL uzgodnić.",
    "firstSeen": "2026-12-13T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -3893,7 +4127,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: CE 24 Semi-Hollow – przykręcany gryf Pattern Thin, 24 progi i przetworniki 85/15 z rozdzielaniem cewek, a komora semi-hollow daje bardziej otwarte, powietrzne brzmienie i mniejszą wagę; egzemplarz z 2019 w stanie jak nowy. Odsprzedaż: ok. 24% pod medianą 6 używanych PRS CE 24 Semi-Hollow w Europie (premium – próg 10%); PRS z USA sprzedają się dobrze, wersja semi-hollow ma węższe grono kupców niż zwykła CE 24. Ryzyko: prywatny sprzedawca bez gwarancji, w zestawie tylko gigbag – poprosić o numer seryjny i ubezpieczoną paczkę w twardym kartonie, płacić z ochroną kupującego.",
    "firstSeen": "2026-11-30T07:21+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "PRS",
@@ -4302,7 +4536,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: japońska AZ2204N z serii Prestige – gryf z prażonego klonu, progi ze stali nierdzewnej, Seymour Duncan Fortuna HSS z przełącznikiem dyna-MIX9, Gotoh Magnum Lock – bardzo wszechstronna i wygodna. Odsprzedaż: ok. 23% pod medianą 24 używanych Ibanez AZ22xx Prestige w Europie (premium – próg 10%). Ryzyko: prywatny sprzedawca w północnej Szwecji – wysyłkę do PL i płatność z ochroną kupującego trzeba uzgodnić; poprosić o zdjęcia progów i numer seryjny.",
    "firstSeen": "2026-12-13T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Inne",
    "brand": "Ibanez",
@@ -4478,7 +4712,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: PRS S2 Vela – amerykański (Maryland) offset z mahoniu, lekki i wygodny, przetworniki od czystych po rockowe brzmienia. Odsprzedaż: ok. 23% pod medianą 9 używanych PRS S2 Vela w Europie (premium – próg 10%); rynek Veli węższy niż Custom 24, ale PRS sprzedaje się dobrze. Ryzyko: brak rocznika i numeru seryjnego w opisie – poprosić o zdjęcia; prywatny sprzedawca, płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-16T07:22+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Inne",
    "brand": "PRS",
@@ -4646,7 +4880,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: amerykański Dinky z serii USA Select – olcha z klonowym topem, hebanowa podstrunnica, EMG 81/85 i oryginalny Floyd Rose – szybki superstrat do rocka i metalu. Odsprzedaż: ok. 22% pod medianą 38 używanych Jacksonów USA w Europie (premium – próg 10%); Jacksony USA sprzedają się wolniej niż Fender czy Gibson. Ryzyko: ten sam egzemplarz był już wcześniej wystawiony (Kleinanzeigen, Reverb) i się nie sprzedał; sprzedawca chce gotówki, PayPal „dla znajomych” lub przelewu – czyli bez ochrony kupującego; najlepiej odbiór osobisty albo płatność z ochroną.",
    "firstSeen": "2026-11-13T07:36+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Jackson",
@@ -4723,7 +4957,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: ES-335 Figured z Memphis (Burstbuckery, block, mocny profil '64), ustawiona nisko, progi bez wżerów; futerał, COA i checklist. Odsprzedaż: ok. 22% pod medianą 16 używanych ES-335 Figured w Europie (premium – próg 10%); ES-335 to płynny model, a Memphis jest już zamknięty. Minusy: wymienione siodełko (oryginał w komplecie), drobne rysy. Ryzyko: prywatny sprzedawca, tylko gotówka lub przelew (bez ochrony kupującego), bez negocjacji i zwrotu, wysyłka do PL do uzgodnienia – najbezpieczniej odbiór osobisty z testem (Geeste, DE).",
    "firstSeen": "2026-12-17T07:21+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "Gibson",
@@ -4820,6 +5054,97 @@
    "dealThreshold": 10
   },
   {
+   "id": "ka-3584517852",
+   "source": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/suhr-classic-t-antique-p90-telecaster/3584517852-74-950",
+   "title": "Suhr Classic T Antique P90 3-Tone Sunburst, oryginalny futerał + spec sheet",
+   "originalTitle": "Suhr Classic T Antique P90-Telecaster",
+   "description": "Suhr Classic T Antique (fabrycznie postarzana) z przetwornikami P90 w kolorze 3-Tone Sunburst. Według sprzedawcy przyjemna waga (ok. 3,3 kg), świetnie się gra i brzmi tak, jak powinna dobra Tele; grana bardzo rzadko w domu, stan bardzo dobry i zadbany (na tyle, na ile można to powiedzieć o gitarze z agingiem – patrz zdjęcia). W zestawie oryginalny futerał, akcesoria i spec sheet. Odbiór w Kolonii lub wysyłka DHL z ubezpieczeniem. Cena 2 390 € do negocjacji (VB).",
+   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc34586a-7aec-4591-8ba4-d53517cf002c?rule=$_59.JPG",
+   "condition": "Bardzo dobry (wg Kleinanzeigen), fabryczny aging, grana rzadko w domu; oryginalny futerał, akcesoria, spec sheet",
+   "listingType": "kup teraz / ogłoszenie",
+   "auctionEnd": null,
+   "location": "Kolonia (Ehrenfeld), DE",
+   "currency": "EUR",
+   "priceOriginal": 2350.0,
+   "shippingOriginal": 50,
+   "price": {
+    "cena": 10346,
+    "wysylka": 220,
+    "clo": 0,
+    "vat": 0,
+    "oplaty": 0,
+    "razem": 10566
+   },
+   "shippingNote": "Założenie: ubezpieczona paczka DHL DE→PL ok. 50 € (sprzedawca deklaruje wysyłkę z ubezpieczeniem). Cena do negocjacji (VB).",
+   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
+   "marketValue": 13560.0,
+   "valueVerified": true,
+   "valueMethod": "Mediana 6 porównywalnych używanych ofert (Reverb 3, OLX 2, Tori 1), zakres 9690–16000 zł",
+   "valueSources": [
+    {
+     "label": "Reverb – używane w UE",
+     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=suhr%20classic%20t&condition=used"
+    },
+    {
+     "label": "OLX – podobne ogłoszenia",
+     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-suhr-classic-t/"
+    },
+    {
+     "label": "OLX: Suhr Classic T Trans Butterscotch - Telecaster (13500 zł)",
+     "url": "https://www.olx.pl/d/oferta/suhr-classic-t-trans-butterscotch-telecaster-CID751-ID1ciA18.html"
+    },
+    {
+     "label": "Reverb: Suhr Classic T Antique (13614 zł)",
+     "url": "https://reverb.com/item/95673517-suhr-classic-t-antique"
+    },
+    {
+     "label": "Reverb: Suhr Classic T2 Black MN - USED (14294 zł)",
+     "url": "https://reverb.com/item/74575771-suhr-classic-t2-black-mn-used"
+    }
+   ],
+   "dealPct": 22.1,
+   "validTo": null,
+   "postedOrSince": "2026-11-28",
+   "scores": {
+    "cena": 8,
+    "stan": 8,
+    "sprzedawca": 6,
+    "oryginalnosc": 9,
+    "grywalnosc": 9,
+    "plynnosc": 7,
+    "wysylka": 7
+   },
+   "overall": 7.8,
+   "verdict": "polecam",
+   "reasoning": "Gra: Suhr Classic T Antique – butikowa Tele z Kalifornii z fabrycznym agingiem i przetwornikami P90 (grubszy, bardziej „mięsisty” środek niż klasyczne single); lekka (ok. 3,3 kg), z futerałem i spec sheetem. Odsprzedaż: ok. 22% pod medianą 6 używanych Suhr Classic T (bez sygnatur Asato i Custom) w Europie (butik – próg 10%); Suhr trzyma wartość, ale wersja P90 ma węższe grono kupców. Ryzyko: prywatny sprzedawca bez gwarancji – poprosić o numer seryjny i zdjęcie spec sheetu (weryfikacja w Suhr), wysyłka tylko ubezpieczona, płatność z ochroną kupującego.",
+   "firstSeen": "2026-11-30T07:21+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
+   "status": "aktywne",
+   "type": "Tele / T",
+   "brand": "Suhr",
+   "dealThreshold": 10,
+   "descFetched": "2026-11-30T07:24Z",
+   "descStatus": "OK",
+   "descOrig": "Ich biete eine Suhr Classic T Antique in einem schönen 3-Tone-Sunburst.\n\nDie Gitarre hat ein angenehmes Gewicht (ca. 3,3kg,), lässt sich wunderbar spielen und klingt wie eine richtig gute Tele klingen muss.\n\nDie Gitarre wurde nur sehr selten zuhause gespielt und befindet sich in einem sehr guten, gepflegten Zustand - sofern man das über eine Gitarre mit Aging sagen kann, siehe Bilder.\n\nSie kommt mit original Case, Zubehör und Spec Sheet.\n\nIch verkaufe diese Classic T, weil ich noch ein weiteres, modernes T-Modell von Suhr habe, das mir ein bisschen besser liegt.\n\nAbholung wäre in Köln möglich. DHL-Versand mit Versicherung ist auch machbar.\n\nIch würde ggf. auch gegen eine andere hochwertige Gitarre (z.B. PRS, Nik Huber, Suhr, Fender etc.) mit Wertausgleich tauschen, wenn Interesse besteht.\n\nBei Fragen gerne melden!",
+   "descLang": "de",
+   "descPl": "Oferuję Suhr Classic T Antique w pięknym kolorze 3-Tone Sunburst.\n\nGitara ma przyjemną wagę (ok. 3,3 kg), wspaniale się na niej gra i brzmi tak, jak powinna brzmieć naprawdę dobra Tele.\n\nGitara była grana bardzo rzadko w domu i jest w bardzo dobrym, zadbanym stanie – o ile można tak powiedzieć o gitarze z agingiem, patrz zdjęcia.\n\nW zestawie oryginalny futerał, akcesoria i spec sheet.\n\nSprzedaję tę Classic T, ponieważ mam jeszcze inny, nowoczesny model T od Suhra, który trochę bardziej mi leży.\n\nMożliwy odbiór w Kolonii. Wysyłka DHL z ubezpieczeniem również jest możliwa.\n\nEwentualnie wymieniłbym się też na inną wysokiej klasy gitarę (np. PRS, Nik Huber, Suhr, Fender itp.) z dopłatą, jeśli ktoś jest zainteresowany.\n\nW razie pytań proszę o kontakt!",
+   "priceHistory": [
+    {
+     "date": "2026-12-06T07:19+00:00",
+     "priceOriginal": 2390,
+     "razem": 10742,
+     "dealPct": 20.8
+    },
+    {
+     "date": "2026-12-25T07:21+00:00",
+     "priceOriginal": 2370.0,
+     "razem": 10654,
+     "dealPct": 21.4
+    }
+   ]
+  },
+  {
    "id": "reverb-105369564",
    "source": "Reverb",
    "url": "https://reverb.com/item/105369564-music-man-axis-supersport-mm90-piezo",
@@ -4885,7 +5210,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Axis Super Sport w rzadszej wersji MM90 (P-90) z piezo – gryf z klonu ptasie oko, tremolo Music Man, oryginalny futerał. Odsprzedaż: ok. 22% pod medianą 25 używanych Music Man Axis w Europie (premium – próg 10%), ale porównania to głównie wersje z humbuckerami, a Axis sprzedaje się wolniej niż Fender/Gibson. Ryzyko: wysyłka z Portugalii (75 €), stan „Good” na Reverb – poprosić o zdjęcia progów i test piezo; zakup przez Reverb z ochroną kupującego.",
    "firstSeen": "2026-12-09T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Music Man",
@@ -4962,7 +5287,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Les Paul Classic z gryfem Slim Taper i wieloma brzmieniami dzięki push-pull; automatyczne mechaniki G-Force i tytanowe siodełko HP 2017 nie każdemu odpowiadają. Odsprzedaż: ok. 22% pod medianą 104 używanych Les Paul Classic w Europie, ale wersje HP z G-Force sprzedają się wolniej niż klasyczne. Ryzyko: tylko odbiór osobisty – przed zapłatą sprawdzić działanie G-Force i elektroniki.",
    "firstSeen": "2026-11-01T17:35+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -5128,91 +5453,6 @@
    "descPl": "Świetny PRS CE24 z 2008 roku. Wyprodukowany oczywiście w USA. Body wykończone jest w ładnym wiśniowym lakierze. Pickupy to fabryczne PRS HFS oraz Vintage Bass. Przełącznik rotary wymieniony został na 6-pozycyjny Free Way. Oryginalny switch jest w komplecie. Technicznie gitara jest bez zarzutu, jest ustawiona i gotowa do grania. W komplecie jest oryginalny futerał, ramię do mostka i papiery.\n\nMożliwe testy i odbiór na miejscu w Tychach lub wysyłka kurierem.\n\nJesteśmy otwarci na propozycje zamian.\n\nZapraszamy,\n\nJesteśmy też na Facebook i Google"
   },
   {
-   "id": "ka-3584517852",
-   "source": "Kleinanzeigen",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/suhr-classic-t-antique-p90-telecaster/3584517852-74-950",
-   "title": "Suhr Classic T Antique P90 3-Tone Sunburst, oryginalny futerał + spec sheet",
-   "originalTitle": "Suhr Classic T Antique P90-Telecaster",
-   "description": "Suhr Classic T Antique (fabrycznie postarzana) z przetwornikami P90 w kolorze 3-Tone Sunburst. Według sprzedawcy przyjemna waga (ok. 3,3 kg), świetnie się gra i brzmi tak, jak powinna dobra Tele; grana bardzo rzadko w domu, stan bardzo dobry i zadbany (na tyle, na ile można to powiedzieć o gitarze z agingiem – patrz zdjęcia). W zestawie oryginalny futerał, akcesoria i spec sheet. Odbiór w Kolonii lub wysyłka DHL z ubezpieczeniem. Cena 2 390 € do negocjacji (VB).",
-   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc34586a-7aec-4591-8ba4-d53517cf002c?rule=$_59.JPG",
-   "condition": "Bardzo dobry (wg Kleinanzeigen), fabryczny aging, grana rzadko w domu; oryginalny futerał, akcesoria, spec sheet",
-   "listingType": "kup teraz / ogłoszenie",
-   "auctionEnd": null,
-   "location": "Kolonia (Ehrenfeld), DE",
-   "currency": "EUR",
-   "priceOriginal": 2370.0,
-   "shippingOriginal": 50,
-   "price": {
-    "cena": 10434,
-    "wysylka": 220,
-    "clo": 0,
-    "vat": 0,
-    "oplaty": 0,
-    "razem": 10654
-   },
-   "shippingNote": "Założenie: ubezpieczona paczka DHL DE→PL ok. 50 € (sprzedawca deklaruje wysyłkę z ubezpieczeniem). Cena do negocjacji (VB).",
-   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
-   "marketValue": 13560.0,
-   "valueVerified": true,
-   "valueMethod": "Mediana 6 porównywalnych używanych ofert (Reverb 3, OLX 2, Tori 1), zakres 9690–16000 zł",
-   "valueSources": [
-    {
-     "label": "Reverb – używane w UE",
-     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=suhr%20classic%20t&condition=used"
-    },
-    {
-     "label": "OLX – podobne ogłoszenia",
-     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-suhr-classic-t/"
-    },
-    {
-     "label": "OLX: Suhr Classic T Trans Butterscotch - Telecaster (13500 zł)",
-     "url": "https://www.olx.pl/d/oferta/suhr-classic-t-trans-butterscotch-telecaster-CID751-ID1ciA18.html"
-    },
-    {
-     "label": "Reverb: Suhr Classic T Antique (13614 zł)",
-     "url": "https://reverb.com/item/95673517-suhr-classic-t-antique"
-    },
-    {
-     "label": "Reverb: Suhr Classic T2 Black MN - USED (14294 zł)",
-     "url": "https://reverb.com/item/74575771-suhr-classic-t2-black-mn-used"
-    }
-   ],
-   "dealPct": 21.4,
-   "validTo": null,
-   "postedOrSince": "2026-11-28",
-   "scores": {
-    "cena": 8,
-    "stan": 8,
-    "sprzedawca": 6,
-    "oryginalnosc": 9,
-    "grywalnosc": 9,
-    "plynnosc": 7,
-    "wysylka": 7
-   },
-   "overall": 7.8,
-   "verdict": "polecam",
-   "reasoning": "Gra: Suhr Classic T Antique – butikowa Tele z Kalifornii z fabrycznym agingiem i przetwornikami P90 (grubszy, bardziej „mięsisty” środek niż klasyczne single); lekka (ok. 3,3 kg), z futerałem i spec sheetem. Odsprzedaż: ok. 21% pod medianą 6 używanych Suhr Classic T (bez sygnatur Asato i Custom) w Europie (butik – próg 10%); Suhr trzyma wartość, ale wersja P90 ma węższe grono kupców. Ryzyko: prywatny sprzedawca bez gwarancji – poprosić o numer seryjny i zdjęcie spec sheetu (weryfikacja w Suhr), wysyłka tylko ubezpieczona, płatność z ochroną kupującego.",
-   "firstSeen": "2026-11-30T07:21+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
-   "status": "aktywne",
-   "type": "Tele / T",
-   "brand": "Suhr",
-   "dealThreshold": 10,
-   "descFetched": "2026-11-30T07:24Z",
-   "descStatus": "OK",
-   "descOrig": "Ich biete eine Suhr Classic T Antique in einem schönen 3-Tone-Sunburst.\n\nDie Gitarre hat ein angenehmes Gewicht (ca. 3,3kg,), lässt sich wunderbar spielen und klingt wie eine richtig gute Tele klingen muss.\n\nDie Gitarre wurde nur sehr selten zuhause gespielt und befindet sich in einem sehr guten, gepflegten Zustand - sofern man das über eine Gitarre mit Aging sagen kann, siehe Bilder.\n\nSie kommt mit original Case, Zubehör und Spec Sheet.\n\nIch verkaufe diese Classic T, weil ich noch ein weiteres, modernes T-Modell von Suhr habe, das mir ein bisschen besser liegt.\n\nAbholung wäre in Köln möglich. DHL-Versand mit Versicherung ist auch machbar.\n\nIch würde ggf. auch gegen eine andere hochwertige Gitarre (z.B. PRS, Nik Huber, Suhr, Fender etc.) mit Wertausgleich tauschen, wenn Interesse besteht.\n\nBei Fragen gerne melden!",
-   "descLang": "de",
-   "descPl": "Oferuję Suhr Classic T Antique w pięknym kolorze 3-Tone Sunburst.\n\nGitara ma przyjemną wagę (ok. 3,3 kg), wspaniale się na niej gra i brzmi tak, jak powinna brzmieć naprawdę dobra Tele.\n\nGitara była grana bardzo rzadko w domu i jest w bardzo dobrym, zadbanym stanie – o ile można tak powiedzieć o gitarze z agingiem, patrz zdjęcia.\n\nW zestawie oryginalny futerał, akcesoria i spec sheet.\n\nSprzedaję tę Classic T, ponieważ mam jeszcze inny, nowoczesny model T od Suhra, który trochę bardziej mi leży.\n\nMożliwy odbiór w Kolonii. Wysyłka DHL z ubezpieczeniem również jest możliwa.\n\nEwentualnie wymieniłbym się też na inną wysokiej klasy gitarę (np. PRS, Nik Huber, Suhr, Fender itp.) z dopłatą, jeśli ktoś jest zainteresowany.\n\nW razie pytań proszę o kontakt!",
-   "priceHistory": [
-    {
-     "date": "2026-12-06T07:19+00:00",
-     "priceOriginal": 2390,
-     "razem": 10742,
-     "dealPct": 20.8
-    }
-   ]
-  },
-  {
    "id": "ka-3600372264",
    "source": "Kleinanzeigen",
    "url": "https://www.kleinanzeigen.de/s-anzeige/duesenberg-double-cat-2013/3600372264-74-5454",
@@ -5278,7 +5518,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Double Cat (P90 przy gryfie + humbucker Grand Vintage, tremolo Diamond Deluxe) – bardzo wszechstronna, niemal nowa, z futerałem. Odsprzedaż: ok. 21% pod medianą 7 używanych Duesenberg Double Cat w Europie (butik/premium – próg 10%); Duesenberg sprzedaje się wolniej niż Fender/Gibson, a pula porównań jest mała. Ryzyko: prywatny sprzedawca, płatność PayPal „znajomi”/przelew bez ochrony i bez rękojmi – poprosić o płatność z ochroną (np. PayPal z ochroną kupującego) i ubezpieczoną wysyłkę do PL.",
    "firstSeen": "2026-12-16T07:14+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Inne",
    "brand": "Duesenberg",
@@ -5355,7 +5595,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: aktualny amerykański Strat z V-Mod II, po Pleku i z niską akcją strun – bardzo wygodny. Odsprzedaż: ok. 21% pod medianą 30 używanych American Professional II Strat w Europie (premium – próg 10%); jeden z najpłynniejszych modeli Fendera. Ryzyko: wymienione klucze (zapytać o oryginalne), drobne odpryski lakieru, prywatny sprzedawca bez gwarancji – płacić PayPal z ochroną kupującego.",
    "firstSeen": "2026-11-14T07:32+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -5436,7 +5676,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Gibson Explorer Classic White z 2010 r. z hebanową podstrunnicą, wygodny do grania wg sprzedawcy. Odsprzedaż: ok. 21% pod medianą 116 używanych Gibson Explorer w Europie (Gibson – próg 10%); Explorer to płynny model. Ryzyko: wymienione potencjometry (oryginały w futerale), sprzedawca woli odbiór w Malmö – wysyłkę do PL trzeba uzgodnić.",
    "firstSeen": "2026-12-24T07:15+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -5513,7 +5753,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: lekka (4 kg) Gibson Les Paul Classic Antique z 2007 r., praktycznie nieużywana. Odsprzedaż: ok. 21% pod medianą 8 używanych Les Paul Classic Antique 2007 w Europie (Gibson – próg 10%). Ryzyko: brak informacji o wysyłce, płatność bez ochrony kupującego (Mobilepay/przelew); futerał Thomann zamiast oryginalnego Gibsona.",
    "firstSeen": "2026-12-24T07:15+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -5667,7 +5907,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: amerykańska Flying V z gryfem Slim Taper, przetwornikami '57 Classic/BurstBucker 3 (Alnico II) i coil splitem – od klasycznego PAF po hard rock; obszycie korpusu i gryfu wyróżnia ją wśród zwykłych Flying V. Odsprzedaż: ok. 21% pod medianą 51 używanych Gibson Flying V (bez Custom Shop, reedycji '58/'67, B-2/Faded/Tribute) w Europie (premium – próg 10%); model wycofany. Ryzyko: widoczne ślady użytkowania i buckle rash z tyłu, tylko gigbag; prywatny sprzedawca w Szwecji – wysyłkę do PL i płatność z ochroną trzeba uzgodnić; poprosić o numer seryjny i zdjęcia główki (pęknięcia).",
    "firstSeen": "2026-12-14T07:27+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -5685,84 +5925,6 @@
      "dealPct": 23.0
     }
    ]
-  },
-  {
-   "id": "ka-3585581649",
-   "source": "Kleinanzeigen",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/g-l-legacy-usa/3585581649-74-7087",
-   "title": "G&L Legacy USA (2010) Fullerton Red",
-   "originalTitle": "G&L Legacy USA",
-   "description": "G&L Legacy z USA z 2010 roku w zadbanym stanie. Korpus z olchy, gryf klonowy z palisandrową podstrunnicą o promieniu 12\". Trzy przetworniki single coil G&L Alnico V, pasywne potencjometry Treble i Bass – według sprzedawcy daje to wyraźnie większą wszechstronność niż klasyczne układy „vintage”. Maskownica, osłony przetworników i gałki w kolorze kremowym, główka lakierowana w kolorze korpusu (Fullerton Red). Wydruku specyfikacji w 2010 roku jeszcze nie było. Brak futerału – przy wysyłce gitara trafi do używanego futerału TKL. Sprzedaż prywatna: bez gwarancji i zwrotu, wysyłka na koszt i ryzyko kupującego.",
-   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7ee36ba4-99b7-43f2-a24f-ee891b4937a7?rule=$_59.JPG",
-   "condition": "Zadbany wg sprzedawcy („Sehr Gut” wg Kleinanzeigen); bez futerału (do wysyłki używany futerał TKL)",
-   "listingType": "kup teraz / ogłoszenie",
-   "auctionEnd": null,
-   "location": "Igling (Bawaria), DE",
-   "currency": "EUR",
-   "priceOriginal": 1100,
-   "shippingOriginal": 50,
-   "price": {
-    "cena": 4843,
-    "wysylka": 220,
-    "clo": 0,
-    "vat": 0,
-    "oplaty": 0,
-    "razem": 5063
-   },
-   "shippingNote": "Założenie: ubezpieczona paczka DE→PL ok. 50 € (wysyłka na koszt i ryzyko kupującego, w używanym futerale TKL).",
-   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
-   "marketValue": 6380.0,
-   "valueVerified": true,
-   "valueMethod": "Mediana 7 porównywalnych używanych ofert (Marktplaats 2, willhaben 2, Kleinanzeigen 1, 2dehands 1, Tori 1), zakres 5060–7000 zł",
-   "valueSources": [
-    {
-     "label": "Reverb – używane w UE",
-     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=g&l%20legacy%20usa&condition=used"
-    },
-    {
-     "label": "OLX – podobne ogłoszenia",
-     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-g&l-legacy-usa/"
-    },
-    {
-     "label": "willhaben: G&L Legacy USA HSS Strat schwarz (Leo Fender Stratocaster) (6384 zł)",
-     "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/g-l-legacy-usa-hss-strat-schwarz-leo-fender-stratocaster-1339758471/"
-    },
-    {
-     "label": "Marktplaats: G&L Fullerton USA Legacy Deluxe 2020. (6582 zł)",
-     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-elektrisch/m2470686920-g-l-fullerton-usa-legacy-deluxe-2020"
-    },
-    {
-     "label": "2dehands: G&L Fullerton USA Legacy Deluxe 2020 (6582 zł)",
-     "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-elektrisch/m2470722649-g-l-fullerton-usa-legacy-deluxe-2020"
-    }
-   ],
-   "dealPct": 20.6,
-   "validTo": null,
-   "postedOrSince": "2026-11-29",
-   "scores": {
-    "cena": 8,
-    "stan": 7,
-    "sprzedawca": 6,
-    "oryginalnosc": 8,
-    "grywalnosc": 8,
-    "plynnosc": 5,
-    "wysylka": 7
-   },
-   "overall": 7.0,
-   "verdict": "do rozważenia",
-   "reasoning": "Gra: G&L Legacy USA – Strat od firmy Leo Fendera z Fullerton, przetworniki Alnico V i układ PTB (osobne Treble i Bass) dają więcej barw niż klasyczny Strat; promień 12\" wygodny do bendów. Odsprzedaż: ok. 21% pod medianą 7 używanych G&L Legacy USA w Europie (G&L USA – próg 10%), ale mała próba porównań i G&L sprzedaje się wolniej niż Fender. Ryzyko: brak oryginalnego futerału, prywatny sprzedawca bez gwarancji – poprosić o numer seryjny i zdjęcia progów, płatność z ochroną kupującego.",
-   "firstSeen": "2026-12-04T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
-   "status": "aktywne",
-   "type": "Strat / ST",
-   "brand": "G&L",
-   "dealThreshold": 10,
-   "descFetched": "2026-12-04T07:23Z",
-   "descStatus": "OK",
-   "descOrig": "Verkaufe eine 2010 G&L Legacy, USA,. Sie einem gepflegten Zustand.\nDer Body ist aus Erle und der Ahornhals hat ein Palisandergriffbrett mit12“ Radius.\nDie drei G&L Alnico V Singlecoils werden mit passiver Treble and Bass Potis geregelt. Daturch hat die Gitarre deutlich mehr Variabilität als eine herkömmliche \"Vintage\"-Schaltungen.\nDas Pickguard, die Pickup Cover und die Regler sind in Creme. Und Harmoniert sehr gut mit dem Fullerton Red.\nDie Kopfplatte ist in Korpusfarbe lackiert.\nEinen Ausdruck mit den Spezifikationen gab es 2010 noch nicht.\n\nZur Gitarre gehört kein Koffer. Wenn die G&L versendet werden soll, Erfolg dies in einen gebrauchten TKL Koffer.\n\nBei Interesse oder Fragen gerne melden.\n\nGebraucht, von Privat: keine Garantie, Rücknahme, Versand aus Kosten und Risiko des Käufers.",
-   "descLang": "de",
-   "descPl": "Sprzedam G&L Legacy z 2010 roku, USA. Jest w zadbanym stanie.\nKorpus jest z olchy, a klonowy gryf ma palisandrową podstrunnicę o promieniu 12\".\nTrzy przetworniki single coil G&L Alnico V są regulowane pasywnymi potencjometrami Treble i Bass. Dzięki temu gitara ma wyraźnie większe możliwości brzmieniowe niż konwencjonalne układy „vintage”.\nMaskownica, osłony przetworników i gałki są w kolorze kremowym. I bardzo dobrze komponują się z kolorem Fullerton Red.\nGłówka jest lakierowana w kolorze korpusu.\nWydruku ze specyfikacją w 2010 roku jeszcze nie było.\n\nDo gitary nie należy futerał. Jeśli G&L ma zostać wysłana, nastąpi to w używanym futerale TKL.\n\nW razie zainteresowania lub pytań proszę o kontakt.\n\nUżywana, od osoby prywatnej: bez gwarancji, bez zwrotu, wysyłka na koszt i ryzyko kupującego.",
-   "typeManual": true
   },
   {
    "id": "reverb-104735026",
@@ -5830,7 +5992,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Les Paul Classic 2015 z cienkim gryfem SlimTaper, przetwornikami '57 Classic/Super '57, coil-split i boostem; problematyczne automatyczne klucze G-Force zastąpione blokowanymi Graph Tech Ratio, progi prawie nowe. Odsprzedaż: ok. 20% pod medianą 91 używanych Gibson Les Paul Classic (bez Custom Shop/Historic) w Europie (premium – próg 10%), ale rocznik 2015 (G-Force, próg zerowy, szersza podstrunnica) jest mniej poszukiwany i zwykle tańszy niż inne roczniki. Ryzyko: duża rysa z tyłu korpusu; sprzedawca bez statusu Preferred (29 opinii, 100%); ta sama gitara jest też w ogłoszeniu na Marktplaats – zakup przez Reverb z ochroną kupującego.",
    "firstSeen": "2026-11-26T07:18+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -5907,7 +6069,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: American Ultra – nowoczesny profil Modern D, compound radius 10–14\", przetworniki Ultra Noiseless z S-1 i klucze blokowane; egzemplarz praktycznie nowy. Odsprzedaż: ok. 20% pod medianą 14 używanych American Ultra Stratocaster (I generacji, bez Luxe/HSS) w Europie, z doliczonym kosztem dojazdu (premium – próg 10%). Ryzyko: wyłącznie odbiór osobisty w Hamburgu (sprzedawca kategorycznie nie wysyła) – koszt i czas dojazdu; przed zapłatą sprawdzić numer seryjny i ograć na miejscu.",
    "firstSeen": "2026-11-22T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -6077,7 +6239,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: American Ultra – nowoczesny profil Modern D, compound radius 10–14\" i przetworniki Ultra Noiseless; progi bez zużycia, dobra akcja. Odsprzedaż: ok. 20% pod medianą 13 używanych American Ultra Stratocaster (I generacji) w Europie – ostrożna wycena (premium – próg 10%); jeśli to faktycznie Ultra II, okazja jest większa. Ryzyko: niejasna generacja (tytuł „Ultra II”, opis „American Ultra”) – poprosić o zdjęcie numeru seryjnego i główki; krótki opis; prywatny sprzedawca – płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-18T07:24+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -6154,7 +6316,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: aktualna seria American Professional II – gryf Deep C z zaokrąglonymi krawędziami, V-Mod II i przełącznik push-push, uniwersalny Strat. Odsprzedaż: ok. 19% pod medianą 30 używanych AP II Stratocaster w Europie (premium – próg 10%); jeden z najłatwiej sprzedawalnych modeli Fendera. Ryzyko: prywatny sprzedawca bez rękojmi; sprzedawca woli odbiór – wysyłkę uzgodnić, płacić tylko z ochroną kupującego. To samo ogłoszenie jest wystawione dwa razy (Kleinanzeigen 3571831727).",
    "firstSeen": "2026-11-16T07:22+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -6231,7 +6393,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: aktualny amerykański Strat – przetworniki V-Mod II, gryf Deep C z zaoblonymi krawędziami podstrunnicy, klonowa podstrunnica; egzemplarz z pierwszej ręki w doskonałym stanie, z futerałem. Odsprzedaż: ok. 19% pod medianą 28 używanych AP II Stratocasterów w Europie (premium – próg 10%); jeden z najpłynniejszych modeli na rynku wtórnym. Ryzyko: prywatny sprzedawca bez gwarancji, wysyłkę trzeba uzgodnić – tylko ubezpieczona paczka i płatność z ochroną kupującego; poprosić o numer seryjny.",
    "firstSeen": "2026-12-04T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -6308,7 +6470,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Fender Custom Shop Stratocaster z 1998 r. w wykończeniu Sienna Sunburst z przetwornikami Lundgren BJFE (oryginały w komplecie) i kluczami blokowanymi Sperzel; po przeglądzie i regulacji w sklepie Musikbörsen Örebro, w twardym futerale. Odsprzedaż: ok. 19% pod medianą 86 używanych Fender Custom Shop Stratocaster w Europie (premium – próg 10%); obecność oryginalnych przetworników pozwala wrócić do pełnego oryginału. Ryzyko: zakup ze sklepu z min. 6-miesięczną gwarancją; potwierdzić wysyłkę do PL, obecność certyfikatu (COA) i numer seryjny.",
    "firstSeen": "2026-12-18T07:28+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -6385,7 +6547,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Fender Custom Shop American Classic Stratocaster z 1996 roku (3,8 kg), po przeglądzie i regulacji w sklepie Musikbörsen Jönköping. Odsprzedaż: ok. 19% pod medianą 86 używanych Fender Custom Shop Stratocaster w Europie (premium – próg 10%). Ryzyko: bardzo krótki opis – brak informacji o futerale, certyfikacie (COA) i ewentualnych modyfikacjach; dopytać sklep przed zakupem i potwierdzić wysyłkę do PL.",
    "firstSeen": "2026-12-18T07:28+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -6462,7 +6624,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Fender Custom Shop '69 Strat Closet Classic z pickupami Abigail Ybarra, z oryginalną fakturą. Odsprzedaż: ok. 19% pod medianą 186 używanych Fender CS Stratocaster w Europie (Fender – próg 10%). Ryzyko: obicia na korpusie i wymieniony przełącznik (odwracalne – oryginał w zestawie); brak informacji o futerale – dopytać.",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -6547,7 +6709,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Gibson SG Standard z 2023 r. w rzadziej spotykanym kolorze Classic White, mało grany egzemplarz. Odsprzedaż: ok. 19% pod medianą 171 używanych Gibson SG Standard w Europie (Gibson – próg 10%), wysoka płynność modelu. Minusy/ryzyko: egzemplarz z Gibson Demo Shop (pieczęć DEMO obniża nieco wartość przy odsprzedaży) oraz rysa lakieru przy siodełku i plamka z tyłu – poprosić o dokładne zdjęcia tych miejsc i dopytać o pokrowiec/futerał.",
    "firstSeen": "2026-12-19T07:27+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "SG",
    "brand": "Gibson",
@@ -6624,7 +6786,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Explorer z USA (Nashville 2010) z hebanową podstrunnicą i przetwornikami 496R/500T – po świeżym serwisie (kościane siodełko, wyrównane progi). Odsprzedaż: ok. 18% pod medianą 59 używanych Gibson Explorer w Europie (premium – próg 10%), ale skazy (przypalenie, przebarwienia) i wymienione potencjometry obniżają wartość przy odsprzedaży. Ryzyko: sprzedawca chce PayPal „znajomi” (bez ochrony) – płacić tylko z ochroną kupującego; wysyłkę do PL trzeba uzgodnić.",
    "firstSeen": "2026-12-10T07:16+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -6701,7 +6863,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: klasyczne półpudło Gibson Memphis ES-335 Figured (2010) z płomienistym klonem w wykończeniu Sunburst; egzemplarz w bardzo dobrym stanie po przeglądzie i regulacji w sklepie Musikbörsen Göteborg, z oryginalnym futerałem. Odsprzedaż: ok. 18% pod medianą 19 używanych Gibson ES-335 Figured w Europie (premium – próg 10%); ES-335 Figured z Memphis ma bardzo wysoką płynność odsprzedaży. Ryzyko: zakup ze sklepu z min. 6-miesięczną gwarancją obniża ryzyko; potwierdzić koszt wysyłki do Polski i poprosić o numer seryjny oraz certyfikat (COA).",
    "firstSeen": "2026-12-18T07:28+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "Gibson",
@@ -6778,7 +6940,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Suhr Classic S Antique – butikowy Strat z Kalifornii z fabrycznym agingiem, układ SSS i palisandrowa podstrunnica; egzemplarz praktycznie nowy. Odsprzedaż: ok. 18% pod medianą 12 używanych Suhr Classic Antique w Europie (butik – próg 10%); Suhr sprzedaje się wolniej niż Fender. Uwaga: to ponowne wystawienie gitary z zakończonej oferty dba-27324454 (wtedy 19 500 DKK), teraz 18 900 DKK. Ryzyko: prywatny sprzedawca w Danii, wysyłkę i płatność z ochroną trzeba uzgodnić.",
    "firstSeen": "2026-12-24T07:15+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Suhr",
@@ -6855,7 +7017,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Paloma to Duesenberg z humbuckerem Grand Vintage i single coilem Domino P90, niemiecka jakość wykonania. Odsprzedaż: ok. 17% pod medianą 10 używanych Paloma w Europie (premium – próg 10%); rynek Duesenberga jest węższy niż Fendera czy Gibsona. Ryzyko: brak lokalizacji i sposobu wysyłki w ogłoszeniu, prywatny sprzedawca w Finlandii – płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-09T11:35+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Inne",
    "brand": "Duesenberg",
@@ -6940,7 +7102,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: limitowany Explorer 120th Anniversary (2014) – mahoń „A”, Burstbuckery Pro, lakier nitro, lekki (3,7 kg); stan bardzo dobry z oryginalnym futerałem i dokumentami. Odsprzedaż: ok. 17% pod medianą 59 używanych Gibson Explorer w Europie (premium – próg 10%); seria rocznicowa pomaga przy odsprzedaży. Ryzyko: prywatny sprzedawca, wysyłka dużego futerału droższa – tylko ubezpieczona paczka i płatność z ochroną kupującego; poprosić o numer seryjny.",
    "firstSeen": "2026-12-10T07:16+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -7017,7 +7179,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Les Paul Classic ze smukłym gryfem 60s i gorącymi przetwornikami 496R/500T – mocne, rockowe brzmienie; ciężka (4,5 kg). Odsprzedaż: ok. 17% pod medianą 90 używanych Les Paul Classic w Europie (premium – próg 10%); LP Classic to płynny model. Ryzyko: tylko odbiór i gotówka w Pfullingen (daleko od Polski, doliczono dojazd ok. 100 €) – brak ochrony kupującego; przed wyjazdem poprosić o zdjęcia numeru seryjnego, główki i progów; możliwość wypróbowania na miejscu.",
    "firstSeen": "2026-11-18T07:24+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -7094,7 +7256,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: American Professional II Strat z 2024 r., lekka, mało używana – solidny, uniwersalny Strat USA. Odsprzedaż: ok. 17% pod medianą 34 używanych Am Pro II Strat w Europie (Fender – próg 10%); bardzo płynny model. Minusy: brak informacji o futerale/pokrowcu, skąpy opis. Ryzyko: przy wysyłce tylko przelew/PayPal „znajomi” bez ochrony i bez rękojmi – najlepiej odbiór osobisty z testem albo bezpieczna forma płatności.",
    "firstSeen": "2026-12-17T07:21+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -7171,7 +7333,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Rickenbacker 330 – półpudłowy korpus z otworem w kształcie kropli, cienki gryf i jasne, „dzwoniące” brzmienie (Beatles, The Jam, Byrds); specyficzna, ale bardzo charakterystyczna gitara. Odsprzedaż: ok. 17% pod medianą 13 używanych Rickenbackerów 330 w Europie (premium – próg 10%); 330 sprzedają się dobrze, egzemplarz z 1989 ma też walor kolekcjonerski. Ryzyko: bardzo skąpe ogłoszenie (jedno zdjęcie, brak opisu stanu i futerału) – przed decyzją poprosić o więcej zdjęć (progi, mostek, gniazdo, tył), potwierdzenie oryginalności przetworników i numeru seryjnego; wysyłka z Austrii do uzgodnienia.",
    "firstSeen": "2026-12-01T07:21+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "Rickenbacker",
@@ -7248,7 +7410,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: sygnatura Johna Petrucciego – 24 progi, piezo, push-boost i klucze blokowane Schaller, z futerałem Music Man Limited Edition. Odsprzedaż: ok. 16% pod medianą 27 używanych Music Man JP6 w Europie (premium – próg 10%). Ryzyko: opis ogłoszenia jest słowo w słowo taki sam jak w aktywnej ofercie ka-3591178476 innego sprzedawcy (inny egzemplarz na zdjęciach) – przed zakupem koniecznie zweryfikować sprzedawcę, numer seryjny i zdjęcia z kartką; sprzedaż prywatna bez rękojmi.",
    "firstSeen": "2026-12-24T07:15+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Music Man",
@@ -7325,7 +7487,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Suhr Classic S – butikowy Strat z USA o bardzo równym wykonaniu, klonowa podstrunnica; egzemplarz z 2017 r. w bardzo dobrym stanie, tylko mała szkoda lakieru. Odsprzedaż: ok. 16% pod medianą 22 używanych Suhr Classic w Europie (butik – próg 10%); Suhr dobrze trzyma wartość. Ryzyko: prywatny sprzedawca, bez zwrotów i wymian, cena ostateczna; gigbag zamiast futerału – tylko ubezpieczona paczka i płatność z ochroną kupującego; poprosić o numer seryjny i zdjęcie szkody lakieru.",
    "firstSeen": "2026-12-08T07:18+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Suhr",
@@ -7335,6 +7497,97 @@
    "descOrig": "Ich verkaufe eine Suhr Classic S aus dem Jahr 2017 – eine außergewöhnliche Gitarre, über die man nicht viele Worte verlieren muss.\n\nIch verkaufe sie, da sie in meiner Sammlung überzählig ist.\n\nKleine Schade im Lack, am Bild no5.\n\nKeine Tauschgeschäfte, keine Rücknahme. Der Preis wurde bereits reduziert und ist fest.\n\nCase Candy und Gigbag sind im Lieferumfang enthalten.",
    "descLang": "de",
    "descPl": "Sprzedaję Suhr Classic S z 2017 roku – wyjątkową gitarę, o której nie trzeba wiele mówić.\n\nSprzedaję ją, ponieważ jest zbędna w mojej kolekcji.\n\nMała szkoda w lakierze, na zdjęciu nr 5.\n\nBez wymian, bez zwrotów. Cena została już obniżona i jest stała.\n\nCase candy i gigbag są w zestawie."
+  },
+  {
+   "id": "ka-3565389449",
+   "source": "Kleinanzeigen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/fender-stratocaster-american-professional-ii-strat-pro-mercury/3565389449-74-3826",
+   "title": "Fender American Professional II Stratocaster HSS Mercury",
+   "originalTitle": "Fender Stratocaster American Professional II Strat Pro Mercury",
+   "description": "Fender American Professional II Stratocaster HSS w wykończeniu Mercury. Według sprzedawcy w bardzo dobrym stanie jak na używany egzemplarz; w zestawie ramię tremolo, pokrowiec Fendera i dokumenty. Waga 3,84 kg. Sprzedawca udostępnia krótkie demo wideo. Wysyłka lub odbiór. Sprzedaż prywatna bez zwrotu, gwarancji i rękojmi.",
+   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0c161ed6-3f53-4e6c-a139-0a6f93a575da?rule=$_59.JPG",
+   "condition": "Bardzo dobry (wg sprzedawcy), pokrowiec Fender, ramię tremolo, dokumenty",
+   "listingType": "kup teraz / ogłoszenie",
+   "auctionEnd": null,
+   "location": "Drezno, DE",
+   "currency": "EUR",
+   "priceOriginal": 1345.0,
+   "shippingOriginal": 50,
+   "price": {
+    "cena": 5921,
+    "wysylka": 220,
+    "clo": 0,
+    "vat": 0,
+    "oplaty": 0,
+    "razem": 6141
+   },
+   "shippingNote": "Założenie: ubezpieczona paczka DE→PL ok. 50 € (sprzedawca podaje wysyłkę od 5,90 € w Niemczech; wysyłkę do Polski trzeba uzgodnić). Cena do negocjacji (VB).",
+   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
+   "marketValue": 7320.0,
+   "valueVerified": true,
+   "valueMethod": "Mediana 8 porównywalnych używanych ofert (Kleinanzeigen 4, Reverb 2, Marktplaats 1, Bazoš.sk 1), zakres 6140–8360 zł",
+   "valueSources": [
+    {
+     "label": "Reverb – używane w UE",
+     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=fender%20american%20professional%20ii%20stratocaster%20hss&condition=used"
+    },
+    {
+     "label": "OLX – podobne ogłoszenia",
+     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-fender-american-professional-ii-stratocaster-hss/"
+    },
+    {
+     "label": "Kleinanzeigen: Fender American Professional II Stratocaster HSS neuwertig (7466 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/fender-american-professional-ii-stratocaster-hss-neuwertig/3508182240-74-9491"
+    },
+    {
+     "label": "Reverb: Fender American Professional II Stratocaster HSS with Rosewo (7180 zł)",
+     "url": "https://reverb.com/item/101121010-fender-american-professional-ii-stratocaster-hss-with-rosewood-fretboard-2022-3-color-sunburst"
+    },
+    {
+     "label": "Kleinanzeigen: 2023 Fender American Professional II HSS Stratocaster (7901 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/2023-fender-american-professional-ii-hss-stratocaster/3531701247-74-2162"
+    }
+   ],
+   "dealPct": 16.1,
+   "validTo": null,
+   "postedOrSince": "2026-11-08",
+   "scores": {
+    "cena": 7,
+    "stan": 8,
+    "sprzedawca": 6,
+    "oryginalnosc": 8,
+    "grywalnosc": 8,
+    "plynnosc": 8,
+    "wysylka": 7
+   },
+   "overall": 7.5,
+   "verdict": "do rozważenia",
+   "reasoning": "Gra: American Professional II w konfiguracji HSS – humbucker przy mostku daje więcej przesteru niż klasyczny Strat. Odsprzedaż: ok. 16% pod medianą 8 używanych AP II Strat HSS w Europie (premium – próg 10%); pula porównań jest mała, więc wycena mniej pewna. Ryzyko: tylko pokrowiec zamiast futerału, prywatny sprzedawca bez gwarancji; cena do negocjacji – Drezno jest blisko granicy, możliwy odbiór osobisty.",
+   "firstSeen": "2026-11-14T07:32+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
+   "status": "aktywne",
+   "type": "Strat / ST",
+   "brand": "Fender",
+   "dealThreshold": 10,
+   "descFetched": "2026-11-16T07:24Z",
+   "descStatus": "OK",
+   "descOrig": "kurzes Demo-Video von mir:\n\n[link]\n\nIch verkaufe eine Fender American Professional II HSS Stratocaster in coolem Mercury Finish.\nDie Gitarre ist in sehr gutem gebrauchten Zustand, der Tremolo-Hebel und ein Fender Gigbag sowie Papiere sind mit dabei. Das Gewicht liegt bei noch angenehmen 3,84kg.\n\nVersand oder Abholung möglich.\n\nPrivatverkauf, keine Rücknahme oder Garantie / Gewährleistung.",
+   "descLang": "de",
+   "descPl": "krótkie demo wideo ode mnie:\n\n[link]\n\nSprzedaję Fender American Professional II HSS Stratocaster w fajnym wykończeniu Mercury.\nGitara jest w bardzo dobrym stanie jak na używaną, w zestawie ramię tremolo, pokrowiec Fender oraz dokumenty. Waga to wciąż przyjemne 3,84kg.\n\nMożliwa wysyłka lub odbiór.\n\nSprzedaż prywatna, bez zwrotu, gwarancji i rękojmi.",
+   "priceHistory": [
+    {
+     "date": "2026-11-16T07:22+00:00",
+     "priceOriginal": 1399,
+     "razem": 6379,
+     "dealPct": 12.9
+    },
+    {
+     "date": "2026-12-25T07:21+00:00",
+     "priceOriginal": 1350.0,
+     "razem": 6164,
+     "dealPct": 15.8
+    }
+   ]
   },
   {
    "id": "ka-3575841008",
@@ -7402,7 +7655,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: American Professional II Telecaster z gryfem Deep C i przetwornikami V-Mod II, dodatkowo locking tunery – według sprzedawcy dobrze ustawiona. Odsprzedaż: ok. 16% pod medianą 15 używanych AP II Telecaster w Europie (premium – próg 10%); AP II Tele to płynny model, a futerał Fender w zestawie pomaga przy odsprzedaży. Ryzyko: brak opisu stanu wizualnego – poprosić o zdjęcia progów i ewentualnych obić; zapytać o oryginalne klucze i koszt wysyłki do PL; prywatny sprzedawca bez zwrotów – płacić z ochroną kupującego.",
    "firstSeen": "2026-11-19T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Tele / T",
    "brand": "Fender",
@@ -7412,91 +7665,6 @@
    "descOrig": "Fender American Professional II Telecaster RW Olympic white Locking Tuner\n\nVerkaufe meine gut eingestellte und wunderbar klingende Fender American Professional II Tele RW mit Fender Locking Tuner und Fender Deluxe Molded Case\nTelecaster E-Gitarre aus der American Professional II Serie\nKorpus aus Erle, mit Contoured Neck Heel\nAhornhals mit \"Super-Natural\" Satin Finish\nDeep-C Halsprofil\nPalisandergriffbrett mit 22 Narrow Tall Bünden\nZwei Fender V-Mod II Telecaster Single Coils\n3-Saddle Top-Load/String-Thru Telecaster Brücke mit \"Bullet\"-Saitenreitern\nNickel/Chrom-Hardware\n!!!! Fender Locking Mechaniken !!!!!\nOlympic white\nInklusive Fender Deluxe Molded Case\n\nIch spare mir an dieser Stelle die sonst üblichen Lobhudeleien. Jeder der sich für ein solche Gitarre interessiert, weiß um welch tolles Instrument es sich handelt.\nWenn Sie noch Fragen haben oder weitere Bilder benötigen, steh ich Ihnen gern zur Verfügung.\nUnd nun viel Spaß !\n\nPrivatverkauf, keine Garantie oder Rücknahme. Die Ware wird unter Ausschluss jeglicher Gewährleistung, Rückgabe und Rücknahme verkauft. Sie wird wie beschrieben und abgebildet verkauft Internationale Bieter, bitte vorher die Portokosten erfragen. Versandkostenfrei gilt nur innerhalb Deutschland.Vielen Dank",
    "descLang": "de",
    "descPl": "Fender American Professional II Telecaster RW Olympic white Locking Tuner\n\nSprzedaję mojego dobrze ustawionego i wspaniale brzmiącego Fendera American Professional II Tele RW z kluczami Fender Locking Tuner i futerałem Fender Deluxe Molded Case\nGitara elektryczna Telecaster z serii American Professional II\nKorpus z olchy, z wyprofilowaną piętą gryfu (Contoured Neck Heel)\nKlonowy gryf z satynowym wykończeniem \"Super-Natural\"\nProfil gryfu Deep-C\nPalisandrowa podstrunnica z 22 progami Narrow Tall\nDwa przetworniki Fender V-Mod II Telecaster Single Coil\n3-siodełkowy mostek Telecaster Top-Load/String-Thru z siodełkami \"Bullet\"\nOsprzęt nikiel/chrom\n!!!! Klucze blokowane Fender !!!!!\nOlympic white\nW zestawie futerał Fender Deluxe Molded Case\n\nDaruję sobie w tym miejscu zwyczajowe peany. Każdy, kto interesuje się taką gitarą, wie, o jak wspaniały instrument chodzi.\nJeśli mają Państwo jeszcze pytania lub potrzebują dodatkowych zdjęć, jestem do dyspozycji.\nA teraz miłej zabawy!\n\nSprzedaż prywatna, bez gwarancji i zwrotów. Towar jest sprzedawany z wyłączeniem wszelkiej rękojmi, zwrotu i odbioru. Jest sprzedawany tak, jak opisano i pokazano na zdjęciach. Kupujących z zagranicy proszę o wcześniejsze zapytanie o koszty wysyłki. Darmowa wysyłka obowiązuje tylko na terenie Niemiec. Dziękuję"
-  },
-  {
-   "id": "ka-3565389449",
-   "source": "Kleinanzeigen",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/fender-stratocaster-american-professional-ii-strat-pro-mercury/3565389449-74-3826",
-   "title": "Fender American Professional II Stratocaster HSS Mercury",
-   "originalTitle": "Fender Stratocaster American Professional II Strat Pro Mercury",
-   "description": "Fender American Professional II Stratocaster HSS w wykończeniu Mercury. Według sprzedawcy w bardzo dobrym stanie jak na używany egzemplarz; w zestawie ramię tremolo, pokrowiec Fendera i dokumenty. Waga 3,84 kg. Sprzedawca udostępnia krótkie demo wideo. Wysyłka lub odbiór. Sprzedaż prywatna bez zwrotu, gwarancji i rękojmi.",
-   "photo": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0c161ed6-3f53-4e6c-a139-0a6f93a575da?rule=$_59.JPG",
-   "condition": "Bardzo dobry (wg sprzedawcy), pokrowiec Fender, ramię tremolo, dokumenty",
-   "listingType": "kup teraz / ogłoszenie",
-   "auctionEnd": null,
-   "location": "Drezno, DE",
-   "currency": "EUR",
-   "priceOriginal": 1350.0,
-   "shippingOriginal": 50,
-   "price": {
-    "cena": 5944,
-    "wysylka": 220,
-    "clo": 0,
-    "vat": 0,
-    "oplaty": 0,
-    "razem": 6164
-   },
-   "shippingNote": "Założenie: ubezpieczona paczka DE→PL ok. 50 € (sprzedawca podaje wysyłkę od 5,90 € w Niemczech; wysyłkę do Polski trzeba uzgodnić). Cena do negocjacji (VB).",
-   "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
-   "marketValue": 7320.0,
-   "valueVerified": true,
-   "valueMethod": "Mediana 8 porównywalnych używanych ofert (Kleinanzeigen 4, Reverb 2, Marktplaats 1, Bazoš.sk 1), zakres 6140–8360 zł",
-   "valueSources": [
-    {
-     "label": "Reverb – używane w UE",
-     "url": "https://reverb.com/marketplace?item_region=EUR_EU&product_type=electric-guitars&query=fender%20american%20professional%20ii%20stratocaster%20hss&condition=used"
-    },
-    {
-     "label": "OLX – podobne ogłoszenia",
-     "url": "https://www.olx.pl/muzyka-edukacja/instrumenty/q-fender-american-professional-ii-stratocaster-hss/"
-    },
-    {
-     "label": "Kleinanzeigen: Fender American Professional II Stratocaster HSS neuwertig (7466 zł)",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/fender-american-professional-ii-stratocaster-hss-neuwertig/3508182240-74-9491"
-    },
-    {
-     "label": "Reverb: Fender American Professional II Stratocaster HSS with Rosewo (7180 zł)",
-     "url": "https://reverb.com/item/101121010-fender-american-professional-ii-stratocaster-hss-with-rosewood-fretboard-2022-3-color-sunburst"
-    },
-    {
-     "label": "Kleinanzeigen: 2023 Fender American Professional II HSS Stratocaster (7901 zł)",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/2023-fender-american-professional-ii-hss-stratocaster/3531701247-74-2162"
-    }
-   ],
-   "dealPct": 15.8,
-   "validTo": null,
-   "postedOrSince": "2026-11-08",
-   "scores": {
-    "cena": 7,
-    "stan": 8,
-    "sprzedawca": 6,
-    "oryginalnosc": 8,
-    "grywalnosc": 8,
-    "plynnosc": 8,
-    "wysylka": 7
-   },
-   "overall": 7.5,
-   "verdict": "do rozważenia",
-   "reasoning": "Gra: American Professional II w konfiguracji HSS – humbucker przy mostku daje więcej przesteru niż klasyczny Strat. Odsprzedaż: ok. 16% pod medianą 8 używanych AP II Strat HSS w Europie (premium – próg 10%); pula porównań jest mała, więc wycena mniej pewna. Ryzyko: tylko pokrowiec zamiast futerału, prywatny sprzedawca bez gwarancji; cena do negocjacji – Drezno jest blisko granicy, możliwy odbiór osobisty.",
-   "firstSeen": "2026-11-14T07:32+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
-   "status": "aktywne",
-   "type": "Strat / ST",
-   "brand": "Fender",
-   "dealThreshold": 10,
-   "descFetched": "2026-11-16T07:24Z",
-   "descStatus": "OK",
-   "descOrig": "kurzes Demo-Video von mir:\n\n[link]\n\nIch verkaufe eine Fender American Professional II HSS Stratocaster in coolem Mercury Finish.\nDie Gitarre ist in sehr gutem gebrauchten Zustand, der Tremolo-Hebel und ein Fender Gigbag sowie Papiere sind mit dabei. Das Gewicht liegt bei noch angenehmen 3,84kg.\n\nVersand oder Abholung möglich.\n\nPrivatverkauf, keine Rücknahme oder Garantie / Gewährleistung.",
-   "descLang": "de",
-   "descPl": "krótkie demo wideo ode mnie:\n\n[link]\n\nSprzedaję Fender American Professional II HSS Stratocaster w fajnym wykończeniu Mercury.\nGitara jest w bardzo dobrym stanie jak na używaną, w zestawie ramię tremolo, pokrowiec Fender oraz dokumenty. Waga to wciąż przyjemne 3,84kg.\n\nMożliwa wysyłka lub odbiór.\n\nSprzedaż prywatna, bez zwrotu, gwarancji i rękojmi.",
-   "priceHistory": [
-    {
-     "date": "2026-11-16T07:22+00:00",
-     "priceOriginal": 1399,
-     "razem": 6379,
-     "dealPct": 12.9
-    }
-   ]
   },
   {
    "id": "reverb-104380215",
@@ -7564,7 +7732,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: japońska E-II Eclipse – singlecut z mahoniu z hebanową podstrunnicą; zestaw EMG Marty Friedman i stroikowy mostek Gotoh 510FA, wg sprzedawcy świetnie gra, progi w dobrym stanie. Odsprzedaż: ok. 16% pod medianą 16 używanych ESP E-II Eclipse w Europie (premium – próg 10%); rzadszy kolor Blue Natural Fade pomaga. Ryzyko: widoczne obicia i rysy oraz wymienione przetworniki/mostek obniżają oryginalność (oryginalny mostek w komplecie, brak informacji o oryginalnych przetwornikach), brak twardego futerału – zapytać o oryginalne przetworniki; zakup z ochroną Reverb.",
    "firstSeen": "2026-11-24T07:14+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "ESP",
@@ -7641,7 +7809,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Gibson Flying V (2018) w wykończeniu Wine Red, dobry stan gryfu i progów, po przeglądzie i regulacji w sklepie Musikbörsen Jönköping. Odsprzedaż: ok. 16% pod medianą 68 używanych Gibson Flying V w Europie (premium – próg 10%). Ryzyko: widoczne obicia lakieru (dings) obniżają atrakcyjność wizualną, brak wzmianki o futerale/pokrowcu; dopytać sklep o futerał, szczegóły obić i wysyłkę do PL.",
    "firstSeen": "2026-12-18T07:28+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -7718,7 +7886,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Gibson Explorer USA z niską akcją. Odsprzedaż: ok. 16% pod medianą 116 używanych Gibson Explorer w Europie (Gibson – próg 10%). Ryzyko: brak roku produkcji i futerału, wysyłka tylko po uzgodnieniu – ustalić rocznik (numer seryjny) i warunki wysyłki do PL.",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -7795,7 +7963,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Gibson Explorer z mocnymi przetwornikami Dirty Fingers – agresywne, rockowo-metalowe brzmienie; egzemplarz nowy, w kartonie. Odsprzedaż: ok. 16% pod medianą 57 używanych Gibson Explorer USA (bez Custom Shop, B-2 i sygnatur) w Europie (premium – próg 10%); Explorer z Dirty Fingers (seria 80s) ma dobry popyt. Ryzyko: bardzo krótki opis bez rocznika i wersji – poprosić o numer seryjny, zdjęcie główki i dowód zakupu (gwarancja Gibsona); prywatny sprzedawca – płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-22T07:20+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -7872,7 +8040,7 @@
    "verdict": "polecam",
    "reasoning": "Gra: Les Paul Custom '70s z 2025 r. – heban, profil 70s z volutą, przetworniki T-Type, złoty osprzęt; praktycznie nowa, oryginalna, z futerałem. Odsprzedaż: ok. 15% pod medianą 15 ofert Les Paul Custom '70s w Europie (głównie egzemplarze demo z Gibson Demo Shop; premium – próg 10%); Les Paul Custom to płynny model. Ryzyko: prywatny sprzedawca na Reverb (ochrona Reverb przy płatności przez platformę); sprawdzić numer seryjny i dokumenty.",
    "firstSeen": "2026-12-16T07:14+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -7949,7 +8117,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Custom Shop '56 Strat z gryfem „Boat” (10/'56), podstrunnicą klonową 7,25\" i przetwornikami Custom '50s – klasyczne brzmienie lat 50.; lekka (3,42 kg). Odsprzedaż: ok. 15% pod medianą 15 używanych Fender Custom Shop '56 Stratocaster w Europie (premium – próg 10%); komplet z certyfikatem i metkami ułatwia odsprzedaż. Ryzyko: prywatny sprzedawca w Wiedniu – wysyłkę do PL i płatność z ochroną uzgodnić; poprosić o zdjęcie certyfikatu, numeru seryjnego i kieszeni gryfu.",
    "firstSeen": "2026-12-15T07:17+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -8135,7 +8303,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: AV II 1957 Strat – wierna rekonstrukcja Strata z 1957: jesion, lakier nitro, gruby gryf „V” i przetworniki Pure Vintage '57; egzemplarz z 2023 w stanie jak nowy, z futerałem i COA. Odsprzedaż: ok. 14% pod medianą 16 używanych Fender American Vintage II Stratocaster w Europie (premium – próg 10%); seria AV II i kolor Vintage Blonde sprzedają się dobrze. Ryzyko: prywatny sprzedawca w Finlandii (Pietarsaari), daleka wysyłka – poprosić o numer seryjny, zdjęcia COA i ubezpieczoną przesyłkę; nie mylić z innym, postarzanym AV II '57 z Tori (50410347).",
    "firstSeen": "2026-11-27T07:24+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -8305,7 +8473,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Rickenbacker 330 – półpudło z charakterystycznym, dzwoniącym brzmieniem (Beatles, Byrds, Jam), egzemplarz z 2023 roku, technicznie sprawny. Odsprzedaż: ok. 14% pod medianą 13 używanych Rickenbacker 330 (bez 12-strunowych) w Europie (premium – próg 10%); Jetglo to klasyczny, łatwo sprzedawalny kolor. Ryzyko: gryf Rickenbackera jest specyficzny (wąski, płaski) – warto wcześniej wypróbować podobny; prywatny sprzedawca, wysyłka tylko po uzgodnieniu, bez gwarancji – płacić z ochroną kupującego.",
    "firstSeen": "2026-11-26T07:18+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "Rickenbacker",
@@ -8382,7 +8550,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Rickenbacker 330 – półpudło z cienkim gryfem i jasnym, „dzwoniącym” brzmieniem (Beatles, The Jam, Byrds); egzemplarz z 2007 roku w stanie jak nowy. Odsprzedaż: ok. 14% pod medianą 17 używanych Rickenbacker 330 w Europie (premium – próg 10%). Ryzyko: bardzo krótki opis (brak informacji o futerale i oryginalności) – poprosić o zdjęcia, numer seryjny i potwierdzenie futerału; prywatny sprzedawca w Szwecji, wysyłkę do PL i płatność z ochroną trzeba uzgodnić.",
    "firstSeen": "2026-12-15T07:17+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "Rickenbacker",
@@ -8459,7 +8627,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: sygnatura Johna Petrucciego – 24 progi, piezo, push-boost i klucze blokowane Schaller; wersja Custom z klonowym topem quilt, w bardzo dobrym stanie z oryginalnym futerałem. Odsprzedaż: ok. 14% pod medianą 11 używanych Music Man JP6 w Europie (premium – próg 10%; porównania głównie zwykłe JP6, wersja z topem quilt zwykle droższa). Ryzyko: prywatny sprzedawca bez rękojmi, wysyłkę trzeba uzgodnić – tylko ubezpieczona paczka i płatność z ochroną kupującego; poprosić o numer seryjny.",
    "firstSeen": "2026-12-06T07:19+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Music Man",
@@ -8536,7 +8704,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Les Paul Custom z lat 90. (Nashville) – masywny mahoń, heban i dwa humbuckery, klasyczne „tłuste” brzmienie; sprzedawca grał na niej na setkach koncertów. Odsprzedaż: ok. 14% pod medianą 49 używanych Les Paul Custom w Europie (premium – próg 10%); LP Custom w czerni to bardzo rozpoznawalny i płynny model. Ryzyko: wyraźne ślady użytkowania (30 lat grania na scenie); część specyfikacji w ogłoszeniu (profil 70s z volutą, siodełko Graph Tech) wygląda na opis katalogowy – poprosić o zdjęcia numeru seryjnego, główki i progów; sprzedawca woli odbiór, wysyłkę uzgodnić; prywatny sprzedawca bez zwrotów – płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-17T07:16+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -8613,7 +8781,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: japoński ESP E-II Eclipse FM (2016) z mahoniowym korpusem, topem z klonu płomienistego, szybkim gryfem Thin U i klasycznym zestawem pasywnych humbuckerów Seymour Duncan '59/JB; stan bardzo dobry, w twardym futerale. Odsprzedaż: ok. 14% pod medianą 20 używanych ESP E-II Eclipse w Europie (premium – próg 10%). Ryzyko: mniejszy margines cenowy niż w topowych okazjach, ale zakup ze sklepu (Guitar Heroes) daje bezpieczeństwo; potwierdzić wysyłkę do PL i numer seryjny.",
    "firstSeen": "2026-12-18T07:28+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "ESP",
@@ -8690,7 +8858,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: japońska E-II Eclipse z mostkiem Floyd Rose, prawie nowa (zakup 03.2026, set-up Thomann). Odsprzedaż: ok. 13% pod medianą 19 używanych ESP E-II Eclipse w Europie (premium – próg 10%); ESP sprzedaje się wolniej niż Gibson czy Fender. Ryzyko: B-Stock (zapytać o powód przeceny w Thomannie i o przeniesienie gwarancji), sprzedawca nie chce płatności przez system Kleinanzeigen – płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-14T07:32+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "ESP",
@@ -8767,7 +8935,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: American Professional II Stratocaster – nowoczesny, wygodny Strat z gryfem Deep C i przetwornikami V-Mod II. Odsprzedaż: ok. 13% pod medianą 30 używanych AP II Stratocaster w Europie (premium – próg 10%); model bardzo płynny. Ryzyko: opis ogranicza się do jednego zdania – brak rocznika, stanu i informacji o futerale; poprosić o zdjęcia numeru seryjnego, progów i ewentualnych uszkodzeń; prywatny sprzedawca bez zwrotów – płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-16T07:22+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -8844,7 +9012,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Les Paul Classic 2016 z klasyczną szerokością gryfu ok. 43 mm (bez szerokiego mosiężnego siodełka z lat 2014/2015), lakier nitro, świeżo wypolerowane progi i ustawienie. Odsprzedaż: ok. 13% pod medianą 91 używanych Gibson Les Paul Classic (bez Custom Shop/Historic) w Europie (premium – próg 10%); komplet z oryginalnym futerałem i dokumentami, cena do negocjacji. Ryzyko: prywatny sprzedawca bez gwarancji – poprosić o numer seryjny i zdjęcia główki/elektroniki, płacić tylko z ochroną kupującego.",
    "firstSeen": "2026-11-25T07:16+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "Gibson",
@@ -8998,7 +9166,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: American Original 50s Telecaster – vintage'owa specyfikacja lat 50. z lakierem nitro i mocniejszym gryfem; sprzedawca chwali rezonans i brzmienie. Odsprzedaż: ok. 13% pod medianą 6 używanych Fender American Original Telecaster w Europie (premium – próg 10%); seria wycofana, dobrze trzyma cenę. Ryzyko: mała pula porównań (n=6), brak futerału (tylko prosty gigbag), stan nieopisany słownie – poprosić o zdjęcia progów i numer seryjny; prywatny sprzedawca w Austrii, wysyłkę i płatność z ochroną trzeba uzgodnić.",
    "firstSeen": "2026-12-07T07:15+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Tele / T",
    "brand": "Fender",
@@ -9075,7 +9243,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: American Original '60s – vintage'owy Strat z USA w nitro, gryf Full C i radius 9,5\", lekki egzemplarz (3,54 kg), progi w bardzo dobrym stanie i świeże ustawienie (10.2026). Odsprzedaż: ok. 12% pod medianą 13 używanych American Original '60s Stratocaster w Europie (premium – próg 10%); popularny model 3-Color Sunburst z oryginalnym futerałem. Ryzyko: nieoryginalna maskownica (część Fendera) i ślady gry nieco obniżają wartość kolekcjonerską; sprzedawca bez statusu Preferred (132 opinie, 100%) – zakup z ochroną Reverb.",
    "firstSeen": "2026-11-25T07:16+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Strat / ST",
    "brand": "Fender",
@@ -9152,7 +9320,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: lekka (3,24 kg) nitro Telecaster z vintage PAF i Lollar – ciekawy, „grający” egzemplarz. Odsprzedaż: ok. 11% pod medianą 29 używanych American Original Tele (Fender – próg 10%), ale modyfikacje zawężają grono kupców. Zweryfikować autentyczność PAF i czy oryginalne przetworniki są dołączone.",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Tele / T",
    "brand": "Fender",
@@ -9229,7 +9397,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: Fender Custom Shop Telecaster (HS: Dragster + TL-Vintage), lekki (3,54 kg), kompletny z futerałem, COA i case candy od niemieckiego dealera. Odsprzedaż: ok. 11% pod medianą 56 używanych Fender CS Telecaster w Europie (Fender – próg 10%). Minusy: sklep uczciwie zaznacza wyraźne zużycie progów (wgłębienia mogą wymagać szlifu lub wymiany progów za ok. 600–1 200 zł, co zjada część marży okazji).",
    "firstSeen": "2026-12-19T07:27+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Tele / T",
    "brand": "Fender",
@@ -9306,7 +9474,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: PRS Silver Sky Core w bardzo dobrym stanie, rzadkie połączenie Venetian Blue + palisander. Odsprzedaż: ok. 11% pod medianą 24 używanych Silver Sky w Europie (PRS – próg 10%). Minus: wymienione tunery (dopytać, czy oryginalne są w zestawie).",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Double-cut (PRS)",
    "brand": "PRS",
@@ -9460,7 +9628,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: japoński ESP E-II Eclipse FM z EMG 57/66. Odsprzedaż: ok. 11% pod medianą 122 używanych ESP E-II w Europie (ESP – próg 10%), sklep w Polsce, darmowa wysyłka. Ryzyko: widoczne ślady gry obniżają atrakcyjność przy odsprzedaży.",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Les Paul / LP",
    "brand": "ESP",
@@ -9537,7 +9705,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: lekka (2,85 kg) Flying V z coil-splitem. Odsprzedaż: tylko ok. 10% pod medianą 132 używanych Gibson Flying V (Gibson – próg 10%); wymieniony osprzęt i futerał Epiphone obniżają wartość. Dopytać o oryginalne części.",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Explorer / V / kształty",
    "brand": "Gibson",
@@ -9614,7 +9782,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: topowy japoński superstrat Ibanez j.custom RG8570Z z hebanową podstrunnicą, w całości oryginalny z futerałem – najwyższa półka wykonania i ergonomii. Odsprzedaż: ok. 10% pod medianą 16 używanych Ibanez j.custom w Europie (Ibanez – próg 10%), z opcją negocjacji na Reverbie. Ryzyko: skąpy opis i prywatny sprzedawca bez statusu Preferred Seller – przed zakupem poprosić o zdjęcia progów, mostka Edge-Zero i certyfikatu.",
    "firstSeen": "2026-12-19T07:27+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Ibanez",
@@ -9691,7 +9859,7 @@
    "verdict": "do rozważenia",
    "reasoning": "Gra: PRS S2 Vela semi-hollow (USA) z 2023 r. w bardzo dobrym stanie. Odsprzedaż: ok. 10% pod medianą 77 używanych PRS S2 (PRS – próg 10%) – margines niewielki.",
    "firstSeen": "2026-12-23T07:07+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Semi-hollow / hollow",
    "brand": "PRS",
@@ -9768,7 +9936,7 @@
    "verdict": "nie polecam",
    "reasoning": "Gra: świetny JP6 z gwarancją sklepu. Odsprzedaż: cena praktycznie równa medianie (ok. 1% poniżej), więc to uczciwa cena rynkowa, a nie okazja. Ma sens tylko do grania.",
    "firstSeen": "2026-10-25T22:36+00:00",
-   "lastChecked": "2026-12-24T07:15+00:00",
+   "lastChecked": "2026-12-25T07:21+00:00",
    "status": "aktywne",
    "type": "Superstrat",
    "brand": "Music Man",
@@ -9987,7 +10155,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 15370.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 41 porównywalnych używanych ofert (OLX 9, Reverb 9, DBA 8, Marktplaats 5, Kleinanzeigen 3, willhaben 3, Blocket 2, 2dehands 1, Bazoš.sk 1), zakres 10870–42930 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 41 porównywalnych używanych ofert (OLX 9, Reverb 9, DBA 8, Marktplaats 5, Kleinanzeigen 3, willhaben 3, Blocket 2, 2dehands 1, Bazoš.sk 1), zakres 10870–42930 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Blocket – podobne ogłoszenia",
@@ -10066,7 +10234,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 13900.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 8 porównywalnych używanych ofert (Reverb 2, Blocket 2, OLX 1, Marktplaats 1, 2dehands 1, Tori 1), zakres 7710–23060 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 8 porównywalnych używanych ofert (Reverb 2, Blocket 2, OLX 1, Marktplaats 1, 2dehands 1, Tori 1), zakres 7710–23060 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Blocket – podobne ogłoszenia",
@@ -10146,7 +10314,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 15000.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 93 porównywalnych używanych ofert (DBA 23, OLX 19, Reverb 16, Blocket 9, Kleinanzeigen 7, Marktplaats 7, 2dehands 4, willhaben 4, Tori 2, Allegro Lokalnie 2), zakres 9760–40050 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 93 porównywalnych używanych ofert (DBA 23, OLX 19, Reverb 16, Blocket 9, Kleinanzeigen 7, Marktplaats 7, 2dehands 4, willhaben 4, Tori 2, Allegro Lokalnie 2), zakres 9760–40050 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "willhaben – podobne ogłoszenia",
@@ -10225,7 +10393,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 10970.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 21 porównywalnych używanych ofert (Reverb 6, Marktplaats 6, Kleinanzeigen 4, OLX 2, DBA 2, Blocket 1), zakres 2650–20470 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 21 porównywalnych używanych ofert (Reverb 6, Marktplaats 6, Kleinanzeigen 4, OLX 2, DBA 2, Blocket 1), zakres 2650–20470 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "willhaben – podobne ogłoszenia",
@@ -10461,7 +10629,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 8760.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 88 porównywalnych używanych ofert (Reverb 39, Kleinanzeigen 17, OLX 7, Tori 7, DBA 6, Marktplaats 4, 2dehands 4, Blocket 2, willhaben 1, Bazoš.sk 1), zakres 5490–13170 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 88 porównywalnych używanych ofert (Reverb 39, Kleinanzeigen 17, OLX 7, Tori 7, DBA 6, Marktplaats 4, 2dehands 4, Blocket 2, willhaben 1, Bazoš.sk 1), zakres 5490–13170 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "willhaben – podobne ogłoszenia",
@@ -10775,7 +10943,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 13900.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 8 porównywalnych używanych ofert (Reverb 2, Blocket 2, OLX 1, Marktplaats 1, 2dehands 1, Tori 1), zakres 8300–23060 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 8 porównywalnych używanych ofert (Reverb 2, Blocket 2, OLX 1, Marktplaats 1, 2dehands 1, Tori 1), zakres 8300–23060 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Blocket – podobne ogłoszenia",
@@ -11506,7 +11674,7 @@
    "customsNote": "Zakup w Polsce – brak cła i VAT importowego.",
    "marketValue": 9580.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 10 porównywalnych używanych ofert (Reverb 5, OLX 2, Kleinanzeigen 1, Marktplaats 1, Allegro Lokalnie 1), zakres 7800–12550 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 10 porównywalnych używanych ofert (Reverb 5, OLX 2, Kleinanzeigen 1, Marktplaats 1, Allegro Lokalnie 1), zakres 7800–12550 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Allegro Lokalnie – podobne ogłoszenia",
@@ -12068,7 +12236,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 17610.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 55 porównywalnych używanych ofert (Reverb 12, OLX 10, Marktplaats 7, willhaben 7, Blocket 5, Kleinanzeigen 4, 2dehands 4, DBA 3, Bazoš.cz 1, Bazoš.sk 1, Allegro Lokalnie 1), zakres 2640–55000 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 55 porównywalnych używanych ofert (Reverb 12, OLX 10, Marktplaats 7, willhaben 7, Blocket 5, Kleinanzeigen 4, 2dehands 4, DBA 3, Bazoš.cz 1, Bazoš.sk 1, Allegro Lokalnie 1), zakres 2640–55000 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Blocket – podobne ogłoszenia",
@@ -12483,7 +12651,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 8650,
    "valueVerified": true,
-   "valueMethod": "Mediana 19 porównywalnych używanych ofert (Reverb 10, Kleinanzeigen 4, Marktplaats 4, 2dehands 1), zakres 7040–11400 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 19 porównywalnych używanych ofert (Reverb 10, Kleinanzeigen 4, Marktplaats 4, 2dehands 1), zakres 7040–11400 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Blocket – podobne ogłoszenia",
@@ -12587,7 +12755,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 8340.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 41 porównywalnych używanych ofert (Reverb 13, OLX 6, Blocket 6, Kleinanzeigen 5, Marktplaats 3, 2dehands 2, willhaben 2, Tori 2, DBA 2), zakres 3520–22140 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 41 porównywalnych używanych ofert (Reverb 13, OLX 6, Blocket 6, Kleinanzeigen 5, Marktplaats 3, 2dehands 2, willhaben 2, Tori 2, DBA 2), zakres 3520–22140 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "DBA – podobne ogłoszenia",
@@ -12667,7 +12835,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 8340.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 13 porównywalnych używanych ofert (Kleinanzeigen 5, Reverb 3, OLX 2, Marktplaats 1, willhaben 1, Blocket 1), zakres 6400–12640 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 13 porównywalnych używanych ofert (Kleinanzeigen 5, Reverb 3, OLX 2, Marktplaats 1, willhaben 1, Blocket 1), zakres 6400–12640 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Blocket – podobne ogłoszenia",
@@ -12919,7 +13087,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 7230.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 32 porównywalnych używanych ofert (Reverb 13, Kleinanzeigen 8, OLX 4, Marktplaats 3, DBA 2, willhaben 1, Blocket 1), zakres 5840–8780 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 32 porównywalnych używanych ofert (Reverb 13, Kleinanzeigen 8, OLX 4, Marktplaats 3, DBA 2, willhaben 1, Blocket 1), zakres 5840–8780 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Blocket – podobne ogłoszenia",
@@ -13078,7 +13246,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 15390.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 40 porównywalnych używanych ofert (OLX 9, Reverb 9, DBA 7, Marktplaats 5, Kleinanzeigen 3, willhaben 3, Blocket 2, 2dehands 1, Bazoš.sk 1), zakres 10870–42930 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 40 porównywalnych używanych ofert (OLX 9, Reverb 9, DBA 7, Marktplaats 5, Kleinanzeigen 3, willhaben 3, Blocket 2, 2dehands 1, Bazoš.sk 1), zakres 10870–42930 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "DBA – podobne ogłoszenia",
@@ -13172,7 +13340,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 14050.0,
    "valueVerified": true,
-   "valueMethod": "Mediana 23 porównywalnych używanych ofert (Marktplaats 7, Reverb 6, Kleinanzeigen 6, Blocket 3, DBA 1), zakres 10060–33370 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 23 porównywalnych używanych ofert (Marktplaats 7, Reverb 6, Kleinanzeigen 6, Blocket 3, DBA 1), zakres 10060–33370 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "willhaben – podobne ogłoszenia",
@@ -14337,7 +14505,7 @@
    "customsNote": "Wysyłka w obrębie UE – brak cła i importowego VAT.",
    "marketValue": 16000,
    "valueVerified": true,
-   "valueMethod": "Mediana 15 porównywalnych używanych ofert (Blocket 4, OLX 3, Reverb 2, Kleinanzeigen 2, DBA 2, Marktplaats 1, willhaben 1), zakres 12650–23720 zł; przeliczone 2026-12-24 bez ogłoszeń FINN.no",
+   "valueMethod": "Mediana 15 porównywalnych używanych ofert (Blocket 4, OLX 3, Reverb 2, Kleinanzeigen 2, DBA 2, Marktplaats 1, willhaben 1), zakres 12650–23720 zł; przeliczone 2026-12-25 bez ogłoszeń FINN.no",
    "valueSources": [
     {
      "label": "Reverb – używane w UE",
