@@ -3,7 +3,7 @@
   var KEY = "okazje-gitarowe-marks-v1";
   var FKEY = "okazje-gitarowe-filters-v1"; // osobny klucz – filtry nigdy nie dotykają oznaczeń
   var SCORES = [["cena", "Cena vs wartość"], ["stan", "Stan"], ["sprzedawca", "Wiarygodność sprzedawcy"], ["oryginalnosc", "Oryginalność / ryzyko podróbki"], ["grywalnosc", "Grywalność i specyfikacja"], ["plynnosc", "Płynność odsprzedaży"], ["wysylka", "Ryzyko wysyłki i cła (10 = niskie)"]];
-  var VIEWS = [["aktywne", "Aktywne"], ["ulubione", "Ulubione"], ["kupione", "Kupione"], ["archiwum", "Archiwum"], ["wszystkie", "Wszystkie"]];
+  var VIEWS = [["aktywne", "Aktywne"], ["strat", "Stratocastery"], ["tele", "Telecastery"], ["ulubione", "Ulubione"], ["kupione", "Kupione"], ["archiwum", "Archiwum"], ["wszystkie", "Wszystkie"]];
   var BASE_SOURCES = ["OLX", "Allegro Lokalnie", "Sprzedajemy", "Kleinanzeigen", "willhaben", "Marktplaats", "2dehands", "Blocket", "Tori", "DBA", "Bazoš.cz", "Bazoš.sk", "Reverb", "eBay"];
   var TYPE_ALL = ["Strat / ST", "Tele / T", "Les Paul / LP", "SG", "Semi-hollow / hollow", "Superstrat", "Offset", "Double-cut (PRS)", "Explorer / V / kształty", "Inne"];
   var BRAND_POP = ["Fender", "Gibson", "PRS", "Music Man", "Gretsch", "Ibanez", "ESP", "Jackson", "Charvel", "Schecter", "Suhr", "Tom Anderson", "Mayones", "Duesenberg", "Rickenbacker", "G&L", "Yamaha", "Epiphone", "Squier", "EVH", "Strandberg", "Hagström", "Heritage", "Godin", "Eastman", "Nik Huber", "Knaggs", "Inna"];
@@ -161,8 +161,19 @@
   function isEnded(o) { return o.status === "zakończona"; }
   function inArch(o, sub) { var m = marks[o.id] || {}; return sub === "ended" ? isEnded(o) : sub === "manual" ? !!m.arch : !!m.arch || isEnded(o); }
   function pool() { return DATA.offers.concat(DATA.ended || []); }
+  // ---- Zakładki kształtów: Stratocastery / Telecastery (typ z danych + modele typu Strat/Tele innych marek) ----
+  // Dopasowanie po tytule i oryginalnym tytule (nie po opisie – opisy wspominają np. wymianę „na Telecastera”).
+  var STRAT_RX = /\bstrat(?:ocaster)?s?\b|\bsilver sky\b|\bg ?& ?l legacy\b|\bsuhr classic s\b|\bibanez az ?\d/;
+  var TELE_RX = /\btele(?:caster)?s?\b|\bsuhr classic t\b|\bg ?& ?l asat\b|\bschecter (?:usa |custom shop |usa custom shop )*pt\b/;
+  function shapeText(o) { return o._shape || (o._shape = norm([o.title, o.originalTitle].join(" "))); }
+  function isStrat(o) { return o.type === "Strat / ST" || STRAT_RX.test(shapeText(o)); }
+  function isTele(o) { return !isStrat(o) && (o.type === "Tele / T" || TELE_RX.test(shapeText(o))); }
+  function isShapeView(v) { return v === "strat" || v === "tele"; }
+  // Zakładka kształtu = aktywne oferty (jak „Aktywne”: bez zakończonych i bez ręcznie przeniesionych do archiwum) danego kształtu.
+  function inShape(o, v) { var m = marks[o.id] || {}; return !isEnded(o) && !m.arch && (v === "strat" ? isStrat(o) : isTele(o)); }
   function inView(o) {
     var m = marks[o.id] || {};
+    if (isShapeView(state.view)) return inShape(o, state.view);
     if (isEnded(o) && state.view === "aktywne") return false;
     if (state.view === "archiwum") return inArch(o, state.arch || "all");
     if (state.view === "aktywne" && m.arch) return false;
@@ -192,7 +203,7 @@
     if (!DATA) return;
     var offers = pool();
     var cnt = function (f) { return offers.filter(function (o) { return f(marks[o.id] || {}); }).length; };
-    var counts = { aktywne: offers.filter(function (o) { return o.status !== "zakończona" && !(marks[o.id] || {}).arch; }).length, ulubione: cnt(function (m) { return m.fav; }), kupione: cnt(function (m) { return m.bought; }), archiwum: offers.filter(function (o) { return inArch(o, "all"); }).length, wszystkie: offers.length };
+    var counts = { aktywne: offers.filter(function (o) { return o.status !== "zakończona" && !(marks[o.id] || {}).arch; }).length, ulubione: cnt(function (m) { return m.fav; }), kupione: cnt(function (m) { return m.bought; }), archiwum: offers.filter(function (o) { return inArch(o, "all"); }).length, wszystkie: offers.length, strat: offers.filter(function (o) { return inShape(o, "strat"); }).length, tele: offers.filter(function (o) { return inShape(o, "tele"); }).length };
     $("views").innerHTML = VIEWS.map(function (v) { var on = state.view === v[0]; return '<button type="button" role="radio" aria-checked="' + on + '" tabindex="' + (on ? 0 : -1) + '" data-view="' + v[0] + '">' + v[1] + '<small>' + counts[v[0]] + '</small></button>'; }).join("");
     var as = $("archsub");
     if (as) { as.hidden = state.view !== "archiwum"; as.innerHTML = state.view !== "archiwum" ? "" : ARCHSUB.map(function (v) { var on = (state.arch || "all") === v[0]; return '<button type="button" role="radio" aria-checked="' + on + '" data-archsub="' + v[0] + '">' + v[1] + '<small>' + offers.filter(function (o) { return inArch(o, v[0]); }).length + '</small></button>'; }).join(""); }
@@ -210,7 +221,7 @@
   }
   function emptyState() {
     var ebOnly = state.src.length === 1 && state.src[0] === "eBay";
-    var msg = ebOnly ? "eBay: " + ((DATA.meta.sources || {}).eBay || "brak ofert") + "." : state.view !== "aktywne" && state.view !== "wszystkie" && !activeCount() && !state.q ? "Nie masz jeszcze ofert w tym widoku. Oznacz ofertę przyciskiem pod kartą." : "Żadna oferta nie pasuje do wyszukiwania i filtrów. Poluzuj filtry albo zmień frazę.";
+    var msg = isShapeView(state.view) && !activeCount() && !state.q ? "Brak aktywnych ofert w zakładce „" + (state.view === "strat" ? "Stratocastery”" : "Telecastery”") + "." : ebOnly ? "eBay: " + ((DATA.meta.sources || {}).eBay || "brak ofert") + "." : state.view !== "aktywne" && state.view !== "wszystkie" && !activeCount() && !state.q ? "Nie masz jeszcze ofert w tym widoku. Oznacz ofertę przyciskiem pod kartą." : "Żadna oferta nie pasuje do wyszukiwania i filtrów. Poluzuj filtry albo zmień frazę.";
     return '<div class="empty">' + icon(ebOnly || activeCount() || state.q ? "search" : "heart") + '<b>Brak ofert</b><p>' + esc(msg) + '</p>' + (activeCount() || state.q ? '<button type="button" class="btn btn-tint" data-act="clear">Wyczyść filtry</button>' : "") + '</div>';
   }
   function renderChips() {
@@ -332,7 +343,7 @@
     var b = e.target.closest("button,[data-close]");
     if (!b) return;
     if (b.dataset.close) { closeSheet(); return; }
-    if (b.dataset.view) { state.view = b.dataset.view; update(); return; }
+    if (b.dataset.view) { state.view = b.dataset.view; update(); revealView(); return; }
     if (b.dataset.od) { odToggle(b); return; }
     if (b.dataset.archsub) { state.arch = b.dataset.archsub; update(); var ab = $("archsub").querySelector('[data-archsub="' + state.arch + '"]'); if (ab) ab.focus(); return; }
     if (b.dataset.id) { toggleMark(b.dataset.id, b.dataset.k); return; }
@@ -350,10 +361,12 @@
       update(); return;
     }
   });
+  // Wąski ekran: przewiń pasek zakładek tak, by wybrana zakładka była widoczna (tylko poziomo, bez ruszania strony).
+  function revealView() { var c = $("views"), b = c && c.querySelector('[aria-checked="true"]'); if (!b || c.scrollWidth <= c.clientWidth) return; var l = b.offsetLeft - c.offsetLeft, r = l + b.offsetWidth; if (l < c.scrollLeft) c.scrollLeft = Math.max(0, l - 16); else if (r > c.scrollLeft + c.clientWidth - 24) c.scrollLeft = r - c.clientWidth + 32; }
   $("views").addEventListener("keydown", function (e) {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
     var i = VIEWS.map(function (v) { return v[0]; }).indexOf(state.view); i = (i + (e.key === "ArrowRight" ? 1 : VIEWS.length - 1)) % VIEWS.length;
-    state.view = VIEWS[i][0]; update(); var b = $("views").querySelector('[data-view="' + state.view + '"]'); if (b) b.focus();
+    state.view = VIEWS[i][0]; update(); revealView(); var b = $("views").querySelector('[data-view="' + state.view + '"]'); if (b) b.focus();
   });
   $("searchForm").addEventListener("submit", function (e) { e.preventDefault(); state.q = $("q").value.trim(); update(); $("q").blur(); var r = $("count"); if (r && r.scrollIntoView && window.scrollY > r.offsetTop) r.scrollIntoView({ block: "start" }); });
   $("q").addEventListener("search", function () { if (!$("q").value && state.q) { state.q = ""; update(); } }); // przycisk ✕ w polu
@@ -396,6 +409,6 @@
   $("mcopy").addEventListener("click", function () { var t = $("mcode"); t.select(); var done = function () { $("mmsg").textContent = "Skopiowano kod."; }; try { navigator.clipboard.writeText(t.value).then(done, function () { document.execCommand("copy"); done(); }); } catch (e) { document.execCommand("copy"); done(); } });
   $("mimport").addEventListener("click", function () { var n = importMarks($("min").value); $("mmsg").textContent = n ? "Zaimportowano oznaczenia: " + n + "." : "Nieprawidłowy kod."; if (n) $("min").value = ""; });
   fetch("data/offers.json?v=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-    DATA = d; header(); syncLayout(); render(); $("dsrc").textContent = "Dane wczytane: data/offers.json.";
+    DATA = d; header(); syncLayout(); render(); revealView(); $("dsrc").textContent = "Dane wczytane: data/offers.json.";
   }).catch(function (err) { $("summary").textContent = "Nie udało się wczytać danych (" + err.message + "). Odśwież stronę za chwilę."; $("grid").setAttribute("aria-busy", "false"); $("count").textContent = "Błąd wczytywania danych"; });
 })();
