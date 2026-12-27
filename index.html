@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script>document.documentElement.dataset.theme="dark";try{if(localStorage.getItem("okg-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=258b72e64c">
+<link rel="stylesheet" href="style.css?v=0ea5d2e868">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -42,17 +42,20 @@
     <div id="tabs" class="tabs" role="radiogroup" aria-label="Sekcja strony">
       <button type="button" role="radio" data-tab="gitary" aria-checked="true">Gitary</button>
       <button type="button" role="radio" data-tab="koncerty" aria-checked="false">Koncerty</button>
+      <button type="button" role="radio" data-tab="winyle" aria-checked="false">Winyle</button>
     </div>
     <button type="button" id="theme" class="icon-btn" aria-label="Motyw: ciemny"><svg class="ic"><use href="#i-sun"/></svg></button>
   </div>
 </header>
 
 <section class="intro" aria-labelledby="h1">
-  <h1 id="h1"><span class="g-only">Gitary poniżej rynku</span><span class="c-only">Koncerty pod Twój gust</span></h1>
+  <h1 id="h1"><span class="g-only">Gitary poniżej rynku</span><span class="c-only">Koncerty pod Twój gust</span><span class="v-only">Winyle poniżej rynku</span></h1>
   <p id="summary" class="sub g-only">Ładowanie ofert…</p>
   <p id="csummary" class="sub c-only">Ładowanie koncertów…</p>
+  <p id="vsummary" class="sub v-only">Ładowanie winyli…</p>
   <dl id="metrics" class="stats g-only" aria-label="Podsumowanie"></dl>
   <dl id="cmetrics" class="stats c-only" aria-label="Podsumowanie koncertów"></dl>
+  <dl id="vmetrics" class="stats v-only" aria-label="Podsumowanie winyli"></dl>
 </section>
 
 <div id="bar" class="bar g-only">
@@ -155,7 +158,29 @@
   <details class="cinfo"><summary>Skąd są te koncerty</summary><ul id="csources"></ul></details>
 </section>
 <footer class="foot c-only">Dane: publiczne strony eBilet.pl i Ticketmaster.pl (każdy koncert ma link do źródła). Ceny „od” podaje sprzedawca; nic nie jest kupowane. Odświeżanie: <code>python3 concerts.py</code>.</footer>
-<script src="concerts.js?v=258b72e64c" defer></script>
-<script src="app.js?v=258b72e64c"></script>
+
+<div id="vbar" class="bar v-only">
+  <form id="vsearch" class="search" role="search" autocomplete="off">
+    <label for="vq" class="sr-only">Szukaj płyty</label>
+    <div class="field"><svg class="ic ic-field" aria-hidden="true"><use href="#i-search"/></svg><input id="vq" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Artysta, album, wydanie"></div>
+  </form>
+  <div class="cfilters vfilters">
+    <label class="csel"><span class="sr-only">Werdykt</span><select id="vverdict"></select></label>
+    <label class="csel"><span class="sr-only">Źródło i kraj</span><select id="vsrc"></select></label>
+  </div>
+</div>
+<section id="vview" class="cmain v-only" aria-label="Winyle">
+  <div id="vviews" class="views" role="radiogroup" aria-label="Widok winyli"></div>
+  <div class="resbar"><p id="vcount" class="count" role="status" aria-live="polite">Ładowanie…</p><div class="vtools"><button type="button" id="vclear" class="btn btn-plain" hidden>Wyczyść filtry</button><label class="sort"><span class="sr-only">Sortowanie winyli</span><select id="vsort"></select></label></div></div>
+  <section id="vgrid" class="grid" aria-busy="true"></section>
+  <section class="info">
+    <details class="panel"><summary><span>Metodologia wyceny winyli</span><svg class="ic chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul id="vmethod" class="panel-body list"></ul></details>
+    <details class="panel"><summary><span>Źródła i blokady</span><svg class="ic chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul id="vsources" class="panel-body list"></ul></details>
+  </section>
+</section>
+<footer class="foot v-only">Dane: publiczne ogłoszenia OLX.pl; wycena na podstawie porównywalnych ofert z OLX.pl i Kleinanzeigen.de (każda wycena ma linki do źródeł). Tylko oferty z UE. Nic nie jest kupowane i nikt nie kontaktuje się ze sprzedawcami. Odświeżanie: <code>python3 vinyls.py</code>.</footer>
+<script src="concerts.js?v=0ea5d2e868" defer></script>
+<script src="vinyls.js?v=0ea5d2e868" defer></script>
+<script src="app.js?v=0ea5d2e868"></script>
 </body>
 </html>

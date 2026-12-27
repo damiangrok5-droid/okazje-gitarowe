@@ -18,12 +18,13 @@
   var GROUPS = [["all", "Wszystkie"], ["moi", "Tylko moi artyści"], ["podobne", "Podobne"]];
 
   function setTab(t, push) {
-    var c = t === "koncerty";
-    document.body.dataset.tab = c ? "koncerty" : "gitary";
-    [].forEach.call(document.querySelectorAll("#tabs button"), function (b) { b.setAttribute("aria-checked", String(b.dataset.tab === (c ? "koncerty" : "gitary"))); });
-    try { localStorage.setItem(TKEY, c ? "koncerty" : "gitary"); } catch (e) {}
-    if (push) { var h = location.hash.replace(/^#/, "").split("&").filter(function (x) { return x && x !== "koncerty"; }); if (c) h.push("koncerty"); history.replaceState(null, "", location.pathname + location.search + (h.length ? "#" + h.join("&") : "")); }
+    var tab = (t === "koncerty" || t === "winyle") ? t : "gitary", c = tab === "koncerty";
+    document.body.dataset.tab = tab;
+    [].forEach.call(document.querySelectorAll("#tabs button"), function (b) { b.setAttribute("aria-checked", String(b.dataset.tab === tab)); });
+    try { localStorage.setItem(TKEY, tab); } catch (e) {}
+    if (push) { var h = location.hash.replace(/^#/, "").split("&").filter(function (x) { return x && x !== "koncerty" && x !== "winyle"; }); if (tab !== "gitary") h.push(tab); history.replaceState(null, "", location.pathname + location.search + (h.length ? "#" + h.join("&") : "")); }
     if (c && !loaded) init();
+    try { document.dispatchEvent(new CustomEvent("okg-tab", { detail: tab })); } catch (e) {}
   }
   function seg(el, items, cur, onpick, counts) {
     el.innerHTML = items.map(function (x) { return '<button type="button" role="radio" data-v="' + x[0] + '" aria-checked="' + (x[0] === cur) + '">' + esc(x[1]) + (counts ? " <small>" + (counts[x[0]] || 0) + "</small>" : "") + "</button>"; }).join("");
@@ -119,6 +120,6 @@
   $("cmonthsel").onchange = function () { F.month = this.value; render(); };
   $("cclear").onclick = clearF;
   [].forEach.call(document.querySelectorAll("#tabs button"), function (b) { b.onclick = function () { setTab(b.dataset.tab, true); }; });
-  var start = /(^|[#&])koncerty(&|$)/.test(location.hash) ? "koncerty" : (function () { try { return localStorage.getItem(TKEY); } catch (e) { return ""; } })();
-  setTab(start === "koncerty" ? "koncerty" : "gitary", false);
+  var start = /(^|[#&])koncerty(&|$)/.test(location.hash) ? "koncerty" : /(^|[#&])winyle(&|$)/.test(location.hash) ? "winyle" : (function () { try { return localStorage.getItem(TKEY); } catch (e) { return ""; } })();
+  setTab(start === "koncerty" || start === "winyle" ? start : "gitary", false);
 })();

@@ -41,7 +41,8 @@ p{margin:0}
 ::selection{background:var(--accent-soft)}
 [hidden]:not(.sheet){display:none!important}
 body:not([data-tab="koncerty"]) .c-only{display:none!important}
-body[data-tab="koncerty"] .g-only{display:none!important}
+body[data-tab="koncerty"] .g-only,body[data-tab="winyle"] .g-only{display:none!important}
+body:not([data-tab="winyle"]) .v-only{display:none!important}
 .num,.pc,.stat dd,.score,.cc-date,.cc-price,.props td,.sb b,small{font-variant-numeric:tabular-nums}
 
 /* ——— Pasek górny ——— */
@@ -389,3 +390,22 @@ fieldset{position:relative}
   .cc-link{min-height:44px}
   .opt{min-height:44px}
 }
+
+/* ——— Zakładka „Winyle” ——— */
+.vtools{display:flex;align-items:center;gap:8px;margin-left:auto}
+.vph{aspect-ratio:1/1}
+.vph img{object-fit:contain;background:var(--bg-3)}
+.vph:not(:has(img)) .fb{display:grid}
+.vcond{margin-top:8px;font-size:13px;color:var(--text-2);line-height:1.45}
+.vcond span{color:var(--text-3)}
+.vdesc{margin-top:8px;font-size:13.5px;line-height:1.55;color:var(--text-2)}
+.vdet{margin-top:12px;border-top:1px solid var(--line)}
+.vdet summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;font-size:13px;font-weight:500;cursor:pointer}
+.vdet summary::-webkit-details-marker{display:none}
+.vdet summary .ic{transition:transform .2s var(--ease);color:var(--text-3)}
+.vdet[open] summary .ic{transform:rotate(180deg)}
+.vdet-b{padding-bottom:6px}
+.vsrc-h{margin:14px 0 2px;font-size:13px;font-weight:600}
+.sb.sum{margin-top:4px;padding-top:8px;border-top:1px solid var(--line);color:var(--text)}
+#vviews{margin-top:8px}
+@media (max-width:359px){.tabs button{padding:0 9px;font-size:13.5px}}

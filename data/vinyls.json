@@ -1,0 +1,1304 @@
+{
+ "meta": {
+  "updated": "2026-12-27T15:45+01:00",
+  "tz": "Europe/Warsaw",
+  "scope": "Płyty winylowe z UE (pierwsza partia: OLX.pl), dobór pod gust Damiana i klasykę rocka",
+  "fx": {
+   "EUR": 4.4388,
+   "source": "NBP tabela A z 23.12.2026",
+   "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+  },
+  "method": [
+   "Cena całkowita = cena płyty + wysyłka do Polski. Wszystkie oferty są z Polski (UE), więc bez cła i VAT importowego.",
+   "Wysyłka: kwota podana w ogłoszeniu, a gdy jej brak – szacunek wg cennika Przesyłki OLX dla kupującego (9,49 zł dla płyt 50–125 zł, 10,49 zł dla 125–350 zł).",
+   "Wartość rynkowa = mediana cen porównywalnych ofert tego samego albumu na OLX i Kleinanzeigen (przeliczone z EUR) + taka sama szacowana wysyłka. To ceny ofertowe, nie transakcyjne.",
+   "Okazja = cena całkowita co najmniej 20% poniżej wartości rynkowej. Stan i wydanie przepisane z ogłoszenia; „niepodane” oznacza, że ogłoszenie tego nie mówi.",
+   "Oceny 1–10: cena vs wartość, stan i wydanie, wiarygodność sprzedawcy, płynność / wartość kolekcjonerska. Ocena ogólna to ważona średnia.",
+   "Nic nie jest kupowane i nikt nie kontaktuje się ze sprzedawcami."
+  ],
+  "sources": [
+   {
+    "name": "OLX.pl",
+    "status": "ok",
+    "note": "publiczne API ofert (/api/v1/offers/, dozwolone w robots.txt), bez logowania"
+   },
+   {
+    "name": "Kleinanzeigen.de",
+    "status": "ok",
+    "note": "publiczne strony wyszukiwania w kategorii płyt winylowych – użyte do wyceny rynkowej; oferty stamtąd nie trafiły do pierwszej partii, bo koszt wysyłki do Polski nie jest podany"
+   },
+   {
+    "name": "Allegro Lokalnie",
+    "status": "ok",
+    "note": "publiczna strona wyszukiwania działa; część wyników prowadzi do Allegro – nieprzeglądane w pierwszej partii"
+   },
+   {
+    "name": "Discogs",
+    "status": "pominięte",
+    "note": "www.discogs.com zwrócił 403 (Cloudflare), API wymaga uwierzytelnienia – nie obchodzono blokady"
+   },
+   {
+    "name": "Blocket.se",
+    "status": "pominięte",
+    "note": "robots.txt zabrania crawlowania bez pisemnej zgody"
+   },
+   {
+    "name": "Allegro.pl",
+    "status": "pominięte",
+    "note": "wcześniej blokowało dostęp (HTTP 403) przy ofertach gitar"
+   },
+   {
+    "name": "FINN.no",
+    "status": "pominięte",
+    "note": "robots.txt zabrania crawlowania – serwis nieużywany"
+   }
+  ]
+ },
+ "offers": [
+  {
+   "id": "olx-1103878617",
+   "title": "Led Zeppelin – Coda",
+   "artist": "Led Zeppelin",
+   "album": "Coda",
+   "edition": "Remaster Jimmy Page, 180 g, okładka rozkładana z wkładką; sprzedawca podaje 1982, Atlantic / Swan Song",
+   "condition": "NM (płyta i okładka, wg sprzedawcy)",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Rybnik",
+   "url": "https://www.olx.pl/d/oferta/led-zeppelin-coda-remastered-180g-winyl-stan-nm-CID751-ID1cHLfP.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/nqzkqtvqjmzy-PL/image;s=800x600",
+   "price": {
+    "cena": 80.0,
+    "wysylka": 9.49,
+    "razem": 89.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 80.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 166,
+   "marketMedianItem": 155.36,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 9 porównywalnych ofert tego albumu (OLX: 5, Kleinanzeigen: 4) = 155.36 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 46.1,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „led zeppelin coda”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-led-zeppelin-coda/"
+    },
+    {
+     "label": "Kleinanzeigen: Vinyl Schallplatte / Led Zeppelin - Coda (17 € ≈ 75 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/vinyl-schallplatte-led-zeppelin-coda/3607765374-78-760"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin-\"Coda\"-, LP, 180g,         2015,  Remaster (26 € ≈ 115 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-coda-lp-180g-2015-remaster/3597635323-78-1907"
+    },
+    {
+     "label": "Kleinanzeigen: Coda - Led Zeppelin | Schallplatte Vinyl LP (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/coda-led-zeppelin-schallplatte-vinyl-lp/3587072425-78-9458"
+    },
+    {
+     "label": "OLX: Led Zeppelin - CODA - pierwsze wydanie UK/Europa - winyl - NM (155 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-coda-pierwsze-wydanie-uk-europa-winyl-nm-CID751-ID1cVf20.html"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin Coda (Atlantic) LP (35 € ≈ 155 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-coda-atlantic-lp/3025656723-78-3411"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Coda (Winyl, NM, India, LP, Album, 1982) (180 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-coda-winyl-nm-india-lp-album-1982-CID751-ID1cb4Ea.html"
+    },
+    {
+     "label": "OLX: Winyl Led Zeppelin - CODA (nowa, zafoliowana) (180 zł)",
+     "url": "https://www.olx.pl/d/oferta/winyl-led-zeppelin-coda-nowa-zafoliowana-CID751-ID1cVDIW.html"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Coda 1982 Italy Vinyl (190 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-coda-1982-italy-vinyl-CID751-ID1dEt43.html"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Coda (Winyl, Germany, 1982, LP, NM, Album, Gatefold) (210 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-coda-winyl-germany-1982-lp-nm-album-gatefold-CID751-ID18IRL5.html"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 8.1,
+   "scores": {
+    "cena": 9,
+    "stan": 9,
+    "sprzedawca": 6,
+    "kolekcja": 7
+   },
+   "verdict": "polecam",
+   "reasoning": "Stan NM i 180 g przy cenie wyraźnie poniżej mediany porównywalnych ofert z OLX i Kleinanzeigen. Klasyk Led Zeppelin łatwo odsprzedać. Minus: tylko 3 zdjęcia i brak wysyłki za pobraniem – najlepiej przez Przesyłkę OLX.",
+   "description": "Reedycja „Cody” na 180-gramowym winylu, remaster Jimmy’ego Page’a, komplet z rozkładaną okładką i wkładką. Sprzedawca ocenia płytę i okładkę na NM. Odbiór w Rybniku lub Katowicach; sprzedawca nie wysyła za pobraniem.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:44+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-08",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1120666754",
+   "title": "Dire Straits – Brothers in Arms",
+   "artist": "Dire Straits",
+   "album": "Brothers in Arms",
+   "edition": "1985, wydanie 2LP (wg ogłoszenia)",
+   "condition": "NM / M- (near mint, wg sprzedawcy)",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Gliwice",
+   "url": "https://www.olx.pl/d/oferta/dire-straits-brothers-in-arms-1985-2lp-winyl-CID751-ID1dQcCe.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/fqh92a3bqbg63-PL/image;s=800x600",
+   "price": {
+    "cena": 80.0,
+    "wysylka": 15,
+    "razem": 95.0
+   },
+   "currency": "PLN",
+   "priceOriginal": 80.0,
+   "shippingNote": "Wysyłka Paczkomatem za pobraniem 15 zł (wg ogłoszenia); możliwy odbiór w Gliwicach.",
+   "deliveryOLX": true,
+   "marketValue": 144,
+   "marketMedianItem": 133.16,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 14 porównywalnych ofert tego albumu (OLX: 6, Kleinanzeigen: 8) = 133.16 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 34.0,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „dire straits brothers in arms”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-dire-straits-brothers-in-arms/"
+    },
+    {
+     "label": "Kleinanzeigen: Dire Straits Brothers in Arms LP Vinyl 1985 Schallplatte (18 € ≈ 80 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dire-straits-brothers-in-arms-lp-vinyl-1985-schallplatte/3606839605-78-3845"
+    },
+    {
+     "label": "Kleinanzeigen: Dire Straits - Brothers In Arms - Pop Rock AOR Vinyl LP (18 € ≈ 80 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dire-straits-brothers-in-arms-pop-rock-aor-vinyl-lp/3603272228-78-7642"
+    },
+    {
+     "label": "OLX: Dire straits brothers in arms (100 zł)",
+     "url": "https://www.olx.pl/d/oferta/dire-straits-brothers-in-arms-CID751-ID1dMOT1.html"
+    },
+    {
+     "label": "OLX: Płyta winylowa Dire Straits Brothers In Arms nowa zafoliowana (120 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-dire-straits-brothers-in-arms-nowa-zafoliowana-CID751-ID1d5Hp5.html"
+    },
+    {
+     "label": "Kleinanzeigen: Dire Straits - Brothers in Arms LP Vinyl (29 € ≈ 129 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dire-straits-brothers-in-arms-lp-vinyl/3598909642-78-1070"
+    },
+    {
+     "label": "Kleinanzeigen: Dire Straits - Brothers in Arms Vinyl LP 1Holland Pressung (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dire-straits-brothers-in-arms-vinyl-lp-1holland-pressung/3511310190-78-17009"
+    },
+    {
+     "label": "Kleinanzeigen: Schallplatte Dire Straits Brothers In Arms (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/schallplatte-dire-straits-brothers-in-arms/3537970126-78-5195"
+    },
+    {
+     "label": "Kleinanzeigen: Dire Straits – Brothers in Arms ( LP ) (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dire-straits-brothers-in-arms-lp-/3223525005-78-4506"
+    },
+    {
+     "label": "OLX: Album winylowy Brothers in Arms zespołu Dire Straits z certyfikatem tłoczenia (140 zł)",
+     "url": "https://www.olx.pl/d/oferta/album-winylowy-brothers-in-arms-zespolu-dire-straits-z-certyfikatem-tloczenia-CID751-ID1dOSMF.html"
+    },
+    {
+     "label": "OLX: Dire Straits – Brothers In Arms (2 LP) Winyl 180g (148 zł)",
+     "url": "https://www.olx.pl/d/oferta/dire-straits-brothers-in-arms-2-lp-winyl-180g-CID751-ID1d81Tv.html"
+    },
+    {
+     "label": "OLX: Dire Straits- Brothers In Arms 1985 Vinyl (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/dire-straits-brothers-in-arms-1985-vinyl-CID751-ID1dHud1.html"
+    },
+    {
+     "label": "Kleinanzeigen: Dire Straits - Brothers in Arms LP Vinyl Schallplatte (34 € ≈ 151 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dire-straits-brothers-in-arms-lp-vinyl-schallplatte/3588141202-78-9629"
+    },
+    {
+     "label": "OLX: Płyta winylowa Dire Straits - Brothers In Arms 2LP 2025 NM (169 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-dire-straits-brothers-in-arms-2lp-2025-nm-CID751-ID1ct96i.html"
+    },
+    {
+     "label": "Kleinanzeigen: DIRE STRAITS Brothers In Arms VINYL Neu/OVP Back To Black 180g (39 € ≈ 173 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/dire-straits-brothers-in-arms-vinyl-neu-ovp-back-to-black-180g/3410904436-78-1702"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    }
+   ],
+   "overall": 7.9,
+   "scores": {
+    "cena": 8,
+    "stan": 9,
+    "sprzedawca": 6,
+    "kolekcja": 8
+   },
+   "verdict": "polecam",
+   "reasoning": "Bardzo dobry stan i jedna z najbardziej płynnych płyt rockowych, ok. 1/3 poniżej mediany porównywalnych ofert. Minusy: jedno zdjęcie i wysyłka za pobraniem – warto poprosić o zdjęcia płyty i okładki.",
+   "description": "„Brothers in Arms” z 1985 roku w wydaniu dwupłytowym. Sprzedawca ocenia stan na NM/M-. Wysyłka Paczkomatem za pobraniem za 15 zł albo odbiór w Gliwicach. Tylko jedno zdjęcie.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:44+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-24",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1118011470",
+   "title": "Led Zeppelin – Led Zeppelin II",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II",
+   "edition": "180 g, oficjalne wydanie Atlantic (wg ogłoszenia)",
+   "condition": "Nowa, fabrycznie zafoliowana",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Piaszcze",
+   "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-lp-180g-nowa-CID751-ID1dF3R4.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/7uvtyinc9oe22-PL/image;s=800x600",
+   "price": {
+    "cena": 90.0,
+    "wysylka": 9.49,
+    "razem": 99.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 90.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 160,
+   "marketMedianItem": 150.0,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 16 porównywalnych ofert tego albumu (OLX: 6, Kleinanzeigen: 10) = 150.00 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 37.8,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „led zeppelin ii”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-led-zeppelin-ii/"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II  Schallplatte Vinyl LP (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-schallplatte-vinyl-lp/3515958652-78-7680"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin \"Led Zeppelin II\" VInyl-LP 1980er (Germany) (22 € ≈ 98 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-vinyl-lp-1980er-germany-/3597019871-78-1186"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Led Zeppelin II (Remastered) LP / Winyl (109 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-remastered-lp-winyl-CID751-ID18mEi4.html"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Led Zeppelin II | WINYL (119 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-winyl-CID751-ID19A812.html"
+    },
+    {
+     "label": "OLX: Led Zeppelin – Led Zeppelin II | winyl LP | Atlantic / K 40 037 (SD 8236) | 1990 (120 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-winyl-lp-atlantic-k-40-037-sd-8236-1990-CID751-ID1aftlA.html"
+    },
+    {
+     "label": "Kleinanzeigen: led zeppelin II vinyl (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-vinyl/2951652845-78-6473"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin – Led Zeppelin II LP (Klappcover, Atlantic 40 037 (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-lp-klappcover-atlantic-40-037/3598580240-78-9447"
+    },
+    {
+     "label": "OLX: Led Zeppelin II winyl stan bardzo dobry (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-ii-winyl-stan-bardzo-dobry-CID751-ID18QRVI.html"
+    },
+    {
+     "label": "OLX: LED ZEPPELIN II winyl płyta winylowa Super stan (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-ii-winyl-plyta-winylowa-super-stan-CID751-ID18ObqZ.html"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II Vinyl LP, 1969 (35 € ≈ 155 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-vinyl-lp-1969/3566462211-78-9673"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin – Led Zeppelin II, Vinyl LP, Klappcover (37 € ≈ 164 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-vinyl-lp-klappcover/3530777417-78-5790"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin Led Zeppelin II (Atlantic) LP (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-atlantic-lp/3427307261-78-3411"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II - Deluxe 2-LP Set (180g Vinyl, Remastered) - neu (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-deluxe-2-lp-set-180g-vinyl-remastered-neu/3582799803-78-3955"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Led Zeppelin II 1972 Vinyl (180 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-1972-vinyl-CID751-ID1dP58r.html"
+    },
+    {
+     "label": "Kleinanzeigen: LED ZEPPELIN  \"II\" (44 € ≈ 195 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-/3205953655-78-3405"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II Vinyl Schallplatte (49 € ≈ 218 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-vinyl-schallplatte/3559025468-78-413"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 7.6,
+   "scores": {
+    "cena": 8,
+    "stan": 9,
+    "sprzedawca": 5,
+    "kolekcja": 8
+   },
+   "verdict": "polecam",
+   "reasoning": "Nowa płyta kultowego albumu w cenie wyraźnie poniżej mediany, także poniżej innych nowych egzemplarzy na OLX (109 zł). Ryzyko: jedno zdjęcie i szablonowy opis – przed zakupem poprosić o zdjęcie folii i numeru wydania.",
+   "description": "Nowa, fabrycznie zafoliowana „Led Zeppelin II” na 180-gramowym winylu, z prywatnej kolekcji. Wysyłka paczkomatem lub kurierem. Tylko jedno zdjęcie, a opis wygląda na ogólny.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:44+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-09",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1119330880",
+   "title": "Adele – 30",
+   "artist": "Adele",
+   "album": "30",
+   "edition": "2LP (wg ogłoszenia)",
+   "condition": "Używana, „stan idealny”, przesłuchana kilka razy (wg sprzedawcy)",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Stare Lipiny",
+   "url": "https://www.olx.pl/d/oferta/adele-30-lp-plyta-winylowa-CID751-ID1dKB5S.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/24283rz487o8-PL/image;s=800x600",
+   "price": {
+    "cena": 80.0,
+    "wysylka": 9.49,
+    "razem": 89.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 80.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 139,
+   "marketMedianItem": 128.72,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 12 porównywalnych ofert tego albumu (OLX: 5, Kleinanzeigen: 7) = 128.72 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 35.6,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „adele 30 winyl”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-adele-30-winyl/"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 - Neues Album und sehr emotional - Neu & OVP (17.99 € ≈ 80 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-neues-album-und-sehr-emotional-neu-ovp/3007030394-78-6623"
+    },
+    {
+     "label": "Kleinanzeigen: Schallplatten: - DoLP - ADELE - 30 - neuwertiger Zustand (18 € ≈ 80 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/schallplatten-dolp-adele-30-neuwertiger-zustand/3605527226-78-8046"
+    },
+    {
+     "label": "OLX: winyl > Adele - 30 (2LP, White) - Nowy!!! (89 zł)",
+     "url": "https://www.olx.pl/d/oferta/winyl-adele-30-2lp-white-nowy-CID751-ID1akJue.html"
+    },
+    {
+     "label": "OLX: Płyta winylowa Adele 30 2 LP nowa folia (100 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-adele-30-2-lp-nowa-folia-CID751-ID174s4C.html"
+    },
+    {
+     "label": "OLX: Adele – 30 (2LP Biały Winyl / White Vinyl) Edycja Limitowana (120 zł)",
+     "url": "https://www.olx.pl/d/oferta/adele-30-2lp-bialy-winyl-white-vinyl-edycja-limitowana-CID751-ID1dOAYl.html"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 - Do LP 180g Vinyl - Schallplatten (28 € ≈ 124 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-do-lp-180g-vinyl-schallplatten/2949437397-78-7899"
+    },
+    {
+     "label": "Kleinanzeigen: Adele - 30 Vinyl, neu und versiegelt (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-vinyl-neu-und-versiegelt/3504286196-78-987"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 Doppel LP 1A Zustand (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-doppel-lp-1a-zustand/3587195269-78-8256"
+    },
+    {
+     "label": "OLX: Adele 30 Winyl Limited Edition White Vinyl 2LP nowa w folii fabrycznej Wysyłka Free (147.79 zł)",
+     "url": "https://www.olx.pl/d/oferta/adele-30-winyl-limited-edition-white-vinyl-2lp-nowa-w-folii-fabrycznej-wysylka-free-CID751-ID13EqO6.html"
+    },
+    {
+     "label": "OLX: Adele 30 winyl nowy w folii (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/adele-30-winyl-nowy-w-folii-CID751-ID19tjoK.html"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 Vinyl Schallplatte (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-vinyl-schallplatte/3567134374-78-16331"
+    },
+    {
+     "label": "Kleinanzeigen: Adele - 30 Vinyl (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-vinyl/3591876754-78-17320"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 7.4,
+   "scores": {
+    "cena": 8,
+    "stan": 8,
+    "sprzedawca": 6,
+    "kolekcja": 6
+   },
+   "verdict": "polecam",
+   "reasoning": "Używany egzemplarz w bardzo dobrym stanie tańszy niż nowe egzemplarze tego wydania na OLX (od 100 zł) i poniżej mediany ofert z OLX i Kleinanzeigen. Adele jest na Twojej liście, a płyta dobrze się sprzedaje.",
+   "description": "Dwupłytowe wydanie „30” Adele, według sprzedawcy w stanie idealnym, przesłuchane kilka razy i trzymane w folii. 7 zdjęć. Cena do negocjacji.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:44+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-15",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1078696584",
+   "title": "Pink Floyd – The Dark Side of the Moon",
+   "artist": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "edition": "Wydanie niepodane w ogłoszeniu",
+   "condition": "Płyta w bardzo dobrym stanie, odtworzona kilka razy; opakowanie ze śladami używania (wg sprzedawcy)",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Kawęczyn",
+   "url": "https://www.olx.pl/d/oferta/pryta-winylowa-pink-floyd-dark-side-of-the-moon-CID751-ID1b06g0.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/v3azzii6i2xx1-PL/image;s=800x600",
+   "price": {
+    "cena": 100.0,
+    "wysylka": 9.49,
+    "razem": 109.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 100.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 188,
+   "marketMedianItem": 177.55,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 21 porównywalnych ofert tego albumu (OLX: 7, Kleinanzeigen: 14) = 177.55 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 41.8,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „pink floyd dark side of the moon winyl”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-pink-floyd-dark-side-of-the-moon-winyl/"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon LP (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-lp/3604267032-78-6257"
+    },
+    {
+     "label": "OLX: Pink Floyd  The Dark Side Of The Moon  1988 PL  (EX-/VG+) + inne wydan (110 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-the-dark-side-of-the-moon-1988-pl-ex-vg-inne-wydan-CID751-IDOOFQ3.html"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon Vinyl LP (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl-lp/3599220409-78-3074"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Dark Side Of The Moon - LP Vinyl Schallplatte (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-dark-side-of-the-moon-lp-vinyl-schallplatte/3602145546-78-19"
+    },
+    {
+     "label": "OLX: płyta winylowa Pink Floyd – The Dark Side Of The Moon, wydanie SX 2656, stan VG+ (140 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-pink-floyd-the-dark-side-of-the-moon-wydanie-sx-2656-stan-vg-CID751-ID1b8bYA.html"
+    },
+    {
+     "label": "OLX: Płyta winylowa Pink Floyd The dark side of the moon + gratis (145 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-pink-floyd-the-dark-side-of-the-moon-gratis-CID751-ID1coouw.html"
+    },
+    {
+     "label": "OLX: Pink Floyd - The Dark Side Of The Moon - winyl - polskie wydanie z 1988 (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-the-dark-side-of-the-moon-winyl-polskie-wydanie-z-1988-CID751-ID1cKOXP.html"
+    },
+    {
+     "label": "OLX: Pink floyd dark side of the moon winyl (155 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-dark-side-of-the-moon-winyl-CID751-ID18w25h.html"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon LP Vinyl (35 € ≈ 155 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-lp-vinyl/3585992683-78-1418"
+    },
+    {
+     "label": "OLX: Pink Floyd The Dark Side Of The Moon  1979 Sweden (NM-/VG+)+inne wydan (170 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-the-dark-side-of-the-moon-1979-sweden-nm-vg-inne-wydan-CID751-IDMWzCl.html"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd The Dark Side Of The Moon (Vinyl, Schallplatten sweden (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl-schallplatten-sweden/3588248711-78-1006"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon Vinyl LP (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl-lp/3590752269-78-2439"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd dark side of the moon vinyl Israel press (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-dark-side-of-the-moon-vinyl-israel-press/3592438252-78-1116"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Dark Side of the Moon Vinyl (42 € ≈ 186 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-dark-side-of-the-moon-vinyl/3596304000-78-967"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – The Dark Side Of The Moon (mit orginal Sticker) (43 € ≈ 191 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-mit-orginal-sticker-/3608554313-78-6682"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – The Dark Side of the Moon  Schallplatte (45 € ≈ 200 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-schallplatte/3592861436-78-3390"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd the Dark Side of the moon vinyl (45 € ≈ 200 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl/3605832676-78-7721"
+    },
+    {
+     "label": "OLX: PINK FLOYD \"Dark side of the Moon\" vinyl z 1988 r (200 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-dark-side-of-the-moon-vinyl-z-1988-r-CID751-ID16heoF.html"
+    },
+    {
+     "label": "Kleinanzeigen: Vinyl-Legende: PINK FLOYD DARK SIDE OF THE MOON (49 € ≈ 218 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/vinyl-legende-pink-floyd-dark-side-of-the-moon/3594780344-78-1550"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – The Dark Side of the Moon LP Vinyl Schallplatte (50 € ≈ 222 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-lp-vinyl-schallplatte/3598500716-78-4578"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd Vinyl LP - The Dark Side of the Moon (57 € ≈ 253 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-vinyl-lp-the-dark-side-of-the-moon/3598158875-78-9454"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 7.3,
+   "scores": {
+    "cena": 8,
+    "stan": 7,
+    "sprzedawca": 5,
+    "kolekcja": 9
+   },
+   "verdict": "polecam",
+   "reasoning": "Jedna z najbardziej poszukiwanych płyt w historii, wyraźnie poniżej mediany ofert z OLX i Kleinanzeigen. Minus: brak informacji o wydaniu (oryginał czy reedycja) – poprosić o zdjęcia etykiet i okładki.",
+   "description": "„The Dark Side of the Moon” – płyta według sprzedawcy w bardzo dobrym stanie, odtworzona kilka razy; okładka ze śladami używania. Ogłoszenie nie podaje wydania ani roku. 2 zdjęcia.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-05",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1068837606",
+   "title": "Adele – 30 (biały winyl)",
+   "artist": "Adele",
+   "album": "30",
+   "edition": "2LP, biały winyl, limitowana edycja; EAN 194399432310",
+   "condition": "Nowa, oryginalnie zafoliowana",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Czechowice-Dziedzice",
+   "url": "https://www.olx.pl/d/oferta/winyl-adele-30-2lp-white-nowy-CID751-ID1akJue.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/punurkmmn7r41-PL/image;s=800x600",
+   "price": {
+    "cena": 89.0,
+    "wysylka": 10,
+    "razem": 99.0
+   },
+   "currency": "PLN",
+   "priceOriginal": 89.0,
+   "shippingNote": "Wysyłka kurierem DPD 10 zł (wg ogłoszenia), po przedpłacie; możliwy odbiór osobisty.",
+   "deliveryOLX": false,
+   "marketValue": 144,
+   "marketMedianItem": 133.16,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 11 porównywalnych ofert tego albumu (OLX: 4, Kleinanzeigen: 7) = 133.16 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 31.2,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „adele 30 winyl”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-adele-30-winyl/"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 - Neues Album und sehr emotional - Neu & OVP (17.99 € ≈ 80 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-neues-album-und-sehr-emotional-neu-ovp/3007030394-78-6623"
+    },
+    {
+     "label": "Kleinanzeigen: Schallplatten: - DoLP - ADELE - 30 - neuwertiger Zustand (18 € ≈ 80 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/schallplatten-dolp-adele-30-neuwertiger-zustand/3605527226-78-8046"
+    },
+    {
+     "label": "OLX: Płyta winylowa Adele 30 2 LP nowa folia (100 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-adele-30-2-lp-nowa-folia-CID751-ID174s4C.html"
+    },
+    {
+     "label": "OLX: Adele – 30 (2LP Biały Winyl / White Vinyl) Edycja Limitowana (120 zł)",
+     "url": "https://www.olx.pl/d/oferta/adele-30-2lp-bialy-winyl-white-vinyl-edycja-limitowana-CID751-ID1dOAYl.html"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 - Do LP 180g Vinyl - Schallplatten (28 € ≈ 124 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-do-lp-180g-vinyl-schallplatten/2949437397-78-7899"
+    },
+    {
+     "label": "Kleinanzeigen: Adele - 30 Vinyl, neu und versiegelt (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-vinyl-neu-und-versiegelt/3504286196-78-987"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 Doppel LP 1A Zustand (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-doppel-lp-1a-zustand/3587195269-78-8256"
+    },
+    {
+     "label": "OLX: Adele 30 Winyl Limited Edition White Vinyl 2LP nowa w folii fabrycznej Wysyłka Free (147.79 zł)",
+     "url": "https://www.olx.pl/d/oferta/adele-30-winyl-limited-edition-white-vinyl-2lp-nowa-w-folii-fabrycznej-wysylka-free-CID751-ID13EqO6.html"
+    },
+    {
+     "label": "OLX: Adele 30 winyl nowy w folii (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/adele-30-winyl-nowy-w-folii-CID751-ID19tjoK.html"
+    },
+    {
+     "label": "Kleinanzeigen: Adele 30 Vinyl Schallplatte (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-vinyl-schallplatte/3567134374-78-16331"
+    },
+    {
+     "label": "Kleinanzeigen: Adele - 30 Vinyl (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/adele-30-vinyl/3591876754-78-17320"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    }
+   ],
+   "overall": 7.2,
+   "scores": {
+    "cena": 7,
+    "stan": 10,
+    "sprzedawca": 5,
+    "kolekcja": 7
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Nowa limitowana edycja poniżej mediany porównywalnych ofert, ale rabat jest umiarkowany, a przedpłata na konto bez ochrony Przesyłki OLX zwiększa ryzyko. Bezpieczniej przy odbiorze osobistym.",
+   "description": "Nowa, oryginalnie zafoliowana limitowana edycja „30” na dwóch białych płytach. Sprzedawca wysyła kurierem DPD za 10 zł, ale tylko po przedpłacie na konto. Przesyłka OLX niedostępna.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-17",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1039741616",
+   "title": "Led Zeppelin – Led Zeppelin II (Remastered)",
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II",
+   "edition": "Remaster 2014, 180 g, replika okładki pierwszego wydania, Warner Music Group",
+   "condition": "Nowa, oryginalna, zafoliowana",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Tarnów",
+   "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-remastered-lp-winyl-CID751-ID18mEi4.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/1049xqmv0yrz-PL/image;s=800x600",
+   "price": {
+    "cena": 109.0,
+    "wysylka": 5,
+    "razem": 114.0
+   },
+   "currency": "PLN",
+   "priceOriginal": 109.0,
+   "shippingNote": "Sprzedawca podaje „Paczkomaty InPost z OLX wysyłka już od 5 zł”; wysyłka tylko po wpłacie na konto.",
+   "deliveryOLX": true,
+   "marketValue": 160,
+   "marketMedianItem": 150.0,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 16 porównywalnych ofert tego albumu (OLX: 6, Kleinanzeigen: 10) = 150.00 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 28.7,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „led zeppelin ii”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-led-zeppelin-ii/"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II  Schallplatte Vinyl LP (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-schallplatte-vinyl-lp/3515958652-78-7680"
+    },
+    {
+     "label": "OLX: Led Zeppelin – Led Zeppelin II – LP 180g – NOWA (90 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-lp-180g-nowa-CID751-ID1dF3R4.html"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin \"Led Zeppelin II\" VInyl-LP 1980er (Germany) (22 € ≈ 98 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-vinyl-lp-1980er-germany-/3597019871-78-1186"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Led Zeppelin II | WINYL (119 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-winyl-CID751-ID19A812.html"
+    },
+    {
+     "label": "OLX: Led Zeppelin – Led Zeppelin II | winyl LP | Atlantic / K 40 037 (SD 8236) | 1990 (120 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-winyl-lp-atlantic-k-40-037-sd-8236-1990-CID751-ID1aftlA.html"
+    },
+    {
+     "label": "Kleinanzeigen: led zeppelin II vinyl (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-vinyl/2951652845-78-6473"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin – Led Zeppelin II LP (Klappcover, Atlantic 40 037 (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-lp-klappcover-atlantic-40-037/3598580240-78-9447"
+    },
+    {
+     "label": "OLX: Led Zeppelin II winyl stan bardzo dobry (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-ii-winyl-stan-bardzo-dobry-CID751-ID18QRVI.html"
+    },
+    {
+     "label": "OLX: LED ZEPPELIN II winyl płyta winylowa Super stan (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-ii-winyl-plyta-winylowa-super-stan-CID751-ID18ObqZ.html"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II Vinyl LP, 1969 (35 € ≈ 155 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-vinyl-lp-1969/3566462211-78-9673"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin – Led Zeppelin II, Vinyl LP, Klappcover (37 € ≈ 164 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-vinyl-lp-klappcover/3530777417-78-5790"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin Led Zeppelin II (Atlantic) LP (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-led-zeppelin-ii-atlantic-lp/3427307261-78-3411"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II - Deluxe 2-LP Set (180g Vinyl, Remastered) - neu (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-deluxe-2-lp-set-180g-vinyl-remastered-neu/3582799803-78-3955"
+    },
+    {
+     "label": "OLX: Led Zeppelin - Led Zeppelin II 1972 Vinyl (180 zł)",
+     "url": "https://www.olx.pl/d/oferta/led-zeppelin-led-zeppelin-ii-1972-vinyl-CID751-ID1dP58r.html"
+    },
+    {
+     "label": "Kleinanzeigen: LED ZEPPELIN  \"II\" (44 € ≈ 195 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-/3205953655-78-3405"
+    },
+    {
+     "label": "Kleinanzeigen: Led Zeppelin II Vinyl Schallplatte (49 € ≈ 218 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/led-zeppelin-ii-vinyl-schallplatte/3559025468-78-413"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    }
+   ],
+   "overall": 7.0,
+   "scores": {
+    "cena": 7,
+    "stan": 10,
+    "sprzedawca": 5,
+    "kolekcja": 8
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Nowa reedycja poniżej mediany, ale droższa od innej nowej „Led Zeppelin II” na OLX (90 zł). Płatność przelewem poza Przesyłką OLX obniża bezpieczeństwo.",
+   "description": "Nowa, zafoliowana „Led Zeppelin II” w remasterze z 2014 roku na 180-gramowym winylu. Sprzedawca wysyła tylko po wpłacie na konto; podaje paczkomat od 5 zł.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-15",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1096363216",
+   "title": "Lady Pank – Ohyda",
+   "artist": "Lady Pank",
+   "album": "Ohyda",
+   "edition": "1984, Polton – seria Klasyka Rocka (wg tytułu ogłoszenia)",
+   "condition": "Płyta bez zarysowań, okładka w stanie dobrym (wg sprzedawcy)",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Poznań",
+   "url": "https://www.olx.pl/d/oferta/winyl-lady-pank-ohyda-lp-1984-polton-klasyk-rocka-CID751-ID1cce9G.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/nonihy0opui12-PL/image;s=800x600",
+   "price": {
+    "cena": 85.0,
+    "wysylka": 9.49,
+    "razem": 94.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 85.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 129,
+   "marketMedianItem": 119.5,
+   "marketShipping": 9.49,
+   "valueMethod": "Mediana cen 4 porównywalnych ofert tego albumu (OLX: 4, Kleinanzeigen: 0) = 119.50 zł + szacowana wysyłka 9,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 26.8,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „lady pank ohyda”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-lady-pank-ohyda/"
+    },
+    {
+     "label": "OLX: LADY PANK Ohyda winyl LP 1984 oryginał (110 zł)",
+     "url": "https://www.olx.pl/d/oferta/lady-pank-ohyda-winyl-lp-1984-oryginal-CID751-ID1dNJX0.html"
+    },
+    {
+     "label": "OLX: Lady punk ohyda svt 011 winyl (110 zł)",
+     "url": "https://www.olx.pl/d/oferta/lady-punk-ohyda-svt-011-winyl-CID751-ID1dPZwh.html"
+    },
+    {
+     "label": "OLX: Lady Pank - Ohyda - Vinyl (129 zł)",
+     "url": "https://www.olx.pl/d/oferta/lady-pank-ohyda-vinyl-CID751-ID1bQOq7.html"
+    },
+    {
+     "label": "OLX: Plyta winylowa Lady pank Ohyda (130 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-lady-pank-ohyda-CID751-ID1dNfvI.html"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 6.9,
+   "scores": {
+    "cena": 7,
+    "stan": 7,
+    "sprzedawca": 6,
+    "kolekcja": 6
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Polski klasyk z Twojej listy, poniżej mediany pozostałych ofert „Ohydy” na OLX. Rabat umiarkowany, a okładka tylko „dobra” – warto obejrzeć zdjęcia i dopytać o wydanie.",
+   "description": "Drugi album Lady Pank, „Ohyda” (1984), wydanie Polton. Płyta według sprzedawcy bez zarysowań, okładka w stanie dobrym. Z prywatnej kolekcji. 2 zdjęcia.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-03",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1120101146",
+   "title": "Lady Pank – Nana",
+   "artist": "Lady Pank",
+   "album": "Nana",
+   "edition": "Reedycja MTJ z 2018 roku (album z 1994)",
+   "condition": "Nowa, fabrycznie zafoliowana, niegrana",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Białystok",
+   "url": "https://www.olx.pl/d/oferta/lady-pank-nana-winyl-lp-reedycja-2018-nowa-zafoliowana-CID751-ID1dNPtv.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/yqkkpb29vyxb3-PL/image;s=800x600",
+   "price": {
+    "cena": 77.0,
+    "wysylka": 9.49,
+    "razem": 86.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 77.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 118,
+   "marketMedianItem": 109.0,
+   "marketShipping": 9.49,
+   "valueMethod": "Mediana cen 3 porównywalnych ofert tego albumu (OLX: 3, Kleinanzeigen: 0) = 109.00 zł + szacowana wysyłka 9,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 26.7,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „lady pank nana”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-lady-pank-nana/"
+    },
+    {
+     "label": "OLX: Winyl Lady Pank -Na Na (90 zł)",
+     "url": "https://www.olx.pl/d/oferta/winyl-lady-pank-na-na-CID751-ID1dBuJH.html"
+    },
+    {
+     "label": "OLX: Lady Pank - Na Na - Remastered Vinyl (109 zł)",
+     "url": "https://www.olx.pl/d/oferta/lady-pank-na-na-remastered-vinyl-CID751-ID1dbgxM.html"
+    },
+    {
+     "label": "OLX: Lady Pank – Nana | Nowy, zafoliowany winyl (110 zł)",
+     "url": "https://www.olx.pl/d/oferta/lady-pank-nana-nowy-zafoliowany-winyl-CID751-ID1dm1r7.html"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 6.9,
+   "scores": {
+    "cena": 7,
+    "stan": 10,
+    "sprzedawca": 6,
+    "kolekcja": 5
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Nowa płyta Lady Pank tańsza od trzech innych nowych egzemplarzy „Nana” na OLX (90–110 zł). Rabat umiarkowany, a reedycja nie jest rzadka – dobra do słuchania, słabsza jako lokata.",
+   "description": "Nowa, fabrycznie zafoliowana reedycja „Nana” Lady Pank (MTJ, 2018). Sprzedawca wysyła w sztywnym opakowaniu na płyty. Cena do negocjacji.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-19",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1090753702",
+   "title": "Pink Floyd – Animals",
+   "artist": "Pink Floyd",
+   "album": "Animals",
+   "edition": "Wydanie niepodane w ogłoszeniu",
+   "condition": "„Płyta stan idealny” (wg sprzedawcy)",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Żary",
+   "url": "https://www.olx.pl/d/oferta/pink-floyd-animals-CID751-ID1bOGRE.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/f0j3mvhjow8b1-PL/image;s=800x600",
+   "price": {
+    "cena": 120.0,
+    "wysylka": 9.49,
+    "razem": 129.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 120.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 166,
+   "marketMedianItem": 155.36,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 17 porównywalnych ofert tego albumu (OLX: 2, Kleinanzeigen: 15) = 155.36 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 22.0,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „pink floyd animals winyl”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-pink-floyd-animals-winyl/"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – Animals (Vinyl LP, Harvest, Gatefold) (23 € ≈ 102 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp-harvest-gatefold-/3608573893-78-6682"
+    },
+    {
+     "label": "Kleinanzeigen: LP , Pink Floyd Animals Schallplatte (24 € ≈ 107 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/lp-pink-floyd-animals-schallplatte-/3502526642-78-2317"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – Animals LP 1977 EMI Electrola Matrix A/B (24 € ≈ 107 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-lp-1977-emi-electrola-matrix-a-b/3547506557-78-4519"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals Vinyl LP (25 € ≈ 111 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp/3590324621-78-19171"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – Animals – Original LP – Italien 1977 (27 € ≈ 120 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-original-lp-italien-1977/3563696463-78-9070"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals Vinyl LP (28 € ≈ 124 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp/3563666327-78-9644"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd Animals Schallplatten Lp Vinyl (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-schallplatten-lp-vinyl/3508306713-78-1369"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals Vinyl LP (35 € ≈ 155 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp/3590741408-78-2439"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals Vinyl LP/ Schallplatte (35 € ≈ 155 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp-schallplatte/3592847890-78-3390"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals LP, 1977, CBS Pressung (36 € ≈ 160 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-lp-1977-cbs-pressung/3563582119-78-1065"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - animals LP (39 € ≈ 173 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-lp/3383504877-78-2914"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals Vinyl LP (39 € ≈ 173 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp/3568913503-78-413"
+    },
+    {
+     "label": "OLX: Sprzedam płytę winylową Pink Floyd Animals 1977 rok (220 zł)",
+     "url": "https://www.olx.pl/d/oferta/sprzedam-plyte-winylowa-pink-floyd-animals-1977-rok-CID751-ID1bHItZ.html"
+    },
+    {
+     "label": "Kleinanzeigen: LP von Pink Floyd Animals (50 € ≈ 222 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/lp-von-pink-floyd-animals/3605546659-78-26773"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals Vinyl LP (50 € ≈ 222 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp/3608328041-78-3166"
+    },
+    {
+     "label": "OLX: Pink Floyd winyl Animals Limited 180g UK 1977 Columbia (239 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-winyl-animals-limited-180g-uk-1977-columbia-CID751-ID1al3ta.html"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Animals Vinyl LP (1977) (65 € ≈ 289 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-animals-vinyl-lp-1977-/3429157939-78-3335"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 6.7,
+   "scores": {
+    "cena": 6,
+    "stan": 8,
+    "sprzedawca": 5,
+    "kolekcja": 8
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Na OLX podobne egzemplarze kosztują ponad 200 zł, ale na Kleinanzeigen „Animals” bywa znacznie tańsze, więc realny rabat względem rynku UE to ok. 20%. Brak danych o wydaniu – do sprawdzenia przed zakupem.",
+   "description": "„Animals” Pink Floyd, według sprzedawcy w stanie idealnym. Opis to głównie tekst o albumie, bez informacji o wydaniu i stanie okładki. 3 zdjęcia.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-10",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1106086999",
+   "title": "Eric Clapton – Slowhand",
+   "artist": "Eric Clapton",
+   "album": "Slowhand",
+   "edition": "Okładka rozkładana; sprzedawca linkuje wydanie z Discogs",
+   "condition": "Nośnik NM, okładka EX, po 1 odsłuchu (wg sprzedawcy)",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Wrocław",
+   "url": "https://www.olx.pl/d/oferta/eric-clapton-slowhand-lp-CID751-ID1cR1KT.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/34uc0veam914-PL/image;s=800x600",
+   "price": {
+    "cena": 67.0,
+    "wysylka": 9.49,
+    "razem": 76.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 67.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 98,
+   "marketMedianItem": 88.78,
+   "marketShipping": 9.49,
+   "valueMethod": "Mediana cen 19 porównywalnych ofert tego albumu (OLX: 1, Kleinanzeigen: 18) = 88.78 zł + szacowana wysyłka 9,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 21.9,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „eric clapton slowhand winyl”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-eric-clapton-slowhand-winyl/"
+    },
+    {
+     "label": "Kleinanzeigen: Vinyl LP von Eric Clapton – Slowhand - 1977 (9 € ≈ 40 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/vinyl-lp-von-eric-clapton-slowhand-1977/3599389473-78-2394"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton - Slowhand Vinyl LP (10 € ≈ 44 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-vinyl-lp/3578536790-78-5412"
+    },
+    {
+     "label": "Kleinanzeigen: Vinyl Schallplatte LP Eric Clapton Slowhand Vintage Rock (15 € ≈ 67 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/vinyl-schallplatte-lp-eric-clapton-slowhand-vintage-rock/3525980662-78-4824"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton – Slowhand – Vinyl LP – RSO 2479 201 – 1977 (15 € ≈ 67 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-vinyl-lp-rso-2479-201-1977/3557956579-78-1144"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton - Slowhand Vinyl LP (15 € ≈ 67 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-vinyl-lp/3595013711-78-4568"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton - Slowhand (remastered) (180g) LP, 2012 (15 € ≈ 67 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-remastered-180g-lp-2012/3608121715-78-20672"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton-SLOWHAND /LP /RSO 2479201 Germany 1977, GUT, (17 € ≈ 75 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-lp-rso-2479201-germany-1977-gut-/3338132970-78-1859"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton - Slowhand Album Lp (17 € ≈ 75 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-album-lp/3564431043-78-5751"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton – Slowhand (1977) LP Vinyl (18 € ≈ 80 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-1977-lp-vinyl/3553432465-78-3313"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton \"Slowhand\" LP Vinyl (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-lp-vinyl/3320259235-78-8202"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton \"Slowhand\" Vinyl/Schallplatte (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-vinyl-schallplatte/3432616499-78-4816"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton – Slowhand LP 1977 RSO 2479 201 (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-lp-1977-rso-2479-201/3506637338-78-5372"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton - Slowhand (remastered) (180g) LP, 2012, Neu (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-remastered-180g-lp-2012-neu/3586098286-78-20672"
+    },
+    {
+     "label": "Kleinanzeigen: LP Eric Clapton \"Slowhand\", 1989 (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/lp-eric-clapton-slowhand-1989/3590549210-78-4245"
+    },
+    {
+     "label": "Kleinanzeigen: LP Eric Clapton - Slowhand, 1989 (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/lp-eric-clapton-slowhand-1989/3605705467-78-4245"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton Slowhand Vinyl (25 € ≈ 111 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-vinyl/3520471323-78-3407"
+    },
+    {
+     "label": "Kleinanzeigen: Eric clapton - Slowhand   Vinyl / Schallplatte (25 € ≈ 111 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-vinyl-schallplatte/3602010872-78-6460"
+    },
+    {
+     "label": "OLX: Eric Clapton – Slowhand Vinyl (120 zł)",
+     "url": "https://www.olx.pl/d/oferta/eric-clapton-slowhand-vinyl-CID751-ID1drRdO.html"
+    },
+    {
+     "label": "Kleinanzeigen: Eric Clapton - Slowhand Vinyl Schallplatte NM (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/eric-clapton-slowhand-vinyl-schallplatte-nm/3555045399-78-19654"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 6.7,
+   "scores": {
+    "cena": 6,
+    "stan": 9,
+    "sprzedawca": 6,
+    "kolekcja": 6
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Świetny stan i dużo zdjęć, ale „Slowhand” jest częsty na Kleinanzeigen (mediana ok. 20 €), więc rabat względem rynku UE jest niewielki, ok. 20%. Dobra płyta do słuchania, bez dużej marży przy odsprzedaży.",
+   "description": "„Slowhand” Erica Claptona z rozkładaną okładką. Sprzedawca: nośnik NM, okładka EX, album po jednym odsłuchu. 8 zdjęć.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2027-01-18",
+   "sellerType": "prywatny",
+   "misses": 0
+  },
+  {
+   "id": "olx-1116243424",
+   "title": "Perfect – Autobiografia",
+   "artist": "Perfect",
+   "album": "Autobiografia",
+   "edition": "Wydanie niepodane w ogłoszeniu",
+   "condition": "Nowa, zafoliowana",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Świętochłowice",
+   "url": "https://www.olx.pl/d/oferta/plyta-winylowa-perfect-autobiografia-CID751-ID1dxDUc.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/wdeh70h7n35q1-PL/image;s=800x600",
+   "price": {
+    "cena": 70.0,
+    "wysylka": 9.49,
+    "razem": 79.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 70.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 109,
+   "marketMedianItem": 99.5,
+   "marketShipping": 9.49,
+   "valueMethod": "Mediana cen 4 porównywalnych ofert tego albumu (OLX: 4, Kleinanzeigen: 0) = 99.50 zł + szacowana wysyłka 9,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 27.1,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „perfect autobiografia winyl”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-perfect-autobiografia-winyl/"
+    },
+    {
+     "label": "OLX: Perfect UNU winyl LP reedycja 2017 nowa zafoliowana Autobiografia (79 zł)",
+     "url": "https://www.olx.pl/d/oferta/perfect-unu-winyl-lp-reedycja-2017-nowa-zafoliowana-autobiografia-CID751-ID1dNIPA.html"
+    },
+    {
+     "label": "OLX: Perfect  ‎– Autobiografia Vinyl, LP, Compilation (99 zł)",
+     "url": "https://www.olx.pl/d/oferta/perfect-autobiografia-vinyl-lp-compilation-CID751-IDS2kvt.html"
+    },
+    {
+     "label": "OLX: Winyl PERFECT – UNU (Oryginał 1982) Autobiografia Tonpress Klasyk Rock PRL (100 zł)",
+     "url": "https://www.olx.pl/d/oferta/winyl-perfect-unu-oryginal-1982-autobiografia-tonpress-klasyk-rock-prl-CID751-ID1blspo.html"
+    },
+    {
+     "label": "OLX: Perfect - Unu (Winyl) Polski rock Tonpress 1982 Autobiografia (105 zł)",
+     "url": "https://www.olx.pl/d/oferta/perfect-unu-winyl-polski-rock-tonpress-1982-autobiografia-CID751-ID1c1zSZ.html"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 6.6,
+   "scores": {
+    "cena": 7,
+    "stan": 9,
+    "sprzedawca": 5,
+    "kolekcja": 5
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Nowa płyta Perfect poniżej mediany podobnych ofert na OLX (79–105 zł). Rabat umiarkowany, opis bardzo krótki, a wydanie niepewne (kompilacja „Autobiografia” czy album „UNU”).",
+   "description": "Nowa, zafoliowana płyta Perfect „Autobiografia”. Sprzedawca dolicza koszty wysyłki. 2 zdjęcia.",
+   "firstSeen": "2026-12-27T15:37+01:00",
+   "lastChecked": "2026-12-27T15:45+01:00",
+   "status": "aktywna",
+   "validTo": "2026-12-31",
+   "sellerType": "prywatny",
+   "misses": 0
+  }
+ ],
+ "ended": []
+}
