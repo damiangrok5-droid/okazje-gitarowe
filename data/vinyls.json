@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T15:45+01:00",
+  "updated": "2026-12-28T08:18+01:00",
   "tz": "Europe/Warsaw",
   "scope": "Płyty winylowe z UE (pierwsza partia: OLX.pl), dobór pod gust Damiana i klasykę rocka",
   "fx": {
@@ -55,6 +55,147 @@
   ]
  },
  "offers": [
+  {
+   "id": "olx-1120972148",
+   "title": "Pink Floyd – The Dark Side of the Moon (nieużywana, z plakatami i naklejkami)",
+   "artist": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "edition": "Wydanie niepodane w ogłoszeniu",
+   "condition": "Nieużywana, stan idealny wg sprzedawcy; wszystkie plakaty i naklejki w zestawie",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Warszawa (Praga-Południe)",
+   "url": "https://www.olx.pl/d/oferta/pryta-winylowa-pink-floyd-dark-side-of-the-moon-CID751-ID1dRu3V.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/pe3s8r9zyvj91-PL/image;s=800x600",
+   "price": {
+    "cena": 100.0,
+    "wysylka": 9.49,
+    "razem": 109.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 100.0,
+   "shippingNote": "Szacunek: Przesyłka OLX (InPost Paczkomat) ok. 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki.",
+   "deliveryOLX": true,
+   "marketValue": 188,
+   "marketMedianItem": 177.55,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 21 porównywalnych ofert tego albumu (OLX: 7, Kleinanzeigen: 14) = 177.55 zł + szacowana wysyłka 10,49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 41.8,
+   "valueSources": [
+    {
+     "label": "OLX – wyszukiwanie „pink floyd dark side of the moon winyl”",
+     "url": "https://www.olx.pl/muzyka-edukacja/muzyka/plyty-winylowe/q-pink-floyd-dark-side-of-the-moon-winyl/"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon LP (20 € ≈ 89 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-lp/3604267032-78-6257"
+    },
+    {
+     "label": "OLX: Pink Floyd  The Dark Side Of The Moon  1988 PL  (EX-/VG+) + inne wydan (110 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-the-dark-side-of-the-moon-1988-pl-ex-vg-inne-wydan-CID751-IDOOFQ3.html"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon Vinyl LP (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl-lp/3599220409-78-3074"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Dark Side Of The Moon - LP Vinyl Schallplatte (30 € ≈ 133 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-dark-side-of-the-moon-lp-vinyl-schallplatte/3602145546-78-19"
+    },
+    {
+     "label": "OLX: płyta winylowa Pink Floyd – The Dark Side Of The Moon, wydanie SX 2656, stan VG+ (140 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-pink-floyd-the-dark-side-of-the-moon-wydanie-sx-2656-stan-vg-CID751-ID1b8bYA.html"
+    },
+    {
+     "label": "OLX: Płyta winylowa Pink Floyd The dark side of the moon + gratis (145 zł)",
+     "url": "https://www.olx.pl/d/oferta/plyta-winylowa-pink-floyd-the-dark-side-of-the-moon-gratis-CID751-ID1coouw.html"
+    },
+    {
+     "label": "OLX: Pink Floyd - The Dark Side Of The Moon - winyl - polskie wydanie z 1988 (150 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-the-dark-side-of-the-moon-winyl-polskie-wydanie-z-1988-CID751-ID1cKOXP.html"
+    },
+    {
+     "label": "OLX: Pink floyd dark side of the moon winyl (155 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-dark-side-of-the-moon-winyl-CID751-ID18w25h.html"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon LP Vinyl (35 € ≈ 155 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-lp-vinyl/3585992683-78-1418"
+    },
+    {
+     "label": "OLX: Pink Floyd The Dark Side Of The Moon  1979 Sweden (NM-/VG+)+inne wydan (170 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-the-dark-side-of-the-moon-1979-sweden-nm-vg-inne-wydan-CID751-IDMWzCl.html"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd The Dark Side Of The Moon (Vinyl, Schallplatten sweden (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl-schallplatten-sweden/3588248711-78-1006"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - The Dark Side of the Moon Vinyl LP (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl-lp/3590752269-78-2439"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd dark side of the moon vinyl Israel press (40 € ≈ 178 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-dark-side-of-the-moon-vinyl-israel-press/3592438252-78-1116"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd - Dark Side of the Moon Vinyl (42 € ≈ 186 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-dark-side-of-the-moon-vinyl/3596304000-78-967"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – The Dark Side Of The Moon (mit orginal Sticker) (43 € ≈ 191 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-mit-orginal-sticker-/3608554313-78-6682"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – The Dark Side of the Moon  Schallplatte (45 € ≈ 200 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-schallplatte/3592861436-78-3390"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd the Dark Side of the moon vinyl (45 € ≈ 200 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-vinyl/3605832676-78-7721"
+    },
+    {
+     "label": "OLX: PINK FLOYD \"Dark side of the Moon\" vinyl z 1988 r (200 zł)",
+     "url": "https://www.olx.pl/d/oferta/pink-floyd-dark-side-of-the-moon-vinyl-z-1988-r-CID751-ID16heoF.html"
+    },
+    {
+     "label": "Kleinanzeigen: Vinyl-Legende: PINK FLOYD DARK SIDE OF THE MOON (49 € ≈ 218 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/vinyl-legende-pink-floyd-dark-side-of-the-moon/3594780344-78-1550"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd – The Dark Side of the Moon LP Vinyl Schallplatte (50 € ≈ 222 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-the-dark-side-of-the-moon-lp-vinyl-schallplatte/3598500716-78-4578"
+    },
+    {
+     "label": "Kleinanzeigen: Pink Floyd Vinyl LP - The Dark Side of the Moon (57 € ≈ 253 zł)",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/pink-floyd-vinyl-lp-the-dark-side-of-the-moon/3598158875-78-9454"
+    },
+    {
+     "label": "Kurs EUR/PLN 4,4388 – NBP tabela A 249/A/NBP/2026 z 23.12.2026",
+     "url": "https://api.nbp.pl/api/exchangerates/rates/a/eur/"
+    },
+    {
+     "label": "Cennik Przesyłki OLX dla kupującego (InPost Paczkomat wg wartości przedmiotu), grynaplus.pl, 23.12.2026",
+     "url": "https://grynaplus.pl/blog/jak-sprzedawac-na-olx"
+    }
+   ],
+   "overall": 7.7,
+   "scores": {
+    "cena": 8,
+    "stan": 9,
+    "sprzedawca": 5,
+    "kolekcja": 9
+   },
+   "verdict": "polecam",
+   "reasoning": "Nieużywany egzemplarz z kompletem plakatów i naklejek za 100 zł, wyraźnie poniżej mediany ofert tego albumu z OLX i Kleinanzeigen (ok. 42% taniej łącznie z wysyłką). Jedna z najbardziej poszukiwanych płyt w historii, dobrze się sprzedaje. Minus: brak informacji o wydaniu (oryginał czy reedycja) – poprosić o zdjęcia etykiet i okładki.",
+   "description": "„The Dark Side of the Moon” – według sprzedawcy nigdy nieużywana, stan idealny, wszystkie plakaty i naklejki w zestawie. Odbiór osobisty możliwy na rondzie Wiatraczna. Ogłoszenie nie podaje wydania ani roku. 1 zdjęcie.",
+   "status": "aktywna",
+   "validTo": "2027-01-26",
+   "sellerType": "prywatny",
+   "misses": 0,
+   "firstSeen": "2026-12-28T08:18+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00"
+  },
   {
    "id": "olx-1103878617",
    "title": "Led Zeppelin – Coda",
@@ -142,7 +283,7 @@
    "reasoning": "Stan NM i 180 g przy cenie wyraźnie poniżej mediany porównywalnych ofert z OLX i Kleinanzeigen. Klasyk Led Zeppelin łatwo odsprzedać. Minus: tylko 3 zdjęcia i brak wysyłki za pobraniem – najlepiej przez Przesyłkę OLX.",
    "description": "Reedycja „Cody” na 180-gramowym winylu, remaster Jimmy’ego Page’a, komplet z rozkładaną okładką i wkładką. Sprzedawca ocenia płytę i okładkę na NM. Odbiór w Rybniku lub Katowicach; sprzedawca nie wysyła za pobraniem.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:44+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-08",
    "sellerType": "prywatny",
@@ -251,7 +392,7 @@
    "reasoning": "Bardzo dobry stan i jedna z najbardziej płynnych płyt rockowych, ok. 1/3 poniżej mediany porównywalnych ofert. Minusy: jedno zdjęcie i wysyłka za pobraniem – warto poprosić o zdjęcia płyty i okładki.",
    "description": "„Brothers in Arms” z 1985 roku w wydaniu dwupłytowym. Sprzedawca ocenia stan na NM/M-. Wysyłka Paczkomatem za pobraniem za 15 zł albo odbiór w Gliwicach. Tylko jedno zdjęcie.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:44+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-24",
    "sellerType": "prywatny",
@@ -372,7 +513,7 @@
    "reasoning": "Nowa płyta kultowego albumu w cenie wyraźnie poniżej mediany, także poniżej innych nowych egzemplarzy na OLX (109 zł). Ryzyko: jedno zdjęcie i szablonowy opis – przed zakupem poprosić o zdjęcie folii i numeru wydania.",
    "description": "Nowa, fabrycznie zafoliowana „Led Zeppelin II” na 180-gramowym winylu, z prywatnej kolekcji. Wysyłka paczkomatem lub kurierem. Tylko jedno zdjęcie, a opis wygląda na ogólny.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:44+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-09",
    "sellerType": "prywatny",
@@ -477,7 +618,7 @@
    "reasoning": "Używany egzemplarz w bardzo dobrym stanie tańszy niż nowe egzemplarze tego wydania na OLX (od 100 zł) i poniżej mediany ofert z OLX i Kleinanzeigen. Adele jest na Twojej liście, a płyta dobrze się sprzedaje.",
    "description": "Dwupłytowe wydanie „30” Adele, według sprzedawcy w stanie idealnym, przesłuchane kilka razy i trzymane w folii. 7 zdjęć. Cena do negocjacji.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:44+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-15",
    "sellerType": "prywatny",
@@ -618,7 +759,7 @@
    "reasoning": "Jedna z najbardziej poszukiwanych płyt w historii, wyraźnie poniżej mediany ofert z OLX i Kleinanzeigen. Minus: brak informacji o wydaniu (oryginał czy reedycja) – poprosić o zdjęcia etykiet i okładki.",
    "description": "„The Dark Side of the Moon” – płyta według sprzedawcy w bardzo dobrym stanie, odtworzona kilka razy; okładka ze śladami używania. Ogłoszenie nie podaje wydania ani roku. 2 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-05",
    "sellerType": "prywatny",
@@ -715,7 +856,7 @@
    "reasoning": "Nowa limitowana edycja poniżej mediany porównywalnych ofert, ale rabat jest umiarkowany, a przedpłata na konto bez ochrony Przesyłki OLX zwiększa ryzyko. Bezpieczniej przy odbiorze osobistym.",
    "description": "Nowa, oryginalnie zafoliowana limitowana edycja „30” na dwóch białych płytach. Sprzedawca wysyła kurierem DPD za 10 zł, ale tylko po przedpłacie na konto. Przesyłka OLX niedostępna.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-17",
    "sellerType": "prywatny",
@@ -832,7 +973,7 @@
    "reasoning": "Nowa reedycja poniżej mediany, ale droższa od innej nowej „Led Zeppelin II” na OLX (90 zł). Płatność przelewem poza Przesyłką OLX obniża bezpieczeństwo.",
    "description": "Nowa, zafoliowana „Led Zeppelin II” w remasterze z 2014 roku na 180-gramowym winylu. Sprzedawca wysyła tylko po wpłacie na konto; podaje paczkomat od 5 zł.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-15",
    "sellerType": "prywatny",
@@ -901,7 +1042,7 @@
    "reasoning": "Polski klasyk z Twojej listy, poniżej mediany pozostałych ofert „Ohydy” na OLX. Rabat umiarkowany, a okładka tylko „dobra” – warto obejrzeć zdjęcia i dopytać o wydanie.",
    "description": "Drugi album Lady Pank, „Ohyda” (1984), wydanie Polton. Płyta według sprzedawcy bez zarysowań, okładka w stanie dobrym. Z prywatnej kolekcji. 2 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-03",
    "sellerType": "prywatny",
@@ -966,7 +1107,7 @@
    "reasoning": "Nowa płyta Lady Pank tańsza od trzech innych nowych egzemplarzy „Nana” na OLX (90–110 zł). Rabat umiarkowany, a reedycja nie jest rzadka – dobra do słuchania, słabsza jako lokata.",
    "description": "Nowa, fabrycznie zafoliowana reedycja „Nana” Lady Pank (MTJ, 2018). Sprzedawca wysyła w sztywnym opakowaniu na płyty. Cena do negocjacji.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-19",
    "sellerType": "prywatny",
@@ -1091,7 +1232,7 @@
    "reasoning": "Na OLX podobne egzemplarze kosztują ponad 200 zł, ale na Kleinanzeigen „Animals” bywa znacznie tańsze, więc realny rabat względem rynku UE to ok. 20%. Brak danych o wydaniu – do sprawdzenia przed zakupem.",
    "description": "„Animals” Pink Floyd, według sprzedawcy w stanie idealnym. Opis to głównie tekst o albumie, bez informacji o wydaniu i stanie okładki. 3 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-10",
    "sellerType": "prywatny",
@@ -1224,7 +1365,7 @@
    "reasoning": "Świetny stan i dużo zdjęć, ale „Slowhand” jest częsty na Kleinanzeigen (mediana ok. 20 €), więc rabat względem rynku UE jest niewielki, ok. 20%. Dobra płyta do słuchania, bez dużej marży przy odsprzedaży.",
    "description": "„Slowhand” Erica Claptona z rozkładaną okładką. Sprzedawca: nośnik NM, okładka EX, album po jednym odsłuchu. 8 zdjęć.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2027-01-18",
    "sellerType": "prywatny",
@@ -1293,7 +1434,7 @@
    "reasoning": "Nowa płyta Perfect poniżej mediany podobnych ofert na OLX (79–105 zł). Rabat umiarkowany, opis bardzo krótki, a wydanie niepewne (kompilacja „Autobiografia” czy album „UNU”).",
    "description": "Nowa, zafoliowana płyta Perfect „Autobiografia”. Sprzedawca dolicza koszty wysyłki. 2 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-27T15:45+01:00",
+   "lastChecked": "2026-12-28T08:18+01:00",
    "status": "aktywna",
    "validTo": "2026-12-31",
    "sellerType": "prywatny",
