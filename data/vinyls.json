@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T08:12+01:00",
+  "updated": "2026-12-31T08:11+01:00",
   "tz": "Europe/Warsaw",
   "scope": "Płyty winylowe z UE (pierwsza partia: OLX.pl), dobór pod gust Damiana i klasykę rocka",
   "fx": {
@@ -56,6 +56,122 @@
  },
  "offers": [
   {
+   "id": "olx-1121487842",
+   "title": "Eric Clapton – Behind the Sun (Europa, 1985)",
+   "artist": "Eric Clapton",
+   "album": "Behind the Sun",
+   "edition": "Wydanie europejskie z 1985 r., Duck Records / Warner Bros. Records, nr kat. 925 166-1, okładka rozkładana",
+   "condition": "Płyta gra czysto, bez przeskoków i rażących trzasków wg sprzedawcy; okładka VG / VG- ze śladami wilgoci, plamką i przetartymi rogami",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Sieradz",
+   "url": "https://www.olx.pl/d/oferta/eric-clapton-behind-the-sun-lp-1985-duck-records-warner-bros-925-166-1-CID751-ID1dTEdA.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/r448ph76lx863-PL/image;s=800x600",
+   "price": {
+    "cena": 70.0,
+    "wysylka": 9.49,
+    "razem": 79.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 70.0,
+   "shippingNote": "Szacunek: Przesyłka OLX ok, 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki,",
+   "shippingEstimated": true,
+   "deliveryOLX": true,
+   "marketValue": 109.49,
+   "marketMedianItem": 100,
+   "marketShipping": 9.49,
+   "valueMethod": "Mediana cen 5 porównywalnych ofert tego albumu na OLX (28.12.2026) = 100 zł + szacowana wysyłka 9.49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 27.4,
+   "valueSources": [
+    {
+     "label": "OLX (28.12.2026): Eric Clapton – Behind The Sun | Winyl LP | Warner Bros Niemcy (1985) (100 zł)",
+     "url": "https://www.olx.pl/d/oferta/eric-clapton-behind-the-sun-winyl-lp-warner-bros-niemcy-1985-CID751-ID1cJexB.html"
+    },
+    {
+     "label": "OLX (28.12.2026): Eric Clapton – Behind The Sun, France 1985 1st European Press (109 zł)",
+     "url": "https://www.olx.pl/d/oferta/eric-clapton-behind-the-sun-france-1985-1st-european-press-CID751-ID1ciGMm.html"
+    },
+    {
+     "label": "OLX (28.12.2026): Eric Clapton - Behind The Sun (120 zł)",
+     "url": "https://www.olx.pl/d/oferta/eric-clapton-behind-the-sun-CID751-IDZT4ZI.html"
+    }
+   ],
+   "overall": 6.4,
+   "scores": {
+    "cena": 7,
+    "stan": 6,
+    "sprzedawca": 5,
+    "kolekcja": 7
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Cena całkowita 79.49 zł jest o ok. 27% niższa od wartości rynkowej 109.49 zł, wyliczonej z 5 porównywalnych ofert OLX. Uszkodzenia okładki obniżają wartość kolekcjonerską.",
+   "description": "Eric Clapton – „Behind the Sun”, europejskie wydanie z 1985 r. w rozkładanej okładce. Sprzedawca odsłuchał płytę: gra czysto. Okładka ma ślady wilgoci przy krawędziach, drobną plamkę z przodu i lekko przetarte rogi; etykiety są czyste.",
+   "status": "aktywna",
+   "validTo": null,
+   "sellerType": "prywatny",
+   "misses": 0,
+   "firstSeen": "2026-12-31T08:10+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00"
+  },
+  {
+   "id": "olx-1121512890",
+   "title": "Dire Straits – Brothers in Arms",
+   "artist": "Dire Straits",
+   "album": "Brothers in Arms",
+   "edition": "Wydanie niepodane w ogłoszeniu",
+   "condition": "Dobry wg sprzedawcy; drobne ryski, płyta nie przeskakuje; umyta, w kopercie antystatycznej",
+   "source": "OLX",
+   "country": "PL",
+   "location": "Kraków",
+   "url": "https://www.olx.pl/d/oferta/dire-straits-brothers-in-arms-winyl-CID751-ID1dTKJA.html",
+   "photo": "https://ireland.apollo.olxcdn.com:443/v1/files/i7jjrxvy5eqi-PL/image;s=800x600",
+   "price": {
+    "cena": 99.0,
+    "wysylka": 9.49,
+    "razem": 108.49
+   },
+   "currency": "PLN",
+   "priceOriginal": 99.0,
+   "shippingNote": "Szacunek: Przesyłka OLX ok, 9,49 zł wg cennika dla kupującego; ogłoszenie nie podaje kosztu wysyłki,",
+   "shippingEstimated": true,
+   "deliveryOLX": true,
+   "marketValue": 150.49,
+   "marketMedianItem": 140,
+   "marketShipping": 10.49,
+   "valueMethod": "Mediana cen 9 porównywalnych ofert tego albumu na OLX (28.12.2026, 30.12.2026, 31.12.2026) = 140 zł + szacowana wysyłka 10.49 zł. Ceny ofertowe, nie transakcyjne.",
+   "dealPct": 27.9,
+   "valueSources": [
+    {
+     "label": "OLX (31.12.2026): Album winylowy Brothers in Arms zespołu Dire Straits z certyfikatem tł (140 zł)",
+     "url": "https://www.olx.pl/d/oferta/album-winylowy-brothers-in-arms-zespolu-dire-straits-z-certyfikatem-tloczenia-CID751-ID1dOSMF.html"
+    },
+    {
+     "label": "OLX (31.12.2026): Oryginalna płyta winylowa  album Dire Straits – Brothers in Arms (139.99 zł)",
+     "url": "https://www.olx.pl/d/oferta/oryginalna-plyta-winylowa-album-dire-straits-brothers-in-arms-CID751-ID1dSEaC.html"
+    },
+    {
+     "label": "OLX (28.12.2026): Dire Straits – Brothers In Arms (2 LP) Winyl 180g (148 zł)",
+     "url": "https://www.olx.pl/d/oferta/dire-straits-brothers-in-arms-2-lp-winyl-180g-CID751-ID1d81Tv.html"
+    }
+   ],
+   "overall": 6.3,
+   "scores": {
+    "cena": 6,
+    "stan": 6,
+    "sprzedawca": 5,
+    "kolekcja": 8
+   },
+   "verdict": "do rozważenia",
+   "reasoning": "Cena całkowita 108.49 zł jest o ok. 28% niższa od wartości rynkowej 150.49 zł, wyliczonej z 9 porównywalnych ofert OLX. Ogłoszenie nie podaje wydania, a kilka podobnych płyt jest wystawionych za niewiele więcej.",
+   "description": "Dire Straits – „Brothers in Arms”. Sprzedawca ocenia stan płyty jako dobry i podaje, że mimo rysek płyta nie przeskakuje. Płyta jest umyta i znajduje się w okładce antystatycznej.",
+   "status": "aktywna",
+   "validTo": null,
+   "sellerType": "prywatny",
+   "misses": 0,
+   "firstSeen": "2026-12-31T08:10+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00"
+  },
+  {
    "id": "olx-1121251310",
    "title": "Dire Straits – Making Movies (Niemcy, 1980)",
    "artist": "Dire Straits",
@@ -110,7 +226,7 @@
    "sellerType": "prywatny",
    "misses": 0,
    "firstSeen": "2026-12-30T08:12+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00"
+   "lastChecked": "2026-12-31T08:10+01:00"
   },
   {
    "id": "olx-1121083435",
@@ -167,7 +283,7 @@
    "sellerType": "prywatny",
    "misses": 0,
    "firstSeen": "2026-12-30T08:12+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00"
+   "lastChecked": "2026-12-31T08:10+01:00"
   },
   {
    "id": "olx-1120972148",
@@ -308,7 +424,7 @@
    "sellerType": "prywatny",
    "misses": 0,
    "firstSeen": "2026-12-28T08:18+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00"
+   "lastChecked": "2026-12-31T08:11+01:00"
   },
   {
    "id": "olx-1103878617",
@@ -397,7 +513,7 @@
    "reasoning": "Stan NM i 180 g przy cenie wyraźnie poniżej mediany porównywalnych ofert z OLX i Kleinanzeigen. Klasyk Led Zeppelin łatwo odsprzedać. Minus: tylko 3 zdjęcia i brak wysyłki za pobraniem – najlepiej przez Przesyłkę OLX.",
    "description": "Reedycja „Cody” na 180-gramowym winylu, remaster Jimmy’ego Page’a, komplet z rozkładaną okładką i wkładką. Sprzedawca ocenia płytę i okładkę na NM. Odbiór w Rybniku lub Katowicach; sprzedawca nie wysyła za pobraniem.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-08",
    "sellerType": "prywatny",
@@ -518,7 +634,7 @@
    "reasoning": "Nowa płyta kultowego albumu w cenie wyraźnie poniżej mediany, także poniżej innych nowych egzemplarzy na OLX (109 zł). Ryzyko: jedno zdjęcie i szablonowy opis – przed zakupem poprosić o zdjęcie folii i numeru wydania.",
    "description": "Nowa, fabrycznie zafoliowana „Led Zeppelin II” na 180-gramowym winylu, z prywatnej kolekcji. Wysyłka paczkomatem lub kurierem. Tylko jedno zdjęcie, a opis wygląda na ogólny.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-09",
    "sellerType": "prywatny",
@@ -623,7 +739,7 @@
    "reasoning": "Używany egzemplarz w bardzo dobrym stanie tańszy niż nowe egzemplarze tego wydania na OLX (od 100 zł) i poniżej mediany ofert z OLX i Kleinanzeigen. Adele jest na Twojej liście, a płyta dobrze się sprzedaje.",
    "description": "Dwupłytowe wydanie „30” Adele, według sprzedawcy w stanie idealnym, przesłuchane kilka razy i trzymane w folii. 7 zdjęć. Cena do negocjacji.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-15",
    "sellerType": "prywatny",
@@ -764,7 +880,7 @@
    "reasoning": "Jedna z najbardziej poszukiwanych płyt w historii, wyraźnie poniżej mediany ofert z OLX i Kleinanzeigen. Minus: brak informacji o wydaniu (oryginał czy reedycja) – poprosić o zdjęcia etykiet i okładki.",
    "description": "„The Dark Side of the Moon” – płyta według sprzedawcy w bardzo dobrym stanie, odtworzona kilka razy; okładka ze śladami używania. Ogłoszenie nie podaje wydania ani roku. 2 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-05",
    "sellerType": "prywatny",
@@ -861,7 +977,7 @@
    "reasoning": "Nowa limitowana edycja poniżej mediany porównywalnych ofert, ale rabat jest umiarkowany, a przedpłata na konto bez ochrony Przesyłki OLX zwiększa ryzyko. Bezpieczniej przy odbiorze osobistym.",
    "description": "Nowa, oryginalnie zafoliowana limitowana edycja „30” na dwóch białych płytach. Sprzedawca wysyła kurierem DPD za 10 zł, ale tylko po przedpłacie na konto. Przesyłka OLX niedostępna.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-17",
    "sellerType": "prywatny",
@@ -978,7 +1094,7 @@
    "reasoning": "Nowa reedycja poniżej mediany, ale droższa od innej nowej „Led Zeppelin II” na OLX (90 zł). Płatność przelewem poza Przesyłką OLX obniża bezpieczeństwo.",
    "description": "Nowa, zafoliowana „Led Zeppelin II” w remasterze z 2014 roku na 180-gramowym winylu. Sprzedawca wysyła tylko po wpłacie na konto; podaje paczkomat od 5 zł.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-15",
    "sellerType": "prywatny",
@@ -1047,7 +1163,7 @@
    "reasoning": "Polski klasyk z Twojej listy, poniżej mediany pozostałych ofert „Ohydy” na OLX. Rabat umiarkowany, a okładka tylko „dobra” – warto obejrzeć zdjęcia i dopytać o wydanie.",
    "description": "Drugi album Lady Pank, „Ohyda” (1984), wydanie Polton. Płyta według sprzedawcy bez zarysowań, okładka w stanie dobrym. Z prywatnej kolekcji. 2 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-03",
    "sellerType": "prywatny",
@@ -1112,7 +1228,7 @@
    "reasoning": "Nowa płyta Lady Pank tańsza od trzech innych nowych egzemplarzy „Nana” na OLX (90–110 zł). Rabat umiarkowany, a reedycja nie jest rzadka – dobra do słuchania, słabsza jako lokata.",
    "description": "Nowa, fabrycznie zafoliowana reedycja „Nana” Lady Pank (MTJ, 2018). Sprzedawca wysyła w sztywnym opakowaniu na płyty. Cena do negocjacji.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-19",
    "sellerType": "prywatny",
@@ -1237,7 +1353,7 @@
    "reasoning": "Na OLX podobne egzemplarze kosztują ponad 200 zł, ale na Kleinanzeigen „Animals” bywa znacznie tańsze, więc realny rabat względem rynku UE to ok. 20%. Brak danych o wydaniu – do sprawdzenia przed zakupem.",
    "description": "„Animals” Pink Floyd, według sprzedawcy w stanie idealnym. Opis to głównie tekst o albumie, bez informacji o wydaniu i stanie okładki. 3 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-10",
    "sellerType": "prywatny",
@@ -1370,7 +1486,7 @@
    "reasoning": "Świetny stan i dużo zdjęć, ale „Slowhand” jest częsty na Kleinanzeigen (mediana ok. 20 €), więc rabat względem rynku UE jest niewielki, ok. 20%. Dobra płyta do słuchania, bez dużej marży przy odsprzedaży.",
    "description": "„Slowhand” Erica Claptona z rozkładaną okładką. Sprzedawca: nośnik NM, okładka EX, album po jednym odsłuchu. 8 zdjęć.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2027-01-18",
    "sellerType": "prywatny",
@@ -1439,7 +1555,7 @@
    "reasoning": "Nowa płyta Perfect poniżej mediany podobnych ofert na OLX (79–105 zł). Rabat umiarkowany, opis bardzo krótki, a wydanie niepewne (kompilacja „Autobiografia” czy album „UNU”).",
    "description": "Nowa, zafoliowana płyta Perfect „Autobiografia”. Sprzedawca dolicza koszty wysyłki. 2 zdjęcia.",
    "firstSeen": "2026-12-27T15:37+01:00",
-   "lastChecked": "2026-12-30T08:12+01:00",
+   "lastChecked": "2026-12-31T08:11+01:00",
    "status": "aktywna",
    "validTo": "2026-12-31",
    "sellerType": "prywatny",
